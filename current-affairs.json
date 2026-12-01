@@ -1,6 +1,96 @@
 {
   "records": [
     {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "upsc": {
+        "title": {
+          "en": "When does an international warning become a local warning?",
+          "ta": "சர்வதேச எச்சரிக்கை எப்போது உள்ளூர் மக்களைச் சென்றடைகிறது?"
+        },
+        "syllabus": [
+          "GS III · Disaster management",
+          "GS II · International institutions"
+        ],
+        "background": {
+          "en": "The ITU Plenipotentiary Conference ended in Doha on 27 November. India's Ministry of Communications reported on 30 November that its deliberations included early warning, interoperability and disaster management.",
+          "ta": "தோஹாவில் சர்வதேசத் தொலைத்தொடர்பு ஒன்றியத்தின் மாநாடு நவம்பர் 27 அன்று முடிவடைந்தது. முன்னெச்சரிக்கை, வெவ்வேறு அமைப்புகள் இணைந்து இயங்குதல், பேரிடர் மேலாண்மை ஆகியவை விவாதிக்கப்பட்டதாக நவம்பர் 30 அன்று இந்தியத் தொலைத்தொடர்பு அமைச்சகம் தெரிவித்தது."
+        },
+        "summary": {
+          "en": "A flood warning crosses administrative boundaries long before floodwater reaches a village. Each authority needs to know what the alert means and who must act next.",
+          "ta": "வெள்ளநீர் ஒரு கிராமத்தை அடையும் முன்னரே வெள்ள எச்சரிக்கை பல நிர்வாக எல்லைகளைக் கடக்கிறது. செய்தியின் பொருளும் அடுத்த நடவடிக்கைக்குப் பொறுப்பானவரும் ஒவ்வொரு அமைப்புக்கும் தெளிவாக இருக்க வேண்டும்."
+        },
+        "modelEssay": {
+          "en": "Suppose an upstream authority forecasts that a river will cross its danger level after midnight. A downstream district receives a number and a place name. Unless it also knows the unit, observation time and expected arrival window, it may alert the wrong settlements or act too late. International cooperation can help authorities agree how to describe and transmit such information before a crisis. The Doha discussions offer an occasion to examine that practical task.\n\nA common message format is only one link. A district must decide who can issue a public warning, when to update it and how to reach people if mobile service fails. A radio announcement may reach a fishing crew while a visual notice or a local volunteer may better reach someone who cannot hear a loudspeaker. Conflicting official messages can waste the time gained by a faster forecast.\n\nA joint drill should follow one alert from origin to household. Record when it arrived, whether recipients understood the instruction and whether they could reach the designated shelter. These observations distinguish a transmission delay from a failure of local preparation.",
+          "ta": "நள்ளிரவுக்குப் பின் ஆற்றுநீர் அபாய அளவைத் தாண்டும் என்று மேல்பகுதியிலுள்ள அதிகாரிகள் கணிப்பதாகக் கொள்வோம். கீழ்ப்பகுதி மாவட்டத்துக்கு ஓர் எண்ணும் ஓர் இடப்பெயரும் மட்டுமே கிடைத்தால் போதுமா? அளவீட்டு அலகு, அளந்த நேரம், வெள்ளம் வந்து சேரக்கூடிய நேரம் ஆகியவை தெரியாவிட்டால் தவறான ஊருக்கு எச்சரிக்கை செல்லலாம். இத்தகவல்களை எவ்வாறு பதிவு செய்து அனுப்புவது என்பதைப் பேரிடருக்கு முன்பே நாடுகள் ஒப்புக்கொள்ளலாம். தோஹா மாநாட்டு விவாதங்கள் இந்த நடைமுறைத் தேவையை ஆராய வாய்ப்பளிக்கின்றன.\n\nபொதுவான செய்தி வடிவம் ஒரு கட்டம் மட்டுமே. பொதுமக்களை எச்சரிக்கும் அதிகாரம் யாருக்கு உள்ளது, செய்தியை எப்போது புதுப்பிக்க வேண்டும், கைப்பேசிச் சேவை துண்டிக்கப்பட்டால் என்ன செய்வது என்பதையும் மாவட்டம் தீர்மானிக்க வேண்டும். கடலிலுள்ள மீனவருக்கு வானொலி உதவலாம். ஒலிபெருக்கி அறிவிப்பைக் கேட்க முடியாதவருக்குக் காட்சி அறிவிப்போ உள்ளூர்த் தன்னார்வலரோ உதவலாம். முரண்பட்ட அதிகாரப்பூர்வ அறிவிப்புகள் முன்னறிவிப்பால் கிடைத்த நேரத்தை வீணாக்கலாம்.\n\nகூட்டு ஒத்திகையில் ஓர் எச்சரிக்கை உருவான இடத்திலிருந்து குடும்பத்தை அடையும் வரை பின்தொடர வேண்டும். எப்போது கிடைத்தது, அறிவுறுத்தல் புரிந்ததா, பாதுகாப்பிடத்துக்குச் செல்ல முடிந்ததா என்பவற்றைப் பதிவு செய்தால் தகவல் பரிமாற்றத் தாமதத்தையும் உள்ளூர் முன்னேற்பாட்டுக் குறையையும் வேறுபடுத்தலாம்."
+        },
+        "conclusion": {
+          "en": "Measure warning systems by the time people have to act and their ability to use it.",
+          "ta": "மக்களுக்குச் செயல்பட எவ்வளவு நேரம் கிடைத்தது, அந்த நேரத்தை அவர்களால் பயன்படுத்த முடிந்ததா என்பதைக் கொண்டு எச்சரிக்கை அமைப்பை மதிப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would a cross-border flood drill reveal the limits of technical interoperability?",
+            "ta": "எல்லை தாண்டிய வெள்ள ஒத்திகை, தொழில்நுட்ப ஒருங்கிணைப்பின் வரம்புகளை எவ்வாறு வெளிப்படுத்தும்?"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Communications · 30 November 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343836&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Measuring digital access at a Tamil Nadu service counter",
+          "ta": "தமிழகச் சேவை மையத்தில் மின்னணுச் சேவை அணுகலை அளவிடுதல்"
+        },
+        "syllabus": [
+          "TNPSC Group I · Governance and development administration in Tamil Nadu"
+        ],
+        "summary": {
+          "en": "A connection count cannot tell a district collector whether a resident can complete a public-service application.",
+          "ta": "இணைய இணைப்புகளின் எண்ணிக்கையை மட்டும் வைத்து ஒரு குடியிருப்பாளரால் அரசுச் சேவைக்கு விண்ணப்பித்து முடிக்க இயலுமா என்பதை மாவட்ட ஆட்சியர் அறிய முடியாது."
+        },
+        "background": {
+          "en": "The sixth India Internet Governance Forum concluded at IIT Madras on 30 November, according to PIB Chennai's release that day. Participants discussed affordable devices and Indian-language content.",
+          "ta": "இந்திய இணைய ஆளுகை மன்றத்தின் ஆறாவது கூட்டம் சென்னை ஐஐடியில் நவம்பர் 30 அன்று முடிவடைந்ததாக அன்றைய சென்னை பத்திரிகைத் தகவல் அலுவலகச் செய்தி தெரிவிக்கிறது. மலிவான சாதனங்கள் மற்றும் இந்திய மொழி உள்ளடக்கம் குறித்து விவாதிக்கப்பட்டது."
+        },
+        "modelEssay": {
+          "en": "Imagine a resident who shares a smartphone with a family member and wants to apply for a certificate. The first screen appears in Tamil. Halfway through, an English error message says an attachment is too large. A survey asking only whether the household has internet access would classify this resident as connected. Yet completing the application still costs another trip to the service centre.\n\nA Tamil Nadu district could test the full journey with volunteers using ordinary phones. Ask them to upload a document, correct a mistake and find the acknowledgement number. Record where assistance became necessary and whether the applicant could resume after a connection failure. Include users of screen readers and people who share a device. Test with sample documents so that observations can be recorded without collecting personal details.\n\nThe results can guide modest changes: explain file limits in Tamil before upload, retain progress with the user's consent and provide a receipt that can be saved or printed. Compare completion rates and repeat visits before and after each change. An assisted counter remains valuable for residents who prefer personal help.",
+          "ta": "குடும்பத்தினருடன் ஒரு கைப்பேசியைப் பகிர்ந்துகொள்ளும் ஒருவர் சான்றிதழுக்கு விண்ணப்பிப்பதாகக் கொள்வோம். முதல் பக்கம் தமிழில் தெரிகிறது. ஆவணத்தைப் பதிவேற்றும்போது கோப்பு பெரிதாக இருப்பதாக ஆங்கிலத்தில் பிழைச் செய்தி வருகிறது. வீட்டில் இணைய வசதி உள்ளதா என்று மட்டும் கேட்கும் கணக்கெடுப்பில் இவர் இணைய வசதி பெற்றவராகப் பதிவாவார். ஆனால் விண்ணப்பத்தை முடிக்கச் சேவை மையத்திற்கு மீண்டும் செல்ல வேண்டியுள்ளது.\n\nதமிழக மாவட்ட நிர்வாகம் வழக்கமான கைப்பேசிகளைப் பயன்படுத்தும் தன்னார்வலர்களுடன் விண்ணப்பத்தின் எல்லாப் படிகளையும் சோதிக்கலாம். ஆவணத்தைப் பதிவேற்றவும், ஒரு தவறைத் திருத்தவும், ஒப்புகை எண்ணைக் கண்டுபிடிக்கவும் சொல்லலாம். எந்த இடத்தில் உதவி தேவைப்பட்டது, இணைப்பு துண்டிக்கப்பட்ட பிறகு விட்ட இடத்திலிருந்து தொடர முடிந்ததா என்பவற்றைப் பதிவு செய்யலாம். திரைவாசிப்பான் பயன்படுத்துவோரையும் சாதனத்தைப் பகிர்ந்துகொள்வோரையும் சேர்க்க வேண்டும். மாதிரி ஆவணங்களைக் கொண்டு சோதித்தால் தனிப்பட்ட விவரங்களைச் சேகரிக்க வேண்டியதில்லை.\n\nகோப்பு அளவு வரம்பை முன்கூட்டியே தமிழில் விளக்கலாம். ஒப்புதலுடன் பூர்த்தி செய்த விவரங்களைச் சேமிக்கலாம். பதிவிறக்கவோ அச்சிடவோ கூடிய ரசீதை வழங்கலாம். ஒவ்வொரு மாற்றத்துக்குப் பின்னும் விண்ணப்பத்தை முடித்தோர் விகிதத்தையும் மீண்டும் வர வேண்டிய பயணங்களையும் ஒப்பிடலாம். நேரடி உதவியை விரும்புவோருக்குச் சேவை மையமும் பயன்படும்."
+        },
+        "conclusion": {
+          "en": "Successful applications and avoided repeat visits give a district two concrete measures of inclusion.",
+          "ta": "நிறைவடைந்த விண்ணப்பங்களும் தவிர்க்கப்பட்ட மறுபயணங்களும் சேவை மக்களை எந்த அளவு சென்றடைந்தது என்பதற்கான இரண்டு அளவுகோல்கள்."
+        },
+        "questions": [
+          {
+            "en": "Design a district-level test of whether a Tamil-language service portal is accessible throughout an application.",
+            "ta": "தமிழ் இணையச் சேவையில் விண்ணப்பத்தின் எல்லாப் படிகளும் அணுகக்கூடியவையா என்பதைச் சோதிக்க மாவட்ட அளவிலான ஆய்வை வடிவமைக்கவும்."
+          }
+        ],
+        "sources": [
+          {
+            "name": "PIB Chennai · 30 November 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343842&lang=1&reg=3"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Communications · 30 November 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343836&lang=1&reg=3"
+        },
+        {
+          "name": "PIB Chennai · 30 November 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343842&lang=1&reg=3"
+        }
+      ],
+      "generatedAt": "2026-12-01T17:19:54.876Z"
+    },
+    {
       "id": "2026-11-30",
       "date": "2026-11-30",
       "upsc": {
