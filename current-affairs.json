@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "upsc": {
+        "title": {
+          "en": "What gives an elected representative influence over a budget?",
+          "ta": "தேர்ந்தெடுக்கப்பட்ட உறுப்பினர் வரவு செலவுத் திட்டத்தில் செல்வாக்குச் செலுத்துவது எப்படி?"
+        },
+        "summary": {
+          "en": "Representation can change which needs enter a budget debate. Whether those needs shape expenditure depends on information, procedure and follow-up.",
+          "ta": "பிரதிநிதித்துவம் விரிவடையும்போது புதிய தேவைகள் நிதிநிலை விவாதத்தில் இடம்பெறலாம். அவை செலவின முடிவுகளில் பிரதிபலிப்பது தகவல், அவை நடைமுறை, தொடர் கண்காணிப்பு ஆகியவற்றைச் சார்ந்தது."
+        },
+        "background": {
+          "en": "On 1 December the Prime Minister’s Office reported Lok Sabha passage of three bills concerning constitutional amendment, delimitation and Union Territory laws. Its release described the decision of that House on that date.",
+          "ta": "அரசியலமைப்புத் திருத்தம், தொகுதி மறுவரையறை, ஒன்றியப் பிரதேசச் சட்டங்கள் தொடர்பான மூன்று மசோதாக்களை மக்களவை நிறைவேற்றியதாக டிசம்பர் 1 அன்று பிரதமர் அலுவலகம் தெரிவித்தது. அந்த நாளில் மக்களவை எடுத்த முடிவே செய்தியின் பொருள்."
+        },
+        "modelEssay": {
+          "en": "A legislator visiting a market may hear that women traders leave before dusk because the last bus departs early. That observation becomes a budget question when the member asks what it would cost to run a later service and who would use it. A larger presence of women in a legislature can widen the range of experiences brought to such discussions. Women also differ by occupation, region and income, making consultation within a constituency essential.\n\nCommittee time and research support affect what a member can do with that evidence. A transport department might report the number of new buses purchased. The member could ask for the timetable, operating allocation and expected passenger numbers on the market route. A purchase can be documented even when the service that residents sought remains unfunded.\n\nAfter a budget is approved, publishing the department’s reply and returning to the market would let residents check whether the later bus actually runs. Assessing representation therefore requires following a proposal from a constituent’s first question to a decision, an allocation and a service people can use.",
+          "ta": "சந்தைக்குச் செல்லும் சட்டமன்ற உறுப்பினரிடம், கடைசிப் பேருந்து சீக்கிரம் புறப்படுவதால் மாலையிலேயே வியாபாரத்தை முடிப்பதாகப் பெண் வணிகர்கள் கூறலாம். கூடுதலாக ஒரு மாலைப் பேருந்தை இயக்க எவ்வளவு செலவாகும், அதை யார் பயன்படுத்துவார்கள் என்று உறுப்பினர் கேட்கும்போது அந்த அனுபவம் நிதிநிலை விவாதத்துக்குள் வருகிறது. பேரவையில் பெண்களின் பங்கேற்பு அதிகரித்தால் பல்வேறு அனுபவங்கள் இவ்வாறு விவாதத்துக்கு வர வாய்ப்புள்ளது. தொழில், பகுதி, வருமானம் ஆகியவற்றால் பெண்களின் தேவைகளும் வேறுபடுவதால் தொகுதிக்குள் கலந்தாலோசிப்பது அவசியம்.\n\nகுழு விவாதத்துக்கான நேரமும் ஆய்வு உதவியும் இந்தத் தகவலைப் பயன்படுத்த உதவும். புதிதாக வாங்கிய பேருந்துகளின் எண்ணிக்கையைப் போக்குவரத்துத் துறை தெரிவிக்கலாம். சந்தை வழித்தடத்தின் கால அட்டவணை, இயக்கச் செலவுக்கான ஒதுக்கீடு, எதிர்பார்க்கப்படும் பயணிகளின் எண்ணிக்கை ஆகியவற்றை உறுப்பினர் கேட்கலாம். பேருந்து வாங்கியதற்குக் கணக்கு இருந்தாலும் மக்கள் கேட்ட சேவைக்கு நிதி இல்லாமல் போகலாம்.\n\nநிதி ஒதுக்கிய பிறகு துறையின் பதிலை வெளியிட்டு மீண்டும் சந்தைக்குச் சென்றால் மாலைப் பேருந்து இயங்குகிறதா என்பதை வணிகர்களே உறுதிப்படுத்தலாம். மக்களின் கேள்வி முடிவாகவும் நிதி ஒதுக்கீடாகவும் பயன்படும் சேவையாகவும் மாறியதா எனப் பின்தொடர்வது பிரதிநிதித்துவத்தின் பயனை மதிப்பிட உதவும்."
+        },
+        "conclusion": {
+          "en": "Track whether legislators can turn evidence from constituents into decisions that the public can verify.",
+          "ta": "தொகுதி மக்கள் அளிக்கும் தகவல்களைப் பொதுமக்கள் சரிபார்க்கக்கூடிய முடிவுகளாக உறுப்பினர்களால் மாற்ற முடிகிறதா என்பதைக் கண்காணிக்க வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How could a committee examine whether a transport budget responds to women traders’ needs?",
+            "ta": "பெண் வணிகர்களின் தேவைகளைப் போக்குவரத்து நிதி ஒதுக்கீடு நிறைவேற்றுகிறதா என்பதைச் சட்டமன்றக் குழு எவ்வாறு ஆராயலாம்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Legislature and representation",
+          "GS II · Accountability"
+        ],
+        "sources": [
+          {
+            "name": "Prime Minister’s Office · 1 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344574&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Following a public audit finding to a repaired school roof",
+          "ta": "பள்ளிக் கூரைப் பழுதைச் சரிசெய்யும் வரை தணிக்கைக் குறிப்பைப் பின்தொடர்தல்"
+        },
+        "summary": {
+          "en": "A district can close the gap between a recorded expenditure and a usable classroom by following up an audit observation with physical evidence.",
+          "ta": "செலவுப் பதிவுக்கும் பயன்படுத்தக்கூடிய வகுப்பறைக்கும் இடையிலான இடைவெளியை, தணிக்கைக் குறிப்பின் மீது களச் சான்றுடன் தொடர் நடவடிக்கை எடுப்பதன் மூலம் மாவட்ட நிர்வாகம் கண்டறிந்து சரிசெய்யலாம்."
+        },
+        "background": {
+          "en": "On 1 December PIB Chennai reported that Tamil Nadu offices of the Indian Audit and Accounts Department held the closing ceremony of Audit Week in Chennai that day. The Assembly Speaker addressed the value of independent public audit.",
+          "ta": "இந்தியத் தணிக்கை மற்றும் கணக்குத் துறையின் தமிழக அலுவலகங்கள் தணிக்கை வார நிறைவு விழாவை டிசம்பர் 1 அன்று சென்னையில் நடத்தியதாக அன்றைய செய்தி தெரிவிக்கிறது. சுதந்திரமான பொதுத் தணிக்கையின் முக்கியத்துவம் குறித்துச் சட்டப்பேரவைத் தலைவர் உரையாற்றினார்."
+        },
+        "modelEssay": {
+          "en": "Consider a hypothetical Tamil Nadu school where a roof still leaks after a repair bill has been paid. The voucher establishes a payment. It leaves open whether the contractor repaired the specified area, whether the repair lasted and whether water entered through a different part of the building.\n\nAn auditor could compare the sanctioned estimate, measurement book and completion certificate, then visit the rooms identified in those records. Teachers could describe when the leak appeared. The engineer and contractor should have the opportunity to explain discrepancies. A wet wall alone cannot establish that a particular payment was improper.\n\nThe district administration could assign a named officer to each corrective action and record a deadline. If repairs are required, a follow-up inspection after rain would tell families more than another completion certificate. A public summary could record how many classrooms returned to use and which findings are still disputed. Independent audit identifies questions; departmental action and public scrutiny determine whether the school gets a lasting repair.",
+          "ta": "தமிழகத்தில் ஒரு பள்ளிக் கூரையைச் செப்பனிட்டதற்குப் பணம் வழங்கிய பின்னும் மழைநீர் ஒழுகுவதாகக் கற்பனை செய்வோம். பணம் வழங்கப்பட்டதைச் செலவுச் சீட்டு காட்டும். குறிப்பிட்ட பகுதியில்தான் வேலை நடந்ததா, பழுதுபார்ப்பு நீடித்ததா, வேறு பகுதி வழியாக நீர் உள்ளே வந்ததா ஆகிய கேள்விகள் இன்னும் உள்ளன.\n\nஅனுமதிக்கப்பட்ட மதிப்பீடு, அளவுப் புத்தகம், பணி நிறைவுச் சான்று ஆகியவற்றை ஒப்பிட்ட பிறகு அவற்றில் குறிப்பிடப்பட்ட அறைகளைத் தணிக்கையாளர் பார்வையிடலாம். கசிவு எப்போது தொடங்கியது என்பதை ஆசிரியர்கள் விவரிக்கலாம். வேறுபாடுகளுக்குப் பொறியாளரும் ஒப்பந்ததாரரும் விளக்கம் அளிக்க வாய்ப்பளிக்க வேண்டும். சுவர் ஈரமாக இருப்பதை மட்டும் வைத்து ஒரு குறிப்பிட்ட பணப்பட்டுவாடா முறைகேடானது என்று முடிவுசெய்ய முடியாது.\n\nஒவ்வொரு திருத்த நடவடிக்கைக்கும் பொறுப்பு அலுவலரையும் காலக்கெடுவையும் மாவட்ட நிர்வாகம் பதிவு செய்யலாம். மீண்டும் பழுதுபார்க்க வேண்டியிருந்தால் அடுத்த மழைக்குப் பிறகு நடத்தப்படும் ஆய்வு, மற்றொரு பணி நிறைவுச் சான்றைவிடக் குடும்பங்களுக்கு அதிகத் தெளிவு தரும். மீண்டும் பயன்பாட்டுக்கு வந்த அறைகளையும் இன்னும் கருத்து வேறுபாடு நிலவும் தணிக்கைக் குறிப்புகளையும் பொதுச் சுருக்கத்தில் தெரிவிக்கலாம். தணிக்கை எழுப்பும் கேள்விகள் பள்ளிக்கு நீடித்த தீர்வாக மாறத் துறையின் நடவடிக்கையும் மக்களின் கண்காணிப்பும் தேவை."
+        },
+        "conclusion": {
+          "en": "Close an audit observation when evidence answers the original question and records the remedy where one was needed.",
+          "ta": "முதலில் எழுந்த கேள்விக்குச் சான்றுடன் பதில் கிடைத்து, தேவைப்பட்ட திருத்தமும் பதிவான பின் தணிக்கைக் குறிப்பை முடித்து வைக்கலாம்."
+        },
+        "questions": [
+          {
+            "en": "Which records and field observations would distinguish a payment error from a later maintenance failure?",
+            "ta": "பணப்பட்டுவாடாப் பிழையையும் பின்னர் ஏற்பட்ட பராமரிப்புக் குறையையும் வேறுபடுத்த எந்தப் பதிவுகளும் களச் சான்றுகளும் உதவும்?"
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I · Development administration in Tamil Nadu",
+          "Public accountability and audit"
+        ],
+        "sources": [
+          {
+            "name": "PIB Chennai · 1 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344483&lang=2&reg=48"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Prime Minister’s Office · 1 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344574&lang=1&reg=3"
+        },
+        {
+          "name": "PIB Chennai · 1 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344483&lang=2&reg=48"
+        }
+      ],
+      "generatedAt": "2026-12-02T13:22:40.358Z"
+    },
+    {
       "id": "2026-12-01",
       "date": "2026-12-01",
       "upsc": {
