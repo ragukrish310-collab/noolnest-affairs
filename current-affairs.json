@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "upsc": {
+        "title": {
+          "en": "Who gains when a watershed holds more rain?",
+          "ta": "நீர்ப்பிடிப்புப் பகுதியில் மழைநீர் தங்கினால் யாருக்குப் பயன்?"
+        },
+        "summary": {
+          "en": "A watershed evaluation must follow water beyond the structure that intercepts it, across farms and through the dry season.",
+          "ta": "மழைநீர் தேங்கிய இடத்தோடு ஆய்வை முடித்துவிட முடியாது. எந்த நிலத்துக்கு எப்போது நீர் கிடைக்கிறது என்பதையும் கோடை வரை கவனிக்க வேண்டும்."
+        },
+        "background": {
+          "en": "On 2 December the agriculture ministry reported a watershed programme review in Bengaluru on 30 November and field visits in Karnataka on 1 December. The visits offer a starting point for asking how to measure impact.",
+          "ta": "நவம்பர் 30 அன்று பெங்களூருவில் நடைபெற்ற நீர்ப்பிடிப்புத் திட்ட ஆய்வையும் டிசம்பர் 1 அன்று கர்நாடகத்தில் மேற்கொண்ட களப் பார்வையையும் வேளாண் அமைச்சகம் டிசம்பர் 2 அன்று விவரித்தது. திட்டத்தின் விளைவை எவ்வாறு அளப்பது என்ற கேள்வியை இந்நிகழ்வு எழுப்புகிறது."
+        },
+        "modelEssay": {
+          "en": "After the first heavy shower, a newly filled check dam makes a persuasive photograph. For a farmer sowing a rainfed crop, the more telling observation comes weeks later. Did moisture remain in the root zone long enough for the crop to survive a break in the rains?\n\nConsider two slopes in one catchment. On the upper slope, contour works may slow runoff and keep fertile soil in place. Below, a well owner may gain extra pumping days. A tenant without a well may see neither benefit if the water is sold at a price she cannot pay. Measuring only storage capacity would count the structure once and miss all three experiences.\n\nBefore construction, a field team could record soil moisture, well levels, cropping choices and the months when a downstream tank receives inflow. Repeat the observations at the same points and compare seasons with similar rainfall. A neighbouring untreated catchment can help distinguish the effect of the works from a wet year, provided its geology and land use are comparable.\n\nUse the results to decide what changes next season. If wells recover but the village drinking-water source still fails in May, discuss pumping schedules and crop demand with users. Assign responsibility and funds for clearing blocked outlets before the next monsoon. The test of public spending is whether an additional week of water reaches people whose harvest or drinking supply depends on it.",
+          "ta": "பெருமழைக்குப் பிறகு நிரம்பிய தடுப்பணையைப் படம் பிடிப்பது எளிது. மானாவாரி விவசாயிக்கோ சில வாரங்கள் கழித்துத்தான் அதன் பலன் தெரியும். மழை இடையில் நின்றபோது பயிரின் வேர்ப்பகுதியில் ஈரம் நீடித்ததா என்பதே அவருடைய கேள்வி.\n\nஒரே நீர்ப்பிடிப்புப் பகுதியில் மேட்டுநிலத்தின் குறுக்கே அமைத்த வரப்புகள் நீரோட்டத்தின் வேகத்தைக் குறைத்து வளமான மேல் மண்ணைக் காக்கலாம். தாழ்வான பகுதியில் கிணறு வைத்திருப்பவர் கூடுதல் நாட்கள் பாசனம் செய்யலாம். ஆனால் நீரை விலைக்கு வாங்க இயலாத குத்தகை விவசாயிக்கு அந்த வாய்ப்பு கிடைக்காமல் போகலாம். தடுப்பணையின் கொள்ளளவை மட்டும் பதிவு செய்தால் இந்த வேறுபாடுகள் கணக்கில் வராது.\n\nபணி தொடங்குமுன் மண்ணின் ஈரப்பதம், கிணற்றின் நீர்மட்டம், பயிர் வகை, கீழ்ப்புறக் கண்மாய்க்கு நீர்வரும் மாதங்கள் ஆகியவற்றைப் பதிவு செய்யலாம். அதே இடங்களில் மீண்டும் அளந்து, ஒத்த மழையளவு கொண்ட பருவங்களை ஒப்பிட வேண்டும். அருகிலுள்ள பகுதியில் புவியியலும் நிலப் பயன்பாடும் ஒத்திருந்தால், அங்கு பணிகள் நடைபெறாத நிலையில் கிடைக்கும் அளவீடுகள் மழையின் தாக்கத்தையும் திட்டத்தின் தாக்கத்தையும் பிரித்தறிய உதவும்.\n\nகிணறுகளில் நீர் உயர்ந்தும் மே மாதத்தில் குடிநீர் வற்றினால், பாசன நேரம் மற்றும் பயிர்களின் நீர்த்தேவை குறித்து ஊரில் விவாதிக்க வேண்டும். அடுத்த மழைக்கு முன் அடைத்துக்கிடக்கும் நீர்வழியைச் சீரமைக்க யார் பொறுப்பு, செலவு எங்கிருந்து வரும் என்பதையும் தீர்மானிக்க வேண்டும். தண்ணீர் மிகவும் தேவைப்படும் வாரத்தில் அது யாருக்குக் கிடைத்தது என்பதே திட்டத்தின் பயனை வெளிப்படுத்தும்."
+        },
+        "conclusion": {
+          "en": "Judge watershed works by seasonal reliability and the distribution of gains upstream and downstream.",
+          "ta": "பருவம் முழுவதும் நீர் கிடைக்கும் நம்பகத்தன்மையையும் மேல், கீழ்ப் பகுதிகளுக்குப் பலன் பகிரப்படும் விதத்தையும் மதிப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would you distinguish groundwater recharge caused by a watershed project from the effect of heavier rainfall?",
+            "ta": "கூடுதல் மழையால் உயர்ந்த நிலத்தடி நீரையும் திட்டத்தால் ஏற்பட்ட நீர்ச் செறிவூட்டலையும் எவ்வாறு வேறுபடுத்துவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Watershed management and irrigation",
+          "GS I · Physical geography"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Agriculture & Farmers Welfare · 2 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344583&lang=1&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What should a Toda embroidery order pay for?",
+          "ta": "தோடர் பூத்தையலுக்கு விலை நிர்ணயிக்கும்போது எதைக் கணக்கிட வேண்டும்?"
+        },
+        "summary": {
+          "en": "The price paid to a Nilgiris artisan should reflect design time, skilled stitching and the risk that a buyer returns a finished piece.",
+          "ta": "நீலகிரிக் கைவினைஞருக்குக் கிடைக்கும் தொகையில் வடிவமைக்கும் நேரம், தையல் திறன், முடிக்கப்பட்ட பொருளை வாங்குபவர் திருப்பி அனுப்பும் அபாயம் ஆகியவை கணக்கில் வர வேண்டும்."
+        },
+        "background": {
+          "en": "The Ministry of Tribal Affairs reported on 2 December that the first Toda embroidery cluster had been inaugurated in the Nilgiris that day. A cluster can bring buyers and makers together. Its effect on household earnings needs separate evidence.",
+          "ta": "நீலகிரியில் முதலாவது தோடர் பூத்தையல் கைவினைக் குழுமம் டிசம்பர் 2 அன்று தொடங்கப்பட்டதாக அன்றே பழங்குடியினர் விவகார அமைச்சகம் தெரிவித்தது. வாங்குபவர்களையும் கைவினைஞர்களையும் குழுமம் இணைக்க முடியும். குடும்ப வருமானத்தில் ஏற்படும் மாற்றத்தைத் தனியே மதிப்பிட வேண்டும்."
+        },
+        "modelEssay": {
+          "en": "Imagine a shop placing an order for fifty embroidered pieces before the tourist season. The quoted price may look attractive. Yet the artisan pays for thread, spends time discussing the sample and may wait weeks for the balance. A rise in the shop’s sales can coexist with a fall in the maker’s hourly earnings.\n\nA Nilgiris cluster could first help its members cost one sample together. Record the hours of stitching, the time spent revising a design and the cost of packing and transport. Set out who pays for a change requested after approval. An advance can cover materials, while a delivery receipt establishes when the balance falls due. Smaller producers can then judge whether to accept an order without borrowing to finance it.\n\nThere is also a decision that no price sheet can settle. Makers should decide which motifs may be adapted for a commercial order and how their authorship is acknowledged. A buyer seeking exclusive use of a pattern should explain the duration and scope in language the artisans understand. New designs can earn income while elders who teach the craft receive payment for their time.\n\nFor a district review, follow several orders from sample to final payment. Compare net earnings per hour, days awaiting payment and the share of orders that came back for rework. Ask artisans privately whether they could refuse a design change. Those answers reveal both the economic value and the freedom the cluster delivers.",
+          "ta": "சுற்றுலாப் பருவத்துக்காக ஒரு கடை ஐம்பது பூத்தையல் பொருட்களைக் கேட்பதாகக் கொள்வோம். கடை கூறும் விலை முதலில் நல்ல தொகையாகத் தோன்றலாம். ஆனால் நூல் வாங்கும் செலவு, மாதிரி வடிவத்தைத் திருத்தும் நேரம், மீதித் தொகைக்காகக் காத்திருக்கும் நாட்கள் ஆகியவை கைவினைஞரின் பங்காகின்றன. கடையில் விற்பனை அதிகரித்தாலும் தைத்தவரின் ஒரு மணி நேர வருவாய் குறையலாம்.\n\nஒரு மாதிரிப் பொருளுக்கான செலவை உறுப்பினர்கள் ஒன்றாகக் கணக்கிட நீலகிரிக் குழுமம் உதவலாம். தையல் நேரம், வடிவத் திருத்தம், பொதியிடுதல், போக்குவரத்து ஆகியவற்றைப் பதிவு செய்ய வேண்டும். மாதிரியை ஏற்ற பிறகு கடைக்காரர் மாற்றம் கேட்டால் செலவை யார் ஏற்பது என்பதை முன்பே எழுதிவைக்கலாம். மூலப்பொருள் வாங்க முன்பணமும், பொருளை ஒப்படைத்த நாளைக் காட்டும் ரசீதும் இருந்தால், கடன் வாங்காமல் அந்த வேலையை ஏற்க முடியுமா என்று சிறு உற்பத்தியாளர் முடிவு செய்யலாம்.\n\nஎந்த மரபு வடிவத்தை வணிகப் பொருளுக்கு மாற்றலாம், படைப்பாளியின் பெயரை எப்படிக் குறிப்பிட வேண்டும் என்பதைக் கைவினைஞர்களே தீர்மானிக்க வேண்டும். ஒரு வடிவத்தைத் தனக்கு மட்டுமே வழங்குமாறு வாங்குபவர் கேட்டால், எத்தனை காலம், எந்தப் பொருட்களுக்கு என்பதைக் கைவினைஞர்களுக்குப் புரியும் மொழியில் விளக்க வேண்டும். இளையவர்களுக்குத் தையல் கற்பிக்கும் மூத்தோரின் நேரத்துக்கும் ஊதியம் வழங்கலாம்.\n\nமாவட்ட அளவிலான ஆய்வில் சில கொள்முதல் ஆணைகளைத் தேர்ந்தெடுத்து, மாதிரி தயாரித்ததில் இருந்து முழுப் பணம் கிடைத்த நாள் வரை கண்காணிக்கலாம். செலவு போக ஒரு மணி நேரத்துக்குக் கிடைத்த தொகை, பணம் வர எடுத்த நாட்கள், திருத்தத்துக்காகத் திரும்பிவந்த பொருட்கள் ஆகியவற்றை ஒப்பிடலாம். விருப்பமற்ற வடிவ மாற்றத்தை மறுக்க முடிந்ததா என்று கைவினைஞர்களிடம் தனித்தனியே கேட்டால், வருமானத்தோடு முடிவெடுக்கும் உரிமையும் வளர்ந்ததா என்பது தெரியும்."
+        },
+        "conclusion": {
+          "en": "Assess the cluster by what artisans retain from an order and the choices they retain over their designs.",
+          "ta": "ஒரு கொள்முதல் ஆணையில் கைவினைஞருக்குக் கிடைக்கும் நிகர வருமானமும் வடிவத்தைப் பற்றிய முடிவெடுக்கும் உரிமையும் குழுமத்தின் பயனை அளவிட உதவும்."
+        },
+        "questions": [
+          {
+            "en": "Suggest two contractual safeguards for Toda artisans and explain how a district officer could assess their impact.",
+            "ta": "தோடர் கைவினைஞர்களுக்கான இரண்டு ஒப்பந்தப் பாதுகாப்புகளை முன்வைத்து, அவற்றின் பயனை மாவட்ட அலுவலர் எவ்வாறு மதிப்பிடலாம் என விளக்குக."
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Tamil Nadu economy and tribal welfare",
+          "TNPSC Group I Mains · Tamil society and cultural heritage"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Tribal Affairs · 2 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344890&lang=1&reg=3"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Agriculture & Farmers Welfare · 2 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344583&lang=1&reg=48"
+        },
+        {
+          "name": "Ministry of Tribal Affairs · 2 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344890&lang=1&reg=3"
+        }
+      ],
+      "generatedAt": "2026-12-03T02:08:49.503Z"
+    },
+    {
       "id": "2026-12-02",
       "date": "2026-12-02",
       "upsc": {
