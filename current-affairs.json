@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "upsc": {
+        "title": {
+          "en": "When should a district investigate an environmental health signal?",
+          "ta": "சுற்றுச்சூழல் சார்ந்த உடல்நலப் பாதிப்பை மாவட்ட நிர்வாகம் எப்போது ஆய்வு செய்ய வேண்டும்?"
+        },
+        "summary": {
+          "en": "A cluster of complaints can justify an investigation even when its cause is uncertain. The first task is to discover who was exposed, where and when.",
+          "ta": "ஒரே பகுதியில் பலர் உடல்நலக் குறைவைத் தெரிவித்தால் காரணம் உறுதியாகும் முன்பே ஆய்வைத் தொடங்கலாம். யார், எங்கே, எப்போது பாதிப்புக்கு உள்ளாகியிருக்கலாம் என்பதை முதலில் கண்டறிய வேண்டும்."
+        },
+        "background": {
+          "en": "A health ministry release on 3 December described a regional environmental health workshop held by AIIMS Guwahati and Pahlé India Foundation on 1–2 December. The district example below illustrates how officials might investigate a suspected exposure.",
+          "ta": "குவாஹாட்டி எய்ம்ஸ் நிறுவனமும் பஹ்லே இந்தியா அறக்கட்டளையும் டிசம்பர் 1, 2 தேதிகளில் நடத்திய சுற்றுச்சூழல் நலப் பயிலரங்கம் குறித்து மத்திய சுகாதார அமைச்சகம் டிசம்பர் 3 அன்று செய்தி வெளியிட்டது. கீழே வரும் மாவட்ட ஆய்வு ஓர் எடுத்துக்காட்டு."
+        },
+        "modelEssay": {
+          "en": "Suppose a hill district receives reports of cloudy water after a flood. The hospital records more stomach complaints that week. The coincidence warrants attention, but it cannot establish which water source, if any, caused the illness. Some families may have changed sources after the flood. Others may have fallen ill without reaching the hospital.\n\nA useful first inquiry starts with a map and a calendar. Health workers can record when symptoms began and which supplies households actually used. Engineers can mark interruptions, repairs and the dates of sampling. Comparing neighbourhoods served by different supplies helps identify patterns. A sample collected after a pipe was flushed says little about the water people drank two days earlier. The team should record that limitation alongside the result.\n\nPrecaution and proof need different thresholds. If inspection finds sewage entering a damaged pipe, the district can arrange an alternative supply while repairs and testing proceed. It should tell residents what prompted that decision, who will report the next results and when the arrangement will be reviewed. Publishing totals by locality can inform residents while protecting individual patients.\n\nThe investigation should end with a decision someone can check. Did repairs restore safe service to the last settlement on the line? Could households afford to collect the replacement water? Answering both questions turns environmental surveillance into a public service.",
+          "ta": "வெள்ளத்துக்குப் பின் குடிநீர் கலங்கலாக இருப்பதாக ஒரு மலை மாவட்டத்தில் புகார்கள் வருகின்றன எனக் கொள்வோம். அதே வாரத்தில் வயிற்றுக் கோளாறுக்காக மருத்துவமனைக்கு வருவோரும் அதிகரிக்கின்றனர். விசாரணையைத் தொடங்க இவை போதுமான காரணங்கள். எந்த நீராதாரத்தால் நோய் ஏற்பட்டது என்பதை இவை மட்டுமே நிறுவிவிடாது. வெள்ளத்துக்குப் பின் சில குடும்பங்கள் வேறு இடத்தில் நீர் எடுத்திருக்கலாம். நோயுற்ற சிலர் மருத்துவமனைக்கே வந்திருக்க மாட்டார்கள்.\n\nஆய்வுக்கு ஒரு வரைபடமும் நிகழ்வுகளின் காலவரிசையும் உதவும். அறிகுறிகள் தொடங்கிய நாளையும் குடும்பங்கள் உண்மையில் பயன்படுத்திய நீராதாரங்களையும் சுகாதாரப் பணியாளர்கள் பதிவு செய்யலாம். விநியோகம் தடைப்பட்ட நேரம், குழாய் பழுதுபார்த்த நாள், மாதிரி எடுத்த நேரம் ஆகியவற்றைப் பொறியாளர்கள் குறிக்கலாம். வெவ்வேறு குழாய்கள் வழியாக நீர் பெறும் குடியிருப்புகளை ஒப்பிடலாம். குழாயைச் சுத்தம் செய்த பிறகு எடுத்த மாதிரியைக் கொண்டு இரண்டு நாட்களுக்கு முன் மக்கள் குடித்த நீரின் தரத்தைத் தீர்மானிப்பது கடினம். இந்த வரம்பையும் ஆய்வு முடிவுடன் தெரிவிக்க வேண்டும்.\n\nசேதமான குழாயில் கழிவுநீர் புகுவது தெரியவந்தால், பழுதுபார்ப்பும் பரிசோதனையும் நடைபெறும் காலத்தில் மாற்றுக் குடிநீர் வழங்கலாம். இந்த ஏற்பாடு ஏன் தேவைப்பட்டது, அடுத்த முடிவை யார் எப்போது தெரிவிப்பார் என்பதை மக்களுக்கு விளக்க வேண்டும். நோயாளிகளின் பெயர்களை வெளியிடாமல் குடியிருப்பு வாரியாக எண்ணிக்கைகளைப் பகிரலாம்.\n\nகுழாயின் கடைசியில் உள்ள குடியிருப்புக்கும் பாதுகாப்பான நீர் மீண்டும் கிடைத்ததா? இடைப்பட்ட நாட்களில் மாற்றுத் தண்ணீர் எடுத்து வருவதற்கான செலவை அந்தக் குடும்பங்களால் சமாளிக்க முடிந்ததா? இவற்றுக்கும் விடை கிடைத்தால்தான் ஆய்வின் பயன் மக்களைச் சென்றடைந்ததை நிர்வாகம் அறிய முடியும்."
+        },
+        "conclusion": {
+          "en": "Act on credible hazards, keep testing the causal explanation and report when dependable service returns.",
+          "ta": "நம்பத்தகுந்த அபாய அறிகுறி தென்பட்டால் நடவடிக்கை எடுக்க வேண்டும். காரணம் பற்றிய ஆய்வைத் தொடர்ந்து, நம்பகமான விநியோகம் எப்போது மீண்டது என்பதையும் தெரிவிக்க வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Why does the date of sampling matter when investigating a suspected exposure after a flood?",
+            "ta": "வெள்ளத்துக்குப் பின் குடிநீரால் பாதிப்பு ஏற்பட்டதா என ஆராயும்போது மாதிரி எடுத்த தேதி ஏன் முக்கியம்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Public health governance",
+          "GS III · Environmental pollution and disaster management"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Health and Family Welfare · 3 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345206&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Keeping everyday life moving during a Madurai temple visit",
+          "ta": "திருப்பரங்குன்றத்தில் சிறப்பு வருகையின்போது உள்ளூர் மக்களின் அன்றாடப் பயணம்"
+        },
+        "summary": {
+          "en": "A temporary change in temple-area transport has different costs for a pilgrim, a flower seller and a resident making a routine journey.",
+          "ta": "கோயில் பகுதியில் செய்யப்படும் தற்காலிகப் போக்குவரத்து மாற்றம் பக்தர், பூ வியாபாரி, தினமும் பயணம் செய்யும் உள்ளூர்வாசி ஆகியோருக்கு வெவ்வேறு செலவுகளை ஏற்படுத்துகிறது."
+        },
+        "background": {
+          "en": "On 3 December the Prime Minister’s Office announced a visit to the Subramaniya Swami Temple at Thiruparankundram in Madurai scheduled for 6 December. The measures discussed below are proposals for a local planning exercise.",
+          "ta": "மதுரை திருப்பரங்குன்றம் சுப்பிரமணிய சுவாமி கோயிலுக்கு டிசம்பர் 6 அன்று பிரதமர் வரத் திட்டமிடப்பட்டுள்ளதாக டிசம்பர் 3 அன்று பிரதமர் அலுவலகம் அறிவித்தது. கீழே கூறப்படுபவை உள்ளூர் நிர்வாகத்துக்கான திட்டமிடல் பரிந்துரைகள்."
+        },
+        "modelEssay": {
+          "en": "For a visitor, moving a bus stop may add ten minutes to a single journey. For a flower seller carrying baskets, the same change may mean paying a porter twice a day. People attending a temple and people living nearby share the same streets, but a notice drafted for one group may leave the other guessing how to reach work.\n\nBefore changing a stop, the city and the bus operator could walk the proposed route with a conductor, a vendor and a wheelchair user. Is there a level place to board? Can someone arriving by one bus find the return service without asking several strangers? A simple Tamil notice at the old stop should name a familiar landmark at the new one and state when ordinary service is expected to resume. Conductors need the same information as passengers.\n\nTrade deserves its own conversation. A temporary vending space may appear adequate on a map but be too far from customers for flowers to sell before they wilt. Asking sellers about delivery hours and testing a location with them costs little. Clear terms for returning to their usual places can prevent a temporary arrangement from becoming an indefinite loss of income.\n\nAfterwards, compare scheduled and actual restoration times, listen to passengers who missed connections and record traders’ experience of the alternative space. The next event then begins with local knowledge gathered from the people who carried the cost of the last one.",
+          "ta": "வெளியூரிலிருந்து வரும் பக்தருக்குப் பேருந்து நிறுத்தத்தை மாற்றியதால் ஒருமுறை பத்து நிமிடம் கூடுதலாக நடக்க வேண்டியிருக்கலாம். பூக்கூடை சுமக்கும் வியாபாரிக்கோ அதே மாற்றத்தால் நாளுக்கு இருமுறை சுமைக்கூலி கொடுக்க வேண்டியிருக்கலாம். கோயிலுக்கு வருவோரும் அங்கு வசிப்போரும் ஒரே தெருவைப் பயன்படுத்தினாலும் வேலைக்குச் செல்லும் உள்ளூர்வாசிக்குத் தேவைப்படும் தகவல் வேறு.\n\nநிறுத்தத்தை மாற்றுவதற்கு முன் மாநகராட்சியினரும் போக்குவரத்துக் கழகத்தினரும் ஒரு நடத்துநர், ஒரு வியாபாரி, சக்கர நாற்காலி பயன்படுத்தும் ஒருவர் ஆகியோருடன் புதிய வழியை நேரில் பார்க்கலாம். பேருந்தில் ஏறுவதற்குச் சமதளம் இருக்கிறதா? வந்திறங்கியவர் திரும்பிச் செல்லும் பேருந்து எங்கே நிற்கும் என்பதை எளிதில் அறிய முடியுமா? பழைய நிறுத்தத்தில் வைக்கப்படும் தமிழ் அறிவிப்பில் புதிய இடத்துக்கு அருகிலுள்ள பழக்கமான அடையாளத்தையும் வழக்கமான சேவை மீண்டும் தொடங்கும் என எதிர்பார்க்கப்படும் நேரத்தையும் குறிப்பிடலாம். நடத்துநர்களுக்கும் இதே தகவல் போய்ச்சேர வேண்டும்.\n\nவியாபாரிகளுடன் தனியாகக் கலந்துரையாடுவதும் அவசியம். வரைபடத்தில் போதுமானதாகத் தோன்றும் மாற்று விற்பனை இடம் வாடிக்கையாளர்களிடமிருந்து தொலைவில் இருந்தால் பூக்கள் வாடுமுன் விற்பனையாகாது. சரக்கு வந்து சேரும் நேரத்தைக் கேட்டு, மாற்று இடத்தை வியாபாரிகளுடன் பார்வையிடலாம். பழைய இடத்துக்கு எப்போது திரும்பலாம் என்பதை முன்கூட்டியே தெரிவித்தால் வருமான இழப்பு எவ்வளவு காலம் நீடிக்கும் என்ற நிச்சயமின்மை குறையும்.\n\nநிகழ்வுக்குப் பிறகு வழக்கமான பேருந்து சேவை அறிவித்த நேரத்தில் மீண்டதா எனக் கணக்கிடலாம். இணைப்புப் பேருந்தைத் தவறவிட்ட பயணிகளிடமும் மாற்று இடத்தில் விற்றவர்களிடமும் அனுபவத்தைக் கேட்கலாம். அடுத்த முறை திட்டமிடும்போது இந்தத் தெருக்களை அன்றாடம் பயன்படுத்துவோரின் அனுபவம் நிர்வாகத்துக்குக் கைகொடுக்கும்."
+        },
+        "conclusion": {
+          "en": "A workable temporary arrangement lets residents find their bus, earn their living and know when normal access will return.",
+          "ta": "பேருந்தை எங்கே பிடிப்பது, தொழிலை எங்கே தொடர்வது, வழக்கமான இடத்துக்கு எப்போது திரும்புவது என்பவை மக்களுக்குத் தெளிவாக இருந்தால் தற்காலிக ஏற்பாடு பயனளிக்கும்."
+        },
+        "questions": [
+          {
+            "en": "How could Madurai assess the cost of a temporary bus-stop change to passengers and small traders?",
+            "ta": "ஒரு தற்காலிகப் பேருந்து நிறுத்த மாற்றத்தால் பயணிகளுக்கும் சிறு வியாபாரிகளுக்கும் ஏற்படும் செலவை மதுரை நிர்வாகம் எவ்வாறு மதிப்பிடலாம்?"
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Tamil Nadu urban administration",
+          "TNPSC Group I Mains · Local economy and inclusive development"
+        ],
+        "sources": [
+          {
+            "name": "Prime Minister’s Office · 3 December 2026",
+            "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-andhra-pradesh-and-tamil-nadu-from-4-6-december/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Health and Family Welfare · 3 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345206&lang=2&reg=48"
+        },
+        {
+          "name": "Prime Minister’s Office · 3 December 2026",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-andhra-pradesh-and-tamil-nadu-from-4-6-december/"
+        }
+      ],
+      "generatedAt": "2026-12-04T04:08:00.698Z"
+    },
+    {
       "id": "2026-12-03",
       "date": "2026-12-03",
       "upsc": {
