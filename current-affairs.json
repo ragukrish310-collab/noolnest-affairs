@@ -1,6 +1,105 @@
 {
   "records": [
     {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "upsc": {
+        "title": {
+          "en": "What does a fair tax notice ask of its reader?",
+          "ta": "நியாயமான வரி அறிவிப்பு எதைத் தெளிவுபடுத்த வேண்டும்?"
+        },
+        "summary": {
+          "en": "The design of a tax enquiry affects both collection costs and a citizen’s ability to correct a mistake.",
+          "ta": "வரி தொடர்பான விளக்கக் கோரிக்கையின் வடிவம், வரி வசூல் செலவையும் தவறைத் திருத்தக் குடிமகனுக்குள்ள வாய்ப்பையும் பாதிக்கிறது."
+        },
+        "background": {
+          "en": "On 7 December the Lok Sabha Speaker emphasised dignity and trust in tax administration. The following example considers how those principles could shape the first communication a taxpayer receives.",
+          "ta": "டிசம்பர் 7 அன்று வரி நிர்வாகத்தில் கண்ணியமும் நம்பிக்கையும் முக்கியம் என்று மக்களவைத் தலைவர் வலியுறுத்தினார். வரி செலுத்துபவருக்கு முதலில் அனுப்பப்படும் கடிதத்தில் இந்தக் கோட்பாடுகள் எவ்வாறு வெளிப்படலாம் என்பதைப் பின்வரும் எடுத்துக்காட்டு ஆராய்கிறது."
+        },
+        "modelEssay": {
+          "en": "Imagine that a shopkeeper has entered the same receipt twice in a return. A mismatch might also arise because a third party supplied an incorrect figure. The officer who first sees a discrepancy cannot yet tell which explanation fits. The wording of the first letter should leave room for either answer.\n\nA useful notice identifies the period, the two figures being compared and the document that would resolve the difference. Someone reading it after closing shop should be able to find the disputed entry without hiring an intermediary simply to interpret the letter. An officer can protect unrelated third-party information while giving enough detail for a meaningful reply. Acknowledging receipt of that reply would spare both parties a second round of correspondence.\n\nThere is a trade-off in automation. A standard template can spare thousands of people an inconsistent request. A poorly chosen rule can also send thousands of identical errors. Review a sample of closed cases to see how many discrepancies disappeared once the department corrected its own records. Where that pattern recurs, fix the matching rule before increasing the volume of notices.\n\nCollections alone cannot show whether the process was fair. Track time to correction, repeated requests for the same document and the reasons decisions change on review. A department that can explain both its demand and its own mistake earns cooperation on the next enquiry.",
+          "ta": "ஒரு கடைக்காரர் ஒரே ரசீதைத் தவறுதலாக இரண்டு முறை கணக்கில் சேர்த்திருக்கலாம். வேறொரு நிறுவனம் அளித்த தொகை தவறாக இருந்தாலும் கணக்குகளில் வேறுபாடு தோன்றலாம். வேறுபாட்டை முதலில் காணும் அலுவலருக்கு எந்த விளக்கம் சரி என்பது உடனே தெரியாது. இரு வாய்ப்புகளையும் கருத்தில் கொண்டே முதல் கடிதம் அமைய வேண்டும்.\n\nஎந்தக் காலத்துக்கான கணக்கு, எந்த இரு தொகைகளுக்கிடையே வேறுபாடு உள்ளது, அதைத் தெளிவுபடுத்த எந்த ஆவணம் உதவும் என்பதை அறிவிப்பில் குறிப்பிடலாம். கடையை மூடிவிட்டு இரவில் கடிதத்தைப் படிப்பவர், அதன் பொருளைப் புரிந்துகொள்வதற்காகவே ஒருவருக்குக் கட்டணம் செலுத்தாமல் சம்பந்தப்பட்ட பதிவைக் கண்டுபிடிக்க முடிய வேண்டும். பிறருடைய தேவையற்ற தனிப்பட்ட விவரங்களை வெளியிடாமலேயே பதிலளிக்கத் தேவையான தகவலைத் தர முடியும். பதில் கிடைத்ததற்கு ஒப்புதல் அனுப்பினால் இரு தரப்பினருக்கும் மீண்டும் கடிதம் எழுதும் வேலை குறையும்.\n\nஒரே மாதிரிக் கடித வடிவம் அலுவலருக்கு அலுவலர் கோரிக்கை மாறுவதைத் தடுக்க உதவும். ஆனால் கணக்குகளை ஒப்பிடும் விதியில் தவறு இருந்தால் அதே தவறுடன் ஆயிரக்கணக்கான கடிதங்கள் செல்லக்கூடும். முடிவுற்ற கோப்புகளில் சிலவற்றை ஆய்வு செய்து, துறை தன் பதிவைத் திருத்தியவுடன் எத்தனை வேறுபாடுகள் மறைந்தன என்று பார்க்கலாம். ஒரே பிழை தொடர்ந்தால் மேலும் அறிவிப்புகளை அனுப்புமுன் ஒப்பீட்டு விதியைத் திருத்த வேண்டும்.\n\nவசூலான தொகையுடன் தவறைத் திருத்த எடுத்த நேரம், ஒரே ஆவணம் மீண்டும் கேட்கப்பட்ட முறை, மறுஆய்வில் முடிவு மாறிய காரணம் ஆகியவற்றையும் கண்காணிக்கலாம். தன் கோரிக்கையையும் தன் தவறையும் விளக்கக்கூடிய துறை அடுத்த விசாரணையில் மக்களின் ஒத்துழைப்பைப் பெறும்."
+        },
+        "conclusion": {
+          "en": "A fair enquiry makes the discrepancy understandable and provides a workable route to correct either party’s records.",
+          "ta": "இரு தரப்பில் யாருடைய பதிவில் தவறு இருந்தாலும் அதைத் திருத்த வழி தருவதும், வேறுபாட்டை எளிதில் புரியவைப்பதும் நியாயமான விசாரணையின் அடையாளங்கள்."
+        },
+        "questions": [
+          {
+            "en": "Which two indicators could reveal avoidable costs imposed by tax enquiries on small businesses?",
+            "ta": "வரி விசாரணைகளால் சிறு வணிகங்களுக்கு ஏற்படும் தவிர்க்கக்கூடிய செலவை எந்த இரண்டு அளவீடுகள் வெளிப்படுத்தும்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Accountability in governance",
+          "GS IV · Ethics in public administration"
+        ],
+        "sources": [
+          {
+            "name": "Lok Sabha Secretariat · 7 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346537&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Bringing Chola copper plates into a Tamil Nadu classroom",
+          "ta": "சோழர் செப்பேடுகளைத் தமிழக வகுப்பறைக்குக் கொண்டுவருவது எப்படி?"
+        },
+        "summary": {
+          "en": "The return of a historical object creates an opportunity to widen access to its text while conserving the original.",
+          "ta": "வரலாற்றுப் பொருள் நாடு திரும்பும்போது, மூலப்பொருளைப் பாதுகாத்தபடியே அதிலுள்ள வாசகங்களைப் பலரும் படிக்க வழி செய்யலாம்."
+        },
+        "background": {
+          "en": "On 16 May India and the Netherlands welcomed the return of Chola copper plates from Leiden University. On 7 December the Prime Minister’s Office mentioned Chola-era plates at the India Biennale inauguration in Delhi. The two reports document different events. Identifying a particular exhibit requires its catalogue entry.",
+          "ta": "மே 16 அன்று லைடன் பல்கலைக்கழகத்திலிருந்து சோழர் செப்பேடுகள் இந்தியாவுக்குத் திரும்பியதை இந்தியா–நெதர்லாந்து கூட்டறிக்கை வரவேற்றது. டிசம்பர் 7 அன்று டெல்லியில் இந்தியா பியனாலே தொடங்கியபோது காட்சியில் இருந்த சோழர் காலச் செப்பேடுகளைப் பிரதமர் அலுவலகச் செய்தி குறிப்பிட்டது. இவை வெவ்வேறு நிகழ்வுகள். ஒரு குறிப்பிட்ட காட்சிப்பொருளின் அடையாளத்தை உறுதிப்படுத்த அதன் பட்டியல் பதிவு தேவை."
+        },
+        "modelEssay": {
+          "en": "A pupil in Thanjavur sees a copper plate behind glass. She can recognise the material and admire the lettering, but what would let her read even one line? The answer calls for cooperation between conservators, inscription specialists and teachers. Each brings something a photograph alone cannot supply.\n\nFor one selected passage, a museum could provide an enlarged image, a transcription that follows the original line breaks, and a modern Tamil explanation. Mark a damaged character wherever scholars cannot confidently read it. Ask pupils to match one recurring group of letters to the transcription. The exercise shows how an interpretation is built and why a missing stroke can leave room for disagreement.\n\nHandling the original repeatedly risks wear. A clearly labelled replica can let pupils examine the arrangement of the plates, while high-resolution images carry the text to schools far from the exhibition. Printed sheets lend themselves to paired reading even where a classroom has no dependable internet connection. Each copy should name the collection and carry the same stable object number so that a teacher can trace later corrections.\n\nMeasure the outcome with a modest task. Can a pupil point to the part of the inscription that supports a statement, and say which part of the account comes from the modern editor? A returned object then contributes to historical learning in Tamil Nadu long after a temporary exhibition closes.",
+          "ta": "தஞ்சாவூரைச் சேர்ந்த ஒரு மாணவி கண்ணாடிப் பேழைக்குள் ஒரு செப்பேட்டைப் பார்க்கிறார். அது செம்பால் ஆனது என்று சொல்லலாம். எழுத்துகளின் அழகையும் ரசிக்கலாம். ஆனால் அதில் ஒரு வரியையாவது அவரே வாசிக்க எது உதவும்? தொல்பொருள் பாதுகாப்பாளர், கல்வெட்டாய்வாளர், ஆசிரியர் ஆகிய மூவரும் இணைந்தால் இதற்கு வழி காணலாம்.\n\nதேர்ந்தெடுத்த ஒரு பகுதிக்குப் பெரிதாக்கப்பட்ட படம், மூலத்தின் வரிசையைப் பின்பற்றி இன்றைய எழுத்துருவில் எழுதப்பட்ட படி, எளிய தமிழில் பொருள் விளக்கம் ஆகியவற்றை அருகருகே தரலாம். சேதமடைந்த எழுத்தைப் படிப்பதில் உறுதியில்லை என்றால் அந்த இடத்தைக் குறிக்க வேண்டும். மீண்டும் வரும் எழுத்துத் தொகுதியைப் படத்தில் கண்டுபிடித்து எழுத்துப்படியுடன் பொருத்துமாறு மாணவர்களைக் கேட்கலாம். ஆய்வாளர் எவ்வாறு பொருள் கொள்கிறார், ஓர் எழுத்துக்கோடு அழிந்தாலும் ஏன் மாறுபட்ட வாசிப்புகள் தோன்றுகின்றன என்பவை இதன் மூலம் விளங்கும்.\n\nமூலச் செப்பேட்டை அடிக்கடி கையாள்வதால் தேய்மானம் ஏற்படலாம். நகல் என்று தெளிவாகக் குறிக்கப்பட்ட மாதிரியைக் கொண்டு தகடுகளின் அமைப்பை மாணவர்கள் பார்க்கலாம். நுணுக்கமான படங்கள் கண்காட்சியிலிருந்து தொலைவில் உள்ள பள்ளிகளுக்கும் வாசகத்தைக் கொண்டுசெல்லும். இணைய வசதி சீராக இல்லாத வகுப்பிலும் அச்சுத்தாளை இருவர் சேர்ந்து படிக்கலாம். பின்னர் ஆய்வாளர்கள் வாசிப்பைத் திருத்தினால் ஆசிரியர் அதைக் கண்டறியும் வகையில் ஒவ்வொரு நகலிலும் சேகரிப்பின் பெயரும் பொருளின் அடையாள எண்ணும் இருக்க வேண்டும்.\n\nஒரு வரலாற்றுச் செய்திக்கு ஆதாரமாக இருக்கும் வரியை மாணவியால் சுட்டிக்காட்ட முடியுமா? எந்த விளக்கம் இன்றைய பதிப்பாசிரியர் சேர்த்தது என்று கூற முடியுமா? இவற்றைப் பார்த்தால் பாடத்தின் பயன் தெரியும். கண்காட்சி முடிந்த பிறகும் நாடு திரும்பிய ஒரு செப்பேடு தமிழகத்தில் வரலாற்றுக் கல்விக்கு உதவும்."
+        },
+        "conclusion": {
+          "en": "Conservation and public access can reinforce each other when every teaching copy can be traced to a documented original.",
+          "ta": "பாடத்துக்குப் பயன்படுத்தும் ஒவ்வொரு நகலையும் பதிவுசெய்யப்பட்ட மூலத்துடன் தொடர்புபடுத்த முடிந்தால், பாதுகாப்பும் பொதுமக்களின் அணுகலும் ஒன்றுக்கொன்று துணைபுரியும்."
+        },
+        "questions": [
+          {
+            "en": "How would you help a class distinguish a copper-plate inscription from a modern editor’s reading of it?",
+            "ta": "செப்பேட்டின் மூல வாசகத்தையும் இன்றைய பதிப்பாசிரியரின் வாசிப்பையும் வேறுபடுத்திக் காண வகுப்பில் என்ன பயிற்சி அளிப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · History and cultural heritage of Tamil Nadu",
+          "TNPSC Group I Mains · Epigraphic sources for Chola history"
+        ],
+        "sources": [
+          {
+            "name": "Prime Minister’s Office · 7 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346802&lang=1&reg=3"
+          },
+          {
+            "name": "India–Netherlands joint statement · 16 May 2026",
+            "url": "https://www.government.nl/documents/2026/05/16/joint-statement-by-india-and-the-netherlands"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Lok Sabha Secretariat · 7 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346537&lang=2&reg=48"
+        },
+        {
+          "name": "Prime Minister’s Office · 7 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346802&lang=1&reg=3"
+        },
+        {
+          "name": "India–Netherlands joint statement · 16 May 2026",
+          "url": "https://www.government.nl/documents/2026/05/16/joint-statement-by-india-and-the-netherlands"
+        }
+      ],
+      "generatedAt": "2026-12-08T01:31:51.488Z"
+    },
+    {
       "id": "2026-12-07",
       "date": "2026-12-07",
       "upsc": {
