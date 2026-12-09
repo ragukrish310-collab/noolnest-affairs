@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "upsc": {
+        "title": {
+          "en": "Who will buy the output of a green hydrogen project?",
+          "ta": "பசுமை ஹைட்ரஜன் திட்டத்தில் உற்பத்தியாகும் ஹைட்ரஜனை யார் வாங்குவார்கள்?"
+        },
+        "summary": {
+          "en": "A regional hydrogen project needs buyers whose demand can sustain shared infrastructure. Climate benefits also depend on the electricity used and the fuel displaced.",
+          "ta": "ஒரு பிராந்திய ஹைட்ரஜன் திட்டத்தின் பொதுக் கட்டமைப்பைத் தாங்கும் அளவுக்கு வாங்குவோரிடம் தேவை இருக்க வேண்டும். பயன்படுத்தும் மின்சாரமும் மாற்றப்படும் எரிபொருளும் அதன் காலநிலைப் பயனைத் தீர்மானிக்கின்றன."
+        },
+        "background": {
+          "en": "On 8 December India and EU participants held an online workshop on hydrogen valleys, regional networks connecting production and use. Participants exchanged project experience and explored cooperation. The workshop was a discussion, with no commissioning of a plant reported.",
+          "ta": "டிசம்பர் 8 அன்று இந்தியா மற்றும் ஐரோப்பிய ஒன்றியப் பிரதிநிதிகள் ஹைட்ரஜன் உற்பத்தியையும் பயன்பாட்டையும் ஒரு பகுதியில் இணைக்கும் திட்டங்கள் குறித்து இணையவழிப் பயிலரங்கில் விவாதித்தனர். திட்ட அனுபவங்களைப் பகிர்ந்து ஒத்துழைப்புக்கான வாய்ப்புகளை ஆராய்ந்தனர். புதிய ஆலை செயல்படத் தொடங்கியதாக அந்தச் செய்தி கூறவில்லை."
+        },
+        "modelEssay": {
+          "en": "Consider an industrial district with a fertiliser producer already buying hydrogen and a bus operator considering a new fleet. The first buyer can show last year’s invoices. The second can only estimate demand until it chooses its vehicles. Treating both forecasts as firm orders could leave a publicly supported plant running well below capacity.\n\nStart by asking each buyer how much it needs, when it needs it and what it pays for the competing supply. A long-term purchase agreement can reduce uncertainty for the producer, but a price guarantee transfers part of the risk to whoever funds it. Publish the assumptions behind that guarantee. Test what happens if the largest customer closes for maintenance or if electricity becomes expensive during a dry season.\n\nThe climate calculation has a different denominator. For each unit delivered, account for electricity consumption, its source, and transport to the customer. Then identify what the buyer actually stopped using. A project can sell its entire output and still deliver a smaller emissions saving than expected. A comparison with direct electrification is especially useful where both options can perform the same task.\n\nA staged investment allows the district to learn. A first contract could support limited capacity while engineers and customers measure delivered cost and reliability. Later expansion would then rest on observed purchases and emissions savings, giving taxpayers a clearer account of what their support has bought.",
+          "ta": "ஏற்கெனவே ஹைட்ரஜன் வாங்கும் உர ஆலையும் புதிய பேருந்துகளை வாங்குவது குறித்துப் பரிசீலிக்கும் போக்குவரத்து நிறுவனமும் ஒரே தொழில் மாவட்டத்தில் இருப்பதாகக் கொள்வோம். உர ஆலையால் கடந்த ஆண்டின் கொள்முதல் ரசீதுகளைக் காட்ட முடியும். எந்தப் பேருந்தை வாங்குவது என்று முடிவு செய்யும்வரை போக்குவரத்து நிறுவனத்தால் தேவையை மதிப்பிட மட்டுமே முடியும். இரண்டையும் உறுதியான ஆர்டர்களாகக் கணக்கிட்டால், பொதுநிதி உதவி பெற்ற ஆலை அதன் திறனில் ஒரு பகுதியை மட்டுமே பயன்படுத்தும் நிலை வரலாம்.\n\nஒவ்வொரு நிறுவனத்துக்கும் எவ்வளவு தேவை, எப்போது தேவை, இப்போது பயன்படுத்தும் மாற்றுப் பொருளுக்கு என்ன விலை கொடுக்கிறது என்பதைக் கேட்க வேண்டும். நீண்டகாலக் கொள்முதல் ஒப்பந்தம் உற்பத்தியாளரின் நிச்சயமின்மையைக் குறைக்கலாம். ஆனால் விலைக்கு உத்தரவாதம் அளிப்பவர் அந்த இடரின் ஒரு பகுதியை ஏற்கிறார். பெரிய வாடிக்கையாளர் பராமரிப்புக்காக ஆலையை நிறுத்தினாலோ, வறண்ட பருவத்தில் மின்சார விலை உயர்ந்தாலோ கணக்கு எப்படி மாறும் என்பதை முன்கூட்டியே வெளியிடலாம்.\n\nகாலநிலைப் பயனைக் கணக்கிட வேறு விவரங்கள் தேவை. வாங்குபவரிடம் சென்றடையும் ஒவ்வொரு கிலோகிராம் ஹைட்ரஜனுக்கும் செலவான மின்சாரம், அதன் மூலம், போக்குவரத்துக்குத் தேவையான ஆற்றல் ஆகியவற்றைக் கணக்கிட வேண்டும். வாங்குபவர் எந்த எரிபொருளைப் பயன்படுத்துவதை உண்மையில் குறைத்தார் என்பதையும் பார்க்க வேண்டும். உற்பத்தியான அனைத்தும் விற்றாலும் எதிர்பார்த்த அளவு உமிழ்வு குறையாமல் போகலாம். ஒரே பணிக்கு நேரடியாக மின்சாரத்தையும் பயன்படுத்த முடிந்தால் அந்த வாய்ப்புடன் ஒப்பிடலாம்.\n\nமுதல் ஒப்பந்தத்துக்கு ஏற்ற அளவில் உற்பத்தியைத் தொடங்கி, வாடிக்கையாளரிடம் சேரும் வரையிலான செலவையும் விநியோக நம்பகத்தன்மையையும் அளவிடலாம். உண்மையான கொள்முதலும் உமிழ்வுக் குறைப்பும் அடுத்த கட்ட விரிவாக்கத்துக்கு அடிப்படையாக இருந்தால் பொதுநிதியால் கிடைத்த பயனை விளக்க முடியும்."
+        },
+        "conclusion": {
+          "en": "Separate confirmed demand from forecasts and test climate gains against the use that hydrogen actually replaces.",
+          "ta": "உறுதியான தேவையையும் எதிர்பார்க்கப்படும் தேவையையும் தனித்தனியே மதிப்பிட்டு, ஹைட்ரஜன் உண்மையில் மாற்றிய பயன்பாட்டைக் கொண்டு உமிழ்வுக் குறைப்பைக் கணக்கிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "What evidence should a government seek before underwriting a regional hydrogen purchase agreement?",
+            "ta": "பிராந்திய ஹைட்ரஜன் கொள்முதல் ஒப்பந்தத்துக்கு அரசு உத்தரவாதம் அளிக்குமுன் என்ன சான்றுகளைக் கேட்க வேண்டும்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Energy infrastructure and climate change",
+          "GS II · India–EU cooperation"
+        ],
+        "sources": [
+          {
+            "name": "Office of the Principal Scientific Adviser · 8 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347152&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What would persuade an Ambattur workshop to order a printed metal part?",
+          "ta": "உலோக முப்பரிமாண அச்சில் உருவான பாகத்தை அம்பத்தூர் தொழிற்கூடம் எப்போது வாங்கும்?"
+        },
+        "summary": {
+          "en": "A small manufacturer can compare two production methods by the cost and delivery time of parts that pass inspection.",
+          "ta": "தரச் சோதனையில் தேர்ச்சி பெறும் பாகங்களின் செலவையும் அவற்றைப் பெற ஆகும் நேரத்தையும் கொண்டு ஒரு சிறு நிறுவனம் இரு உற்பத்தி முறைகளை ஒப்பிடலாம்."
+        },
+        "background": {
+          "en": "On 8 December the science ministry reported a ₹6.7 crore support agreement with Chennai’s ThinkMetal for a metal additive manufacturing project costing ₹13.41 crore. Faster production and lower costs are project targets. The Ambattur order below is hypothetical.",
+          "ta": "சென்னையைச் சேர்ந்த திங்க்மெட்டல் நிறுவனத்தின் உலோக முப்பரிமாண அச்சுத் திட்டத்துக்கு ரூ.6.7 கோடி நிதியுதவி அளிக்கும் ஒப்பந்தம் குறித்து மத்திய அறிவியல் அமைச்சகம் செய்தி வெளியிட்டது. டிசம்பர் 8 அன்று வெளியான அச்செய்தியின்படி மொத்தத் திட்டச் செலவு ரூ.13.41 கோடி. வேகத்தை அதிகரிப்பதும் செலவைக் குறைப்பதும் திட்ட இலக்குகள். கீழே வரும் அம்பத்தூர் ஆர்டர் ஓர் எடுத்துக்காட்டு."
+        },
+        "modelEssay": {
+          "en": "An Ambattur workshop needs a dozen fixtures to hold workpieces steady. Its usual supplier machines them from solid stock. Another supplier offers to print them in metal. The owner’s first question should be when twelve usable fixtures can reach the workbench. A machine’s fastest print time covers only one stage of that journey.\n\nFor a pilot order, give both suppliers the same drawing, dimensions and acceptance test. Record preparation, finishing, inspection, transport and time spent correcting defects. If eleven fixtures pass and the twelfth needs rework, count the delay against the whole order whenever the customer needs a complete set. Divide the final bill by the number accepted. Repeat the comparison for a larger batch: a conventional tool that was too expensive for twelve pieces may pay for itself over several hundred.\n\nAccess matters for Tamil Nadu’s small firms. A shared testing centre could publish its charges and turnaround times so a workshop can try a part before buying equipment. A polytechnic could have trainees interpret inspection reports alongside machinists. Someone must also be able to explain a failed result, change the drawing with the customer’s approval and keep a record of the revision.\n\nA public review of the pilot should ask whether an independent buyer placed a repeat order at the quoted price. That decision brings quality, cost and punctual delivery into one test while leaving room for different processes to suit different production runs.",
+          "ta": "அம்பத்தூரில் உள்ள ஒரு தொழிற்கூடத்துக்கு வேலைப்பொருளை அசையாமல் பிடிக்கப் பன்னிரண்டு பிடிப்புச் சாதனங்கள் தேவை எனக் கொள்வோம். வழக்கமான விற்பனையாளர் திட உலோகத்தை இயந்திரத்தில் செதுக்கி அவற்றை உருவாக்குகிறார். இன்னொரு நிறுவனம் உலோகத்தை அடுக்கடுக்காக அச்சிட்டு வழங்க முன்வருகிறது. பயன்படுத்தத் தகுதியான பன்னிரண்டு சாதனங்களும் எப்போது வேலை மேசைக்கு வந்து சேரும் என்பதே உரிமையாளரின் முதல் கேள்வியாக இருக்கும். அச்சு இயங்கும் நேரம் அந்தக் கால அளவின் ஒரு பகுதி மட்டுமே.\n\nசோதனை ஆர்டரில் இரண்டு நிறுவனங்களுக்கும் ஒரே வரைபடம், அளவுகள், ஏற்புச் சோதனை ஆகியவற்றை வழங்கலாம். தயாரிப்பு முன்னேற்பாடு, மேற்பரப்பைச் செம்மைப்படுத்துதல், தர ஆய்வு, போக்குவரத்து, குறைகளைத் திருத்துதல் ஆகியவற்றுக்கு ஆகும் நேரத்தைப் பதிவு செய்ய வேண்டும். பதினொன்று தேறி ஒன்று திருத்தத்துக்குச் சென்றால், முழுத் தொகுப்பும் தேவைப்படும் வாடிக்கையாளருக்கு ஆர்டர் இன்னும் நிறைவடையவில்லை. இறுதிச் செலவை ஏற்கப்பட்ட பாகங்களின் எண்ணிக்கையால் வகுத்தால் ஒரு பாகத்துக்கான செலவு தெரியும். பன்னிரண்டு பாகங்களுக்குச் செலவு மிகுந்ததாகத் தோன்றிய வழக்கமான கருவி, பல நூறு பாகங்களுக்குப் பயன்படுத்தும்போது சிக்கனமாக இருக்கலாம்.\n\nதமிழகச் சிறு நிறுவனங்கள் சோதனை வசதியைப் பெறுவதும் முக்கியம். பொதுப் பயன்பாட்டுத் தர ஆய்வு மையம் தனது கட்டணத்தையும் முடிவு கிடைக்கும் காலத்தையும் வெளியிட்டால், இயந்திரம் வாங்குவதற்கு முன்பே ஒரு பாகத்தைச் சோதித்துப் பார்க்கலாம். பாலிடெக்னிக் மாணவர்கள் இயந்திரத் தொழிலாளர்களுடன் சேர்ந்து ஆய்வறிக்கையைப் படிக்கலாம். பாகம் நிராகரிக்கப்பட்ட காரணத்தை விளக்கவும், வாடிக்கையாளர் ஒப்புதலுடன் வரைபடத்தைத் திருத்தவும், என்ன மாறியது என்பதைப் பதிவு செய்யவும் திறன் வேண்டும்.\n\nசோதனை முடிந்த பிறகு, அறிவித்த விலைக்கே அதே வாடிக்கையாளர் மீண்டும் ஆர்டர் கொடுத்தாரா என்று கேட்கலாம். தரம், விலை, நேரத்துக்குள் விநியோகம் ஆகிய மூன்றும் வாங்குபவருக்குப் பொருந்தினவா என்பதை அந்த முடிவு காட்டும்."
+        },
+        "conclusion": {
+          "en": "Judge the process against a real buyer’s specification, at a stated batch size and with inspection costs included.",
+          "ta": "ஆர்டரின் எண்ணிக்கை, வாடிக்கையாளரின் தரத் தேவை, ஆய்வுச் செலவு ஆகியவற்றைச் சேர்த்தே உற்பத்தி முறையின் பயனை மதிப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Why might the cheaper method for twelve fixtures differ from the cheaper method for five hundred? Design a comparison for a Tamil Nadu small enterprise.",
+            "ta": "பன்னிரண்டு பிடிப்புச் சாதனங்களுக்குச் சிக்கனமான முறை ஐந்நூறு சாதனங்களுக்குப் பொருந்தாமல் போகக் காரணம் என்ன? தமிழகச் சிறு நிறுவனம் மேற்கொள்ளக்கூடிய ஒப்பீட்டை வடிவமைக்கவும்."
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Tamil Nadu industrial economy",
+          "TNPSC Group I Mains · Applications of science and technology"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Science and Technology · 8 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346874&lang=2&reg=48"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Office of the Principal Scientific Adviser · 8 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347152&lang=1&reg=3"
+        },
+        {
+          "name": "Ministry of Science and Technology · 8 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346874&lang=2&reg=48"
+        }
+      ],
+      "generatedAt": "2026-12-09T01:30:24.839Z"
+    },
+    {
       "id": "2026-12-08",
       "date": "2026-12-08",
       "upsc": {
