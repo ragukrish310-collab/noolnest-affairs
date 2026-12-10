@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "upsc": {
+        "title": {
+          "en": "When does an extra railway line shorten a freight journey?",
+          "ta": "கூடுதல் ரயில் பாதை எப்போது சரக்குப் பயண நேரத்தைக் குறைக்கும்?"
+        },
+        "summary": {
+          "en": "Track capacity can reduce waiting on a busy section. The gain to a shipper depends on what happens at the junctions and terminals as well.",
+          "ta": "நெரிசலான பகுதியில் கூடுதல் பாதை காத்திருக்கும் நேரத்தைக் குறைக்கலாம். சரக்கு அனுப்புபவருக்குக் கிடைக்கும் பலன் சந்திப்பு நிலையங்களிலும் சரக்கு முனையங்களிலும் என்ன நடக்கிறது என்பதையும் சார்ந்தது."
+        },
+        "background": {
+          "en": "On 9 December the Cabinet Committee on Economic Affairs approved third and fourth lines between Gumani and Malda Town, including a new four-track bridge across the Ganga. The estimated cost is about ₹5,451 crore and the stated completion horizon is 2029–30. These are approval-stage figures.",
+          "ta": "குமனி–மால்டா டவுன் இடையே மூன்றாவது மற்றும் நான்காவது ரயில் பாதைகளையும், கங்கையின் குறுக்கே நான்கு தடங்கள் கொண்ட புதிய பாலத்தையும் அமைக்க டிசம்பர் 9 அன்று பொருளாதார விவகாரங்களுக்கான அமைச்சரவைக் குழு ஒப்புதல் அளித்தது. சுமார் ரூ.5,451 கோடி செலவும் 2029–30க்குள் பணியை முடிப்பதும் ஒப்புதல் நிலையிலான மதிப்பீடுகள்."
+        },
+        "modelEssay": {
+          "en": "A trader sending a wagonload of goods pays for uncertainty as well as distance. If delivery varies by a day, the buyer may keep extra stock even when the average journey is fairly quick. A railway investment can therefore earn its value by making arrival times more predictable.\n\nConsider a goods train that waits for faster passenger services to pass. An extra line could release part of that waiting time and make room for another service. But if both goods trains then queue outside a full unloading yard, the trader gains little. Before construction, break the journey into time spent moving, waiting for a path, entering the terminal and unloading. Repeat the measurements after opening in comparable traffic conditions. Include busy days as well as ordinary ones.\n\nCapacity also has competing uses. A timetable that reserves every new path for freight may leave nearby towns asking why their passenger trains still run late. Compare alternative timetables using tonnes delivered, passenger delays and the time crews need for maintenance. Explain the allocation so users can see what a different choice would cost.\n\nFinally, test the environmental claim against actual shipments. Freight shifted from road can support an emissions saving. Goods already travelling by rail cannot be counted again as a shift. Following consignments from dispatch to receipt gives a stronger account of public value than counting kilometres of new track alone.",
+          "ta": "ஒரு சரக்குப் பெட்டி நிறையப் பொருள் அனுப்பும் வணிகருக்கு தூரம் மட்டுமல்ல, பொருள் எப்போது சேரும் என்ற நிச்சயமின்மையும் செலவை ஏற்படுத்துகிறது. சராசரிப் பயண நேரம் குறைவாக இருந்தாலும் சில நாட்களில் ஒரு நாள் தாமதமானால் வாங்குபவர் கூடுதல் கையிருப்பு வைத்திருக்க நேரிடும். எனவே வருகை நேரத்தை நம்பகமாக்குவதும் ரயில் முதலீட்டின் முக்கியப் பயன்.\n\nவேகமான பயணிகள் ரயிலுக்கு வழிவிட ஒரு சரக்கு ரயில் காத்திருப்பதாகக் கொள்வோம். கூடுதல் பாதையால் அந்தக் காத்திருப்பு குறைந்து மற்றொரு ரயிலுக்கும் இடம் கிடைக்கலாம். ஆனால் இரண்டு ரயில்களும் இடமில்லாத சரக்கு இறக்கு முனையத்தின் வெளியே வரிசையில் நின்றால் வணிகருக்குக் கிடைக்கும் பலன் சிறிது. கட்டுமானத்துக்கு முன்பே ஓடும் நேரம், பாதைக்காகக் காத்திருக்கும் நேரம், முனையத்துக்குள் நுழையவும் சரக்கை இறக்கவும் ஆகும் நேரம் ஆகியவற்றைத் தனித்தனியே பதிவு செய்யலாம். பாதை திறந்த பிறகு ஒத்த போக்குவரத்துச் சூழலில் மீண்டும் அளவிட வேண்டும். வழக்கமான நாட்களுடன் நெரிசல் மிகுந்த நாட்களையும் கணக்கில் சேர்க்க வேண்டும்.\n\nபுதிய பாதையில் சரக்கு ரயில்களுக்கு மட்டுமே நேரம் ஒதுக்கினால், தங்கள் பயணிகள் ரயில் ஏன் இன்னும் தாமதமாகிறது என்று அருகிலுள்ள ஊர்மக்கள் கேட்கலாம். அனுப்பிய சரக்கின் எடை, பயணிகளின் தாமதம், பராமரிப்புக்குக் கிடைக்கும் நேரம் ஆகியவற்றைக் கொண்டு வெவ்வேறு கால அட்டவணைகளை ஒப்பிடலாம். எந்தப் பயனுக்கு முன்னுரிமை தரப்பட்டது என்பதை நிர்வாகம் விளக்க வேண்டும்.\n\nசாலையிலிருந்து ரயிலுக்கு மாறிய சரக்கால் உமிழ்வு குறையலாம். ஏற்கெனவே ரயிலில் சென்ற சரக்கையும் புதிதாக மாறியதாகக் கணக்கிடக் கூடாது. பொருள் புறப்பட்ட இடத்திலிருந்து பெறப்பட்ட இடம் வரை அதன் பயணத்தைக் கண்காணித்தால் புதிய பாதையின் பொதுப் பயனை மதிப்பிட முடியும்."
+        },
+        "conclusion": {
+          "en": "Measure the entire delivery, including the worst delays, before attributing savings to additional track.",
+          "ta": "கூடுதல் பாதையால் கிடைத்த சேமிப்பைக் கணக்கிட, மிகுந்த தாமதம் ஏற்பட்ட நாட்கள் உட்பட முழுச் சரக்குப் பயணத்தையும் அளவிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would you distinguish a delay removed by extra track from a delay transferred to the next terminal?",
+            "ta": "கூடுதல் பாதையால் தாமதம் நீங்கியதா அல்லது அடுத்த முனையத்துக்கு இடம் மாறியதா என்பதை எவ்வாறு கண்டறிவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Infrastructure and transport economics",
+          "GS III · Environmental impacts"
+        ],
+        "sources": [
+          {
+            "name": "Cabinet Committee on Economic Affairs · 9 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347441&lang=1&reg=1"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "From a Chennai laboratory visit to a paper-bridge experiment",
+          "ta": "சென்னை ஆய்வகப் பார்வையிலிருந்து காகிதப் பாலச் சோதனை வரை"
+        },
+        "summary": {
+          "en": "A school can extend a laboratory visit by giving pupils a question they can test with identical sheets of paper and a few coins.",
+          "ta": "ஒரே அளவிலான காகிதத் தாள்களையும் சில நாணயங்களையும் கொண்டு மாணவர்களே சோதிக்கக்கூடிய கேள்வியைத் தந்தால், ஆய்வகப் பார்வைக்குப் பிறகும் கற்றல் தொடரும்."
+        },
+        "background": {
+          "en": "On 9 December CSIR–SERC in Chennai hosted the introductory event for the India International Science Festival. Students from Chennai and Tiruppur visited research facilities. The main festival was scheduled for 11–14 January 2027 in Pune. The paper experiment below is a proposed classroom follow-up.",
+          "ta": "டிசம்பர் 9 அன்று சென்னையில் உள்ள சிஎஸ்ஐஆர் கட்டமைப்புப் பொறியியல் ஆராய்ச்சி மையத்தில் இந்திய சர்வதேச அறிவியல் விழாவின் அறிமுக நிகழ்ச்சி நடைபெற்றது. சென்னை மற்றும் திருப்பூர் மாணவர்கள் ஆய்வகங்களைப் பார்வையிட்டனர். முக்கிய விழா 2027 ஜனவரி 11–14 தேதிகளில் புனேயில் நடைபெறத் திட்டமிடப்பட்டது. கீழே உள்ள சோதனை வகுப்பறைக்கான பரிந்துரை."
+        },
+        "modelEssay": {
+          "en": "Back at school, a pupil who visited a structural engineering laboratory asks why a folded sheet can hold coins that a flat sheet cannot. A teacher could answer in a minute. Giving the class time to design a fair comparison would teach a more useful lesson about evidence.\n\nSet two books the same distance apart. From identical fresh sheets, make a flat deck and a folded deck, each long enough to span the gap. Before testing, agree on the outcome: count the identical coins held at the centre before the deck touches the desk. Keep the gap and the placement rule unchanged. Ask pupils to predict the result, then record what happened even if the prediction failed. A fresh sheet for each repeat avoids confusing the effect of an old crease with the effect of the chosen shape.\n\nSuppose a second group obtains a different count. Photograph the folds and compare their direction, depth and spacing. That disagreement gives the class its next investigation. It also puts a limit on the conclusion. A paper model can show why shape deserves study, but its coin count cannot establish the safe load of a real bridge.\n\nA Tiruppur class that never travelled to Chennai could exchange a one-page Tamil method sheet with the visitors and try the same experiment. If another class can reproduce the comparison and explain one reason for a difference, the outreach has produced something more durable than a photograph of the visit.",
+          "ta": "கட்டமைப்புப் பொறியியல் ஆய்வகத்தைப் பார்த்துவிட்டுப் பள்ளிக்குத் திரும்பிய மாணவி, தட்டையான தாளால் தாங்க முடியாத நாணயங்களை மடித்த தாள் எப்படித் தாங்குகிறது என்று கேட்கிறார். ஆசிரியர் உடனே விளக்கம் கூறலாம். ஆனால் நியாயமான ஒப்பீட்டை வகுப்பே வடிவமைத்தால் ஒரு கூற்றுக்குச் சான்று திரட்டுவது எப்படி என்பதையும் மாணவர்கள் கற்றுக்கொள்வார்கள்.\n\nஇரண்டு புத்தகங்களுக்கு இடையே ஓர் இடைவெளி வைக்கலாம். ஒரே அளவும் தடிமனும் உள்ள புதிய தாள்களில் ஒன்றைத் தட்டையாகவும் மற்றொன்றை மடித்தும் புத்தகங்களுக்கு இடையே பாலம்போல் வைக்கலாம். நடுவில் வைக்கப்படும் ஒரே மாதிரியான நாணயங்களில் எத்தனை நாணயங்களைத் தாங்கிய பிறகு தாள் மேசையைத் தொடுகிறது என்பதை அளவிடலாம். புத்தகங்களின் இடைவெளியும் நாணயங்களை வைக்கும் முறையும் மாறாமல் இருக்க வேண்டும். மாணவர்கள் முதலில் எதிர்பார்க்கும் முடிவை எழுதட்டும். எதிர்பார்ப்பு தவறினாலும் நடந்ததை அப்படியே பதிவு செய்ய வேண்டும். ஒவ்வொரு முறையும் புதிய தாளைப் பயன்படுத்தினால் முந்தைய சோதனையின் மடிப்பால் ஏற்படும் மாற்றத்தைத் தவிர்க்கலாம்.\n\nஇன்னொரு குழுவுக்கு வேறு எண்ணிக்கை கிடைத்தால் மடிப்புகளின் திசை, ஆழம், இடைவெளி ஆகியவற்றைப் படமெடுத்து ஒப்பிடலாம். அந்த வேறுபாடே அடுத்த சோதனைக்கான கேள்வியாகும். வடிவத்தின் தாக்கத்தை ஆராயக் காகித மாதிரி உதவும். ஆனால் அது தாங்கிய நாணயங்களின் எண்ணிக்கையைக் கொண்டு உண்மையான பாலத்தின் பாதுகாப்பான சுமையைத் தீர்மானிக்க முடியாது.\n\nசென்னை செல்லாத திருப்பூர் வகுப்புக்கும் பயணம் செய்த மாணவர்கள் தமிழில் ஒரு பக்கச் செய்முறையை அனுப்பலாம். அதைப் படித்து இன்னொரு வகுப்பு சோதனையை மீண்டும் செய்து, முடிவு வேறுபட்டதற்கு ஒரு காரணத்தையும் விளக்கினால் ஆய்வகப் பார்வையின் பயன் மற்ற மாணவர்களுக்கும் சென்றடைந்திருக்கும்."
+        },
+        "conclusion": {
+          "en": "Science outreach has a measurable outcome when pupils can repeat a comparison, explain a discrepancy and state the limits of their model.",
+          "ta": "மாணவர்கள் சோதனையை மீண்டும் செய்து, வேறுபாட்டுக்குக் காரணம் கூறி, தங்கள் மாதிரியின் வரம்பையும் விளக்க முடிவது அறிவியல் விழிப்புணர்வுப் பணியின் பயனை அளவிட உதவும்."
+        },
+        "questions": [
+          {
+            "en": "Which variables must pupils keep constant in the paper-bridge experiment, and why should they record an unexpected result?",
+            "ta": "காகிதப் பாலச் சோதனையில் எந்த அம்சங்களை மாறாமல் வைத்திருக்க வேண்டும்? எதிர்பாராத முடிவையும் பதிவு செய்வது ஏன் அவசியம்?"
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Science and technology",
+          "TNPSC Group I Mains · Education and scientific temper in Tamil Nadu"
+        ],
+        "sources": [
+          {
+            "name": "PIB Chennai · 9 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347639&lang=1&reg=6"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Cabinet Committee on Economic Affairs · 9 December 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347441&lang=1&reg=1"
+        },
+        {
+          "name": "PIB Chennai · 9 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347639&lang=1&reg=6"
+        }
+      ],
+      "generatedAt": "2026-12-10T04:21:06.339Z"
+    },
+    {
       "id": "2026-12-09",
       "date": "2026-12-09",
       "upsc": {
