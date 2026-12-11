@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "upsc": {
+        "title": {
+          "en": "When does a legal aid referral reach the person who needs it?",
+          "ta": "சட்ட உதவிக்கான பரிந்துரை எப்போது பயனுள்ள உதவியாக மாறுகிறது?"
+        },
+        "summary": {
+          "en": "A referral is useful when the person can reach an adviser, understand the available choices and decide what to do next.",
+          "ta": "ஒருவர் ஆலோசகரை அணுகி, தமக்குள்ள வாய்ப்புகளைப் புரிந்துகொண்டு, அடுத்த நடவடிக்கையைத் தாமே தேர்வு செய்யும்போது பரிந்துரை பயனளிக்கிறது."
+        },
+        "background": {
+          "en": "At its Human Rights Day event on 10 December, the NHRC reported that a legal aid centre had opened at its premises on 8 December in collaboration with the Supreme Court Legal Services Committee. The dates distinguish the opening from the subsequent public account.",
+          "ta": "உச்ச நீதிமன்ற சட்டப் பணிகள் குழுவுடன் இணைந்து தனது வளாகத்தில் டிசம்பர் 8 அன்று சட்ட உதவி மையம் தொடங்கப்பட்டதாகத் தேசிய மனித உரிமைகள் ஆணையம் டிசம்பர் 10 மனித உரிமைகள் நாள் நிகழ்வில் தெரிவித்தது."
+        },
+        "modelEssay": {
+          "en": "Imagine a worker who has lost several days’ wages making trips to public offices. At the last counter she receives a telephone number for legal aid. The office records a referral. For the worker, however, an unanswered call means another afternoon spent waiting. Counting slips issued conceals the point where access breaks down.\n\nA useful first conversation establishes the person’s preferred language, a safe way to get in touch and the question on which advice is sought. With her consent, the referring office could arrange a time to speak with an adviser and send only the information needed for that appointment. A brief acknowledgement from the receiving office can prevent the worker having to repeat a sensitive account at several counters. She should also be able to decline further contact.\n\nThe adviser may explain several possible courses, including seeking more information before acting. A decision to stop after receiving advice can be an informed choice. If every file closed without proceedings is counted as a failure, staff gain an incentive to push people towards action they do not want. Conversely, counting every referral as a success rewards passing a file along.\n\nReview a sample of referrals with the person’s permission. Ask how long contact took, whether the advice was understandable and whether another trip was necessary. Report recurring obstacles in aggregate. An office can then change appointment hours or provide interpretation without exposing anyone’s case history.",
+          "ta": "பல அலுவலகங்களுக்குச் சென்றதில் சில நாட்களின் கூலியை இழந்த தொழிலாளி ஒருவரைக் கற்பனை செய்வோம். கடைசி அலுவலகத்தில் சட்ட உதவிக்கான தொலைபேசி எண் கிடைக்கிறது. அலுவலகப் பதிவில் பரிந்துரை முடிந்துவிட்டது. ஆனால் அழைப்புக்கு யாரும் பதிலளிக்கவில்லை என்றால் தொழிலாளிக்கு மேலும் ஒரு பிற்பகல் காத்திருப்பில் கழிகிறது. வழங்கிய பரிந்துரைச் சீட்டுகளை மட்டும் எண்ணினால் சேவை எங்கே தடைப்படுகிறது என்பது தெரியாது.\n\nஎந்த மொழியில் ஆலோசனை தேவை, எந்த வழியில் தொடர்புகொள்வது பாதுகாப்பானது, எந்தக் கேள்விக்கு விடை தேவை என்பவற்றை முதல் உரையாடலில் கேட்டறியலாம். அவருடைய சம்மதத்துடன் ஆலோசகரிடம் பேச நேரம் ஏற்பாடு செய்து, அந்தச் சந்திப்புக்குத் தேவையான தகவல்களை மட்டும் அனுப்பலாம். சந்திப்புக்கான நேரத்தைப் பெறும் அலுவலகம் உறுதிசெய்தால் பல இடங்களில் தனிப்பட்ட அனுபவத்தை மீண்டும் விவரிக்கும் சுமை குறையும். இனிமேல் தொடர்புகொள்ள வேண்டாம் என்று தெரிவிக்கும் வாய்ப்பும் அவருக்கு இருக்க வேண்டும்.\n\nமேலும் தகவல் பெற்ற பிறகு முடிவெடுப்பது உட்படப் பல வழிகளை ஆலோசகர் விளக்கலாம். ஆலோசனை பெற்ற பிறகு நடவடிக்கையைத் தொடர வேண்டாம் என்பதும் புரிதலுடன் எடுத்த முடிவாக இருக்கலாம். வழக்கு தொடங்காத ஒவ்வொரு கோப்பையும் தோல்வியாகக் கணக்கிட்டால் விருப்பமில்லாதவரையும் வழக்குத் தொடரத் தூண்டும் ஊக்கம் உருவாகும். பரிந்துரை ஒவ்வொன்றையும் வெற்றியாகக் கணக்கிட்டாலோ கோப்பை அடுத்த மேசைக்கு அனுப்புவதே போதுமானதாகிவிடும்.\n\nசம்மதம் அளித்த சிலரிடம் ஆலோசகர் தொடர்புகொள்ள எவ்வளவு நேரமானது, விளக்கம் புரிந்ததா, மீண்டும் அலுவலகம் செல்ல வேண்டியிருந்ததா என்று கேட்கலாம். தனிப்பட்ட விவரங்களை வெளியிடாமல் பொதுவான தடைகளைத் தொகுத்தால், சந்திப்பு நேரத்தை மாற்றுவதா, மொழிபெயர்ப்பு உதவி அளிப்பதா என்பதை மையம் முடிவு செய்யலாம்."
+        },
+        "conclusion": {
+          "en": "Measure whether advice became accessible while preserving each person’s freedom to choose a response.",
+          "ta": "ஆலோசனை உண்மையில் கிடைத்ததா என்பதை அளவிடுவதுடன், அடுத்த நடவடிக்கையைத் தேர்ந்தெடுக்கும் தனிநபரின் உரிமையையும் பேண வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Why might both referral totals and litigation totals misrepresent the performance of a legal aid centre?",
+            "ta": "பரிந்துரைகளின் எண்ணிக்கையும் தொடரப்பட்ட வழக்குகளின் எண்ணிக்கையும் சட்ட உதவி மையத்தின் செயல்திறனை ஏன் தவறாகக் காட்டக்கூடும்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Access to justice and statutory institutions",
+          "GS IV · Dignity and confidentiality in public service"
+        ],
+        "sources": [
+          {
+            "name": "National Human Rights Commission · 10 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347860&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Can a rise in exports tell Tiruppur how many shifts to schedule?",
+          "ta": "ஏற்றுமதி உயர்ந்தால் திருப்பூரில் கூடுதல் வேலை நேரம் தேவைப்படுமா?"
+        },
+        "summary": {
+          "en": "National export value, local knitwear orders and paid hours measure different things. A district assessment needs evidence connecting them.",
+          "ta": "தேசிய ஏற்றுமதி மதிப்பு, உள்ளூர் பின்னலாடை ஆர்டர்கள், ஊதியம் வழங்கப்பட்ட வேலை நேரம் ஆகியவை வெவ்வேறு அளவீடுகள். அவற்றுக்கிடையிலான தொடர்பை மாவட்டத் தரவுகளால் ஆராய வேண்டும்."
+        },
+        "background": {
+          "en": "On 10 December NITI Aayog released its trade review for July–September 2026. It reported national merchandise exports of US$132.3 billion for the quarter and focused on chemicals. Tiruppur knitwear is a local illustration of how to interpret an aggregate figure.",
+          "ta": "2026 ஜூலை–செப்டம்பர் காலாண்டுக்கான வர்த்தக ஆய்வை நிதி ஆயோக் டிசம்பர் 10 அன்று வெளியிட்டது. அக்காலாண்டில் இந்தியச் சரக்கு ஏற்றுமதியின் மதிப்பு 132.3 பில்லியன் அமெரிக்க டாலர் என அறிக்கை தெரிவித்தது. அதன் சிறப்புப் பகுதி வேதிப்பொருட்களைப் பற்றியது. தேசிய அளவிலான எண்ணை உள்ளூரில் எப்படிப் புரிந்துகொள்வது என்பதற்குத் திருப்பூர் பின்னலாடைத் தொழில் இங்கு எடுத்துக்காட்டாகிறது."
+        },
+        "modelEssay": {
+          "en": "An exporter may invoice a larger amount for the same number of shirts when buyers choose a more expensive fabric. A subcontractor stitching those shirts may still receive exactly the same number of bundles. A national increase in export value alone gives the subcontractor little basis for promising another month of work.\n\nA district enquiry could start with three dates on a single order: acceptance, dispatch and payment. Orders accepted in September may ship in November. A payment received in December may relate to work completed before the quarter under review. Compare the same quarter across years and keep confirmed orders separate from enquiries. Record the number of garments alongside invoice value and currency. This makes it easier to tell a larger order from a change in price or product mix.\n\nNext, follow a sample of orders beyond the exporting firm. Who knitted the fabric, who stitched the garments and how many hours of paid work reached each unit? Avoid adding a subcontractor’s payment to the export invoice as if it were another export. Speak to smaller units too: an exporter can fulfil a rush order by drawing on stocks or by extending shifts, with quite different consequences for employment.\n\nPublish an anonymised district summary showing orders in hand, actual shipments and paid hours. A training centre deciding whether to add a sewing course would then have evidence about which skills are needed and whether the additional work is likely to last.",
+          "ta": "விலை உயர்ந்த துணியை வாங்குபவர் தேர்வு செய்தால், அதே எண்ணிக்கையிலான சட்டைகளுக்குக் கூடுதல் தொகையை ஏற்றுமதியாளர் பட்டியலிடலாம். ஆனால் சட்டைகளைத் தைக்கும் துணை ஒப்பந்ததாரரிடம் வரும் துணிக்கட்டுகளின் எண்ணிக்கை மாறாமல் இருக்கலாம். தேசிய ஏற்றுமதி மதிப்பு உயர்ந்தது என்ற செய்தியை மட்டும் நம்பி இன்னொரு மாதத்துக்கு வேலை உறுதி அளிப்பது கடினம்.\n\nஓர் ஆர்டருக்கான மூன்று தேதிகளிலிருந்து மாவட்ட ஆய்வைத் தொடங்கலாம். ஆர்டரை ஏற்ற நாள், பொருளை அனுப்பிய நாள், பணம் கிடைத்த நாள் ஆகியவற்றைப் பதிவு செய்யலாம். செப்டம்பரில் ஏற்ற ஆர்டர் நவம்பரில் அனுப்பப்படலாம். டிசம்பரில் வந்த பணம் ஆய்வுக் காலாண்டுக்கு முன்பே முடித்த வேலைக்கானதாக இருக்கலாம். முந்தைய ஆண்டின் அதே காலாண்டுடன் ஒப்பிட்டு, உறுதியான ஆர்டர்களையும் விலை விசாரிப்புகளையும் தனித்தனியே கணக்கிட வேண்டும். ஆடைகளின் எண்ணிக்கை, பட்டியல் தொகை, நாணயம் ஆகியவற்றைச் சேர்த்துப் பார்த்தால் கூடுதல் ஆடைகள் விற்கப்பட்டனவா, விலை உயர்ந்ததா, விற்ற ஆடை வகை மாறியதா என ஆராயலாம்.\n\nஅடுத்து சில ஆர்டர்களைத் தேர்ந்தெடுத்து ஏற்றுமதி நிறுவனத்தைத் தாண்டி ஆய்வு செய்யலாம். துணியைப் பின்னியது யார், ஆடையைத் தைத்தது யார், ஒவ்வொரு அலகுக்கும் எத்தனை மணி நேர ஊதிய வேலை கிடைத்தது? ஏற்றுமதிப் பட்டியல் மதிப்புடன் துணை ஒப்பந்ததாரரின் கூலியைச் சேர்த்து அதை இன்னொரு ஏற்றுமதியாகக் கணக்கிடக் கூடாது. அவசர ஆர்டரைக் கையிருப்பிலிருந்தும் நிறைவேற்றலாம், கூடுதல் நேரம் தைத்தும் நிறைவேற்றலாம். இரண்டுக்கும் வேலைவாய்ப்பு விளைவு வேறு என்பதால் சிறு தொழிற்கூடங்களிடமும் விசாரிக்க வேண்டும்.\n\nநிறுவனங்களின் அடையாளத்தை வெளியிடாமல் கைவசமுள்ள ஆர்டர்கள், அனுப்பிய ஆடைகள், ஊதிய வேலை நேரம் ஆகியவற்றைத் தொகுக்கலாம். புதிய தையல் வகுப்பைத் தொடங்க விரும்பும் பயிற்சி மையத்துக்கு எந்தத் திறன் தேவை, கூடுதல் வேலை நீடிக்குமா என்பதற்கான சான்று அப்போது கிடைக்கும்."
+        },
+        "conclusion": {
+          "en": "Trace an order to the workshop before inferring employment growth from the value of goods crossing a border.",
+          "ta": "எல்லையைக் கடந்த சரக்கின் மதிப்பிலிருந்து வேலைவாய்ப்பு வளர்ச்சியை ஊகிக்கும் முன், ஆர்டர் தொழிற்கூடத்தில் எவ்வளவு வேலையை உருவாக்கியது என்பதைப் பார்க்க வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Which figures would help Tiruppur distinguish more garments sold from more income per garment and more hours worked?",
+            "ta": "விற்ற ஆடைகளின் எண்ணிக்கை, ஓர் ஆடைக்கான விற்பனை வருவாய், வேலை செய்த மணி நேரம் ஆகியவற்றின் மாற்றங்களைத் திருப்பூரில் எப்படித் தனித்தனியே அளவிடலாம்?"
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Tamil Nadu industrial economy and employment",
+          "TNPSC Group I Mains · Interpretation of economic data"
+        ],
+        "sources": [
+          {
+            "name": "NITI Aayog · 10 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347893&lang=1&reg=3"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "National Human Rights Commission · 10 December 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347860&lang=2&reg=48"
+        },
+        {
+          "name": "NITI Aayog · 10 December 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347893&lang=1&reg=3"
+        }
+      ],
+      "generatedAt": "2026-12-11T01:29:03.712Z"
+    },
+    {
       "id": "2026-12-10",
       "date": "2026-12-10",
       "upsc": {
