@@ -1,6 +1,97 @@
 {
   "records": [
     {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "upsc": {
+        "title": {
+          "en": "Can yesterday’s reservoir map support today’s water budget?",
+          "ta": "பழைய நீர்த்தேக்க வரைபடத்தைக் கொண்டு இன்றைய நீர் இருப்பைக் கணக்கிட முடியுமா?"
+        },
+        "summary": {
+          "en": "The same water level can represent different stored volumes as sediment accumulates. Updating capacity estimates matters when several users depend on one reservoir.",
+          "ta": "வண்டல் படியும்போது ஒரே நீர்மட்டத்தில் தேங்கியிருக்கும் நீரின் அளவு மாறலாம். ஒரே நீர்த்தேக்கத்தைப் பலர் சார்ந்திருக்கையில் கொள்ளளவு மதிப்பீட்டைப் புதுப்பிப்பது முக்கியம்."
+        },
+        "background": {
+          "en": "On 12 December the Ministry of Jal Shakti reported the National Committee on Dam Safety’s 11 December meeting. Members discussed reservoir capacity lost to sedimentation alongside ageing infrastructure and climate change. The example below concerns water budgeting.",
+          "ta": "டிசம்பர் 11 அன்று நடைபெற்ற அணைப் பாதுகாப்புக்கான தேசியக் குழுக் கூட்டம் குறித்து ஜல் சக்தி அமைச்சகம் டிசம்பர் 12 அன்று செய்தி வெளியிட்டது. அணைகள் பழமையடைதல், காலநிலை மாற்றம் ஆகியவற்றுடன் வண்டல் படிவதால் நீர்த்தேக்கக் கொள்ளளவு குறைவதும் விவாதிக்கப்பட்டது."
+        },
+        "modelEssay": {
+          "en": "Two monsoons may leave a reservoir at the same mark on its gauge. A town using an old storage table might expect the same number of months of supply after each monsoon. Yet the gauge measures height. If sediment now occupies space that once held water, a promise based on the old table can exceed the water available.\n\nA district water budget should therefore record when the reservoir bed was last surveyed and how the estimate was made. Measurements at comparable locations can show where deposits have accumulated. Their location matters: sediment in a part of the basin ordinarily used for withdrawals has different implications from material deposited below that range. Reporting one percentage for the whole reservoir can conceal this distinction.\n\nSuppose irrigation and drinking-water agencies both use the same storage estimate but make separate commitments. Publishing a shared estimate, its date and a plausible range would let them test a dry-season plan against a less favourable case. They should also disclose the inflow assumptions. A revised capacity table cannot predict next season’s rainfall.\n\nResponses carry different costs. Catchment conservation can slow future sediment delivery. Removing deposited material requires evidence about volume, disposal and cost. Compare the water service each option can sustain over time. A credible budget answers a household’s practical question: how dependable is the promised supply if the rains end early?",
+          "ta": "இரண்டு ஆண்டுகளில் பருவமழை முடிவில் நீர்த்தேக்கத்தின் அளவுகோல் ஒரே உயரத்தைக் காட்டலாம். பழைய கொள்ளளவு அட்டவணையைப் பயன்படுத்தும் நகராட்சி இரண்டு முறையும் ஒரே எண்ணிக்கையிலான மாதங்களுக்குத் தண்ணீர் கிடைக்கும் என எதிர்பார்க்கலாம். ஆனால் அளவுகோல் காட்டுவது உயரம். முன்பு நீர் இருந்த இடத்தை வண்டல் நிரப்பியிருந்தால், பழைய அட்டவணைப்படி அளித்த வாக்குறுதி கிடைக்கக்கூடிய நீரைவிட அதிகமாகிவிடும்.\n\nநீர்த்தேக்கத்தின் அடிப்பரப்பு கடைசியாக எப்போது அளவிடப்பட்டது, எந்த முறையில் கொள்ளளவு கணக்கிடப்பட்டது ஆகியவற்றை மாவட்ட நீர் வரவுசெலவுக் கணக்கில் குறிப்பிட வேண்டும். ஒப்பிடத்தக்க இடங்களில் எடுத்த அளவீடுகள் வண்டல் எங்கே குவிகிறது என்பதைக் காட்டும். வழக்கமாக நீர் எடுத்துப் பயன்படுத்தும் பகுதியில் படியும் வண்டலும், அதற்குக் கீழே படியும் வண்டலும் நீர் விநியோகத்தை ஒரே விதத்தில் பாதிப்பதில்லை. மொத்தக் கொள்ளளவில் குறைந்த சதவீதத்தை மட்டும் சொன்னால் இந்த வேறுபாடு மறைந்துவிடும்.\n\nகுடிநீர்த் துறையும் பாசனத் துறையும் ஒரே மதிப்பீட்டின் அடிப்படையில் தனித்தனியாக நீர் வழங்குவதாக உறுதியளிக்கலாம். மதிப்பீடு செய்த தேதி, எதிர்பார்க்கப்படும் அளவு, அது எந்த வரம்புக்குள் மாறக்கூடும் என்பவற்றை இணைந்து வெளியிட்டால், இருப்பு குறைவாக இருக்கும் நிலையிலும் கோடைக்காலத் திட்டம் செயல்படுமா என்று பார்க்கலாம். எதிர்பார்க்கும் நீர்வரத்தையும் தனியே குறிப்பிட வேண்டும். புதுப்பித்த கொள்ளளவு அட்டவணை அடுத்த பருவ மழையை முன்னறிவிக்காது.\n\nநீர்ப்பிடிப்புப் பகுதியைப் பாதுகாப்பதால் எதிர்காலத்தில் வரும் வண்டல் குறையலாம். ஏற்கெனவே படிந்ததை அகற்றுவதற்கு அதன் அளவு, அகற்றிய மண்ணை எங்கே வைப்பது, செலவு என்ன போன்ற விவரங்கள் தேவை. எந்த முயற்சியால் எவ்வளவு காலத்துக்கு நீர் வழங்க முடியும் என்பதை ஒப்பிட வேண்டும். மழை முன்கூட்டியே நின்றாலும் அறிவித்த நீர் விநியோகம் எவ்வளவு நம்பகமானது என்ற குடும்பங்களின் கேள்விக்கு அப்போதுதான் பதில் கிடைக்கும்."
+        },
+        "conclusion": {
+          "en": "Date the storage estimate, state its uncertainty and test commitments against the water users can actually receive.",
+          "ta": "நீர் இருப்பு மதிப்பீட்டின் தேதியையும் அதன் நிச்சயமின்மையையும் தெரிவித்து, உண்மையில் வழங்கக்கூடிய அளவுடன் வாக்குறுதிகளை ஒப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Why can a reservoir level rise without restoring lost capacity? What information should accompany a district water allocation?",
+            "ta": "இழந்த கொள்ளளவு மீளாமலேயே நீர்மட்டம் எப்படி உயர முடியும்? மாவட்ட நீர் ஒதுக்கீட்டுடன் என்ன விவரங்களை வெளியிட வேண்டும்?"
+          }
+        ],
+        "syllabus": [
+          "GS I · Physical geography and sedimentation",
+          "GS III · Water resources and infrastructure"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Jal Shakti · 12 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348690&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Would a Tamil voice service understand a delta farmer’s question?",
+          "ta": "டெல்டா விவசாயியின் கேள்வியைத் தமிழ்க் குரல் சேவை சரியாகப் புரிந்துகொள்ளுமா?"
+        },
+        "summary": {
+          "en": "A spoken advisory must recognise the field, crop stage and time in a farmer’s question. Fluent playback alone cannot demonstrate that it has understood.",
+          "ta": "விவசாயியின் பேச்சில் நிலம், பயிரின் வளர்ச்சிப் பருவம், காலம் ஆகியவற்றைச் சேவை சரியாகப் புரிந்துகொள்ள வேண்டும். சரளமான உச்சரிப்பு மட்டுமே அதன் புரிதலுக்குச் சான்றாகாது."
+        },
+        "background": {
+          "en": "On 12 December the electronics ministry reported a Maharashtra–BHASHINI agreement signed on 11 December for voice-based farm advice. The collaboration concerns Maharashtra. The Cauvery delta example proposes an evaluation for a hypothetical Tamil service.",
+          "ta": "வேளாண் ஆலோசனையைக் குரல்வழியாக வழங்க மகாராஷ்டிரத் திட்டமும் பாஷிணியும் டிசம்பர் 11 அன்று ஒப்பந்தம் செய்ததாக மின்னணு அமைச்சகம் டிசம்பர் 12 அன்று தெரிவித்தது. அந்த ஒப்பந்தம் மகாராஷ்டிரத்துக்குரியது. காவிரி டெல்டாவுக்கான தமிழ்ச் சேவையை எப்படிச் சோதிக்கலாம் என்பதற்கான எடுத்துக்காட்டு கீழே தரப்படுகிறது."
+        },
+        "modelEssay": {
+          "en": "A Thanjavur farmer asks, in Tamil, whether water will reach her part of a canal tomorrow. A reply about the district’s average rainfall may sound polished and still leave the question unanswered. The request concerns a particular channel and a particular day. A useful service would first repeat the location it heard and check whether it has a dated local notice that can answer her question.\n\nBefore a pilot, invite farmers from several delta villages to phrase ordinary questions in their own words. With consent, compare what they meant with what the system understood. Include local place names that sound alike, pauses and calls made in noisy surroundings. Score the place and time separately. Correctly recognising most words can hide a single error that sends a farmer to the wrong channel.\n\nWhen information is unavailable, the service should say which fact is missing and offer contact with a local extension office. Ask the farmer whether that follow-up is wanted. A correction supplied by one caller should be checked before it is repeated to others. Record only what is needed to improve the service and explain how recordings will be used.\n\nAfter the pilot, measure how often callers received a locally relevant answer, how often an officer completed a referral and what each resolved enquiry cost. Include people who abandoned their call. Their experience can reveal whether a shared phone, repeated prompts or weak reception excluded the very farmers a voice service was intended to reach.",
+          "ta": "தஞ்சாவூர் விவசாயி ஒருவர் தனது பகுதியில் உள்ள கால்வாய்க்கு நாளைத் தண்ணீர் வருமா என்று தமிழில் கேட்கிறார். மாவட்டத்தின் சராசரி மழையளவைப் பற்றிய பதில் சரளமாக ஒலித்தாலும் அவரது கேள்விக்குத் தீர்வு கிடைக்காது. அவர் கேட்பது ஒரு குறிப்பிட்ட கால்வாயையும் நாளையும் பற்றியது. தான் கேட்டறிந்த இடத்தின் பெயரைச் சொல்லி உறுதிப்படுத்திவிட்டு, தேதியிட்ட உள்ளூர் அறிவிப்பு தன்னிடம் உள்ளதா என்பதைச் சேவை பார்க்க வேண்டும்.\n\nசோதனைக்கு முன் பல டெல்டா கிராமங்களைச் சேர்ந்த விவசாயிகள் அன்றாடக் கேள்விகளைத் தங்கள் சொந்த நடையில் கேட்கட்டும். அவர்களின் சம்மதத்துடன், அவர்கள் கேட்டதையும் சேவை புரிந்துகொண்டதையும் ஒப்பிடலாம். ஒத்த ஒலியுள்ள ஊர்ப் பெயர்கள், பேச்சில் இடைவெளிகள், இரைச்சலான இடத்திலிருந்து வரும் அழைப்புகள் ஆகியவற்றையும் சேர்க்கலாம். இடம், நேரம் ஆகியவற்றைத் தனித்தனியாக மதிப்பிட வேண்டும். பெரும்பாலான சொற்களைச் சரியாகக் கண்டறிந்தாலும் ஒரே ஓர் இடப்பெயர்ப் பிழை விவசாயியை வேறு கால்வாய்க்கு அனுப்பிவிடலாம்.\n\nதகவல் கிடைக்காதபோது எது தெரியவில்லை என்பதைச் சொல்லி, உள்ளூர் வேளாண் விரிவாக்க அலுவலரை அணுகும் வாய்ப்பைக் கொடுக்கலாம். அத்தகைய உதவி வேண்டுமா என்று விவசாயியிடம் கேட்க வேண்டும். ஒருவர் தெரிவிக்கும் திருத்தத்தை மற்றவர்களிடம் பகிர்வதற்கு முன் சரிபார்க்க வேண்டும். சேவையை மேம்படுத்தத் தேவையான விவரங்களை மட்டும் பதிவு செய்து குரல் பதிவுகள் எதற்குப் பயன்படும் என்பதை விளக்கலாம்.\n\nசோதனை முடிவில் உள்ளூருக்குப் பொருந்திய பதில் எத்தனை பேருக்குக் கிடைத்தது, பரிந்துரைக்கப்பட்டவர்களில் எத்தனை பேரை அலுவலர் தொடர்புகொண்டார், ஒரு கேள்விக்குத் தீர்வு காண என்ன செலவானது என்பதை அளவிடலாம். அழைப்பைப் பாதியிலேயே நிறுத்தியவர்களையும் கணக்கில் சேர்க்க வேண்டும். பகிர்ந்து பயன்படுத்தும் தொலைபேசி, மீண்டும் மீண்டும் வரும் கேள்விகள், பலவீனமான இணைப்பு போன்றவை யாருடைய பங்கேற்பைத் தடுத்தன என்பது அப்போதுதான் தெரியவரும்."
+        },
+        "conclusion": {
+          "en": "Evaluate the meaning understood, the evidence behind the answer and the outcome for callers who need human assistance.",
+          "ta": "புரிந்துகொண்ட பொருள், பதிலுக்கான ஆதாரம், மனித உதவி தேவைப்பட்டவருக்குக் கிடைத்த தீர்வு ஆகியவற்றை மதிப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Design a Tamil voice-service pilot that tests whether similar-sounding village names lead to incorrect agricultural advice.",
+            "ta": "ஒத்த ஒலியுள்ள கிராமப் பெயர்களால் தவறான வேளாண் ஆலோசனை வழங்கப்படுகிறதா என்பதைக் கண்டறியத் தமிழ்க் குரல் சேவைக்கான சோதனையை வடிவமைக்கவும்."
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Agriculture in Tamil Nadu",
+          "TNPSC Group I Mains · Technology in public service delivery"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Electronics and Information Technology · 12 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348873&lang=2&reg=48"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Jal Shakti · 12 December 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348690&lang=2&reg=48"
+        },
+        {
+          "name": "Ministry of Electronics and Information Technology · 12 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348873&lang=2&reg=48"
+        }
+      ],
+      "generatedAt": "2026-12-13T05:32:14.796Z"
+    },
+    {
       "id": "2026-12-12",
       "date": "2026-12-12",
       "upsc": {
