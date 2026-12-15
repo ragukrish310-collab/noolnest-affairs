@@ -1,6 +1,105 @@
 {
   "records": [
     {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "upsc": {
+        "title": {
+          "en": "How can wholesale inflation ease while the price index rises?",
+          "ta": "மொத்த விலைக் குறியீடு உயரும்போது பணவீக்க விகிதம் எப்படிக் குறையலாம்?"
+        },
+        "summary": {
+          "en": "The index measures a price level. The annual inflation rate compares that level with a reference month a year earlier. The two can move in different directions.",
+          "ta": "குறியீடு ஒரு விலைநிலையைக் காட்டுகிறது. ஆண்டுப் பணவீக்க விகிதம் அந்த நிலையை ஓராண்டுக்கு முந்தைய அதே மாதத்துடன் ஒப்பிடுகிறது. எனவே இரண்டும் வெவ்வேறு திசைகளில் நகரலாம்."
+        },
+        "background": {
+          "en": "On 14 December the commerce ministry released provisional November wholesale figures. The index rose from 113.3 in October to 113.6 in November while annual inflation eased from 12.29% to 11.92%. A separate statistics ministry release put November’s provisional annual consumer inflation at 6.17%.",
+          "ta": "டிசம்பர் 14 அன்று வணிக அமைச்சகம் நவம்பர் மாதத்துக்கான தற்காலிக மொத்த விலை மதிப்பீட்டை வெளியிட்டது. குறியீடு அக்டோபரில் 113.3 ஆக இருந்து நவம்பரில் 113.6 ஆக உயர்ந்தது. ஆண்டுப் பணவீக்கம் 12.29 சதவீதத்திலிருந்து 11.92 சதவீதமாகக் குறைந்தது. புள்ளியியல் அமைச்சகத்தின் தனி வெளியீட்டில் நவம்பர் மாத ஆண்டுச் சில்லறைப் பணவீக்கம் 6.17 சதவீதம் எனத் தற்காலிகமாக மதிப்பிடப்பட்டது."
+        },
+        "modelEssay": {
+          "en": "A purchasing officer reads that wholesale inflation has eased and expects the next invoice to be lower. The supplier points to an index that has risen. Both have read the same release, but the officer has drawn a conclusion about the next bill from a comparison covering twelve months.\n\nUsing the published rounded indices, the October-to-November change was roughly 0.26%. The annual rates answer another question. October is compared with October of the previous year, while November is compared with the previous November. The reference level changes too. The annual rate can fall even as this month’s basket costs a little more than last month’s. Its decline of 0.37 percentage points therefore cannot be deducted from an invoice as a discount.\n\nThe consumer index poses a further question. A household buys a different basket at a different stage of the market. Rent, services, retail margins and the mix of items in its budget matter. A difference between the wholesale and consumer rates alone cannot tell us how much profit retailers earned. To investigate a particular commodity, follow comparable grades and quantities through wholesale and retail markets over several months, allowing for transport and changes in stocks.\n\nA public briefing should name the index, period, comparator and provisional status beside every figure. Readers could then distinguish a slower annual rise from a fall in prices and decide which evidence actually bears on their purchase.",
+          "ta": "மொத்த விலைப் பணவீக்கம் குறைந்ததாகப் படிக்கும் கொள்முதல் அலுவலர் அடுத்த விலைப்பட்டியலில் தொகை குறையும் என எதிர்பார்க்கிறார். விலைக் குறியீடு உயர்ந்திருப்பதாக வழங்குநர் சுட்டிக்காட்டுகிறார். இருவரும் ஒரே செய்தியைப் படித்துள்ளனர். ஆனால் பன்னிரண்டு மாத இடைவெளியிலான ஒப்பீட்டைக் கொண்டு அடுத்த கொள்முதலின் விலையை அலுவலர் ஊகித்துவிட்டார்.\n\nவெளியிடப்பட்ட குறியீட்டு எண்களைக் கொண்டு கணக்கிட்டால் அக்டோபரிலிருந்து நவம்பருக்கு உயர்வு சுமார் 0.26 சதவீதம். ஆண்டுப் பணவீக்க விகிதத்திலோ இந்த அக்டோபரைக் கடந்த அக்டோபருடனும் இந்த நவம்பரைக் கடந்த நவம்பருடனும் ஒப்பிடுகிறோம். ஒப்பீட்டுக்கான தொடக்க நிலையும் மாறுகிறது. கடந்த மாதத்தைவிட இம்மாதம் பொருட்களின் விலை சற்று உயர்ந்தாலும் ஆண்டு விகிதம் குறையலாம். ஆண்டு விகிதத்தில் ஏற்பட்ட 0.37 சதவீதப் புள்ளி சரிவை விலைப்பட்டியலுக்கான தள்ளுபடியாகக் கழிக்க இயலாது.\n\nநுகர்வோர் விலைக் குறியீட்டின் பொருட்களும் அவற்றுக்கான எடைகளும் மாறுபடுகின்றன. குடும்பத்தின் செலவில் வாடகை, சேவைகள், கடையில் செலுத்தும் விலை ஆகியவை இடம்பெறுகின்றன. மொத்த விலை மற்றும் சில்லறை விலைப் பணவீக்க விகிதங்களுக்கிடையிலான வேறுபாட்டை மட்டும் கொண்டு கடைக்காரரின் லாபத்தைக் கணிக்க முடியாது. ஒரு பொருளை ஆராய ஒரே தரம், ஒரே அளவு கொண்ட பொருளின் விலையை மொத்தச் சந்தையிலும் சில்லறைச் சந்தையிலும் பல மாதங்கள் பதிவு செய்ய வேண்டும். போக்குவரத்துச் செலவையும் கையிருப்பு மாற்றத்தையும் கணக்கில் கொள்ள வேண்டும்.\n\nபொதுமக்களுக்கான விளக்கத்தில் ஒவ்வொரு எண்ணுக்கும் அருகில் குறியீட்டின் பெயர், எந்த மாதம், எதனுடன் ஒப்பீடு, மதிப்பீடு தற்காலிகமானதா என்பவற்றைக் குறிப்பிடலாம். அப்போதுதான் ஆண்டு விலையேற்றத்தின் வேகம் குறைவதையும் பொருளின் விலை குறைவதையும் வாசகர் வேறுபடுத்திப் புரிந்துகொள்ள முடியும்."
+        },
+        "conclusion": {
+          "en": "Choose the comparison period before interpreting the direction of price change.",
+          "ta": "விலை மாற்றத்தின் திசையை விளக்குமுன் எந்தக் காலத்துடன் ஒப்பிடுகிறோம் என்பதைத் தெளிவுபடுத்த வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Explain why a decline of 0.37 percentage points in annual inflation need not reduce a buyer’s November bill.",
+            "ta": "ஆண்டுப் பணவீக்கத்தில் 0.37 சதவீதப் புள்ளி சரிவு ஏற்பட்டும் நவம்பர் கொள்முதல் தொகை ஏன் குறையாமல் இருக்கலாம்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Indian economy and inflation",
+          "GS III · Interpretation of economic indicators"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Commerce and Industry · 14 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349238&lang=1&reg=3"
+          },
+          {
+            "name": "Ministry of Statistics and Programme Implementation · 14 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What makes an internship worth a student’s commute in Coimbatore?",
+          "ta": "கோவை மாணவரின் பயணத்துக்குப் பயனுள்ள தொழிற்பயிற்சி எது?"
+        },
+        "summary": {
+          "en": "A college can judge an internship by the work a student learns to perform, the feedback received and the cost of attending.",
+          "ta": "மாணவர் செய்யக் கற்றுக்கொண்ட பணி, அவருக்குக் கிடைத்த வழிகாட்டுதல், பங்கேற்பதற்கான செலவு ஆகியவற்றைக் கொண்டு கல்லூரி தொழிற்பயிற்சியை மதிப்பிடலாம்."
+        },
+        "background": {
+          "en": "On 4 December PIB Chennai reported that IIT Madras-led SWAYAM Plus had launched an internship portal and invited employer interest. Its stated aim of facilitating more than one lakh opportunities concerns future opportunities across India. The following Coimbatore example is hypothetical.",
+          "ta": "சென்னை ஐஐடி வழிநடத்தும் ஸ்வயம் பிளஸ், தொழிற்பயிற்சி இணையவாயிலைத் தொடங்கி நிறுவனங்களிடம் விருப்பம் கோரியதாக டிசம்பர் 4 அன்று சென்னை பத்திரிகைத் தகவல் அலுவலகம் தெரிவித்தது. ஒரு லட்சத்துக்கும் அதிகமான பயிற்சி வாய்ப்புகளை ஏற்படுத்துவது நாடு முழுவதற்குமான இலக்கு. கீழே வருவது கோவையை மையமாகக் கொண்ட ஓர் எடுத்துக்காட்டு."
+        },
+        "modelEssay": {
+          "en": "Consider two offers to a polytechnic student in Coimbatore. The nearer workshop names a supervisor and a task: compare incoming components with a drawing and explain a rejected item. The more distant firm lists a prestigious department but gives no timetable. Counting either listing as a completed learning opportunity would conceal the decision the student actually faces.\n\nBefore accepting an offer, the college could ask the employer to specify the task, hours, travel support and time reserved for feedback. The student can then compare the stipend with fares and meals and see whether the shift ends before the last bus. A short placement close to home may be workable for someone who cares for a family member. A longer placement can be worthwhile if the additional weeks bring more demanding work.\n\nAgree on a small piece of evidence the student can take back without disclosing company information. For the workshop example, this could be a sketch of a sample component, an explanation of the measurement and a supervisor’s correction. Ask the student to repeat the exercise with an unfamiliar sample. A certificate records attendance; the second attempt shows what the student can now do independently.\n\nWhen reviewing the scheme, keep vacancies, accepted offers, actual starts and completed placements separate. Contact a sample of students who declined. If a bus connection repeatedly prevents attendance, revising shift times with employers may create more usable opportunities than posting additional vacancies.",
+          "ta": "கோவையில் ஒரு பாலிடெக்னிக் மாணவருக்கு இரண்டு தொழிற்பயிற்சி வாய்ப்புகள் கிடைப்பதாகக் கொள்வோம். அருகிலுள்ள பட்டறை மேற்பார்வையாளரின் பெயரையும் பணியையும் தெரிவிக்கிறது. வந்த உதிரிப்பாகத்தை வரைபடத்துடன் ஒப்பிட்டு, ஒரு பாகம் ஏன் நிராகரிக்கப்பட்டது என்பதை மாணவர் விளக்க வேண்டும். தொலைவிலுள்ள நிறுவனம் புகழ்பெற்ற ஒரு பிரிவின் பெயரைக் குறிப்பிடுகிறது; பணி நேரத்தைத் தெரிவிக்கவில்லை. இரண்டு அறிவிப்புகளையும் முடிவுற்ற பயிற்சியாக எண்ணினால் மாணவர் எடுக்க வேண்டிய உண்மையான முடிவு கணக்கில் வராது.\n\nபணியின் தன்மை, நேரம், பயண உதவி, மாணவரின் வேலையை மதிப்பிட்டு ஆலோசனை வழங்க ஒதுக்கிய நேரம் ஆகியவற்றை நிறுவனத்திடம் கல்லூரி கேட்கலாம். உதவித்தொகையுடன் பேருந்துக் கட்டணத்தையும் உணவுச் செலவையும் ஒப்பிடுவதோடு கடைசிப் பேருந்துக்கு முன் பணி முடியுமா என்றும் மாணவர் பார்க்கலாம். குடும்ப உறுப்பினரைப் பராமரிப்பவருக்கு அருகில் குறுகிய காலப் பயிற்சி ஏற்றதாக இருக்கலாம். கூடுதல் வாரங்களில் படிப்படியாகக் கடினமான பணிகள் கிடைத்தால் நீண்ட பயிற்சியும் பயனளிக்கும்.\n\nநிறுவனத்தின் தனிப்பட்ட விவரங்களை வெளிப்படுத்தாமல் மாணவர் கற்றதை எடுத்துக்காட்ட ஒரு பணியை முன்கூட்டியே தீர்மானிக்கலாம். மாதிரிப் பாகத்தின் வரைபடம், அதை எவ்வாறு அளந்தார் என்ற விளக்கம், மேற்பார்வையாளர் சுட்டிக்காட்டிய திருத்தம் ஆகியவற்றைக் கல்லூரிக்கு எடுத்துவரலாம். பின்னர் புதிதான ஒரு மாதிரியை அளக்கச் சொல்லலாம். வருகையைச் சான்றிதழில் பார்க்கலாம். இப்போது தானாக என்ன செய்ய முடிகிறது என்பதை இரண்டாம் முயற்சியில் காணலாம்.\n\nகாலியிடங்கள், ஏற்றுக்கொண்ட வாய்ப்புகள், உண்மையில் தொடங்கிய பயிற்சிகள், முடித்த பயிற்சிகள் ஆகியவற்றைத் தனித்தனியே கணக்கிட வேண்டும். வாய்ப்பை மறுத்த சிலரிடமும் காரணம் கேட்கலாம். பேருந்து நேரமே பலருக்குத் தடையாக இருந்தால், மேலும் காலியிடங்களை அறிவிப்பதைவிட நிறுவனங்களுடன் பேசி பணி நேரத்தை மாற்றுவது பயன்படுத்தக்கூடிய வாய்ப்புகளை அதிகரிக்கும்."
+        },
+        "conclusion": {
+          "en": "An internship becomes a usable educational opportunity when students can attend and demonstrate a skill afterwards.",
+          "ta": "மாணவரால் பங்கேற்கவும் பின்னர் ஒரு திறனைச் செயலால் காட்டவும் முடிந்தால்தான் தொழிற்பயிற்சி பயன்படுத்தக்கூடிய கல்வி வாய்ப்பாகிறது."
+        },
+        "questions": [
+          {
+            "en": "Which evidence would help a Tamil Nadu polytechnic distinguish successful internship matching from actual workplace learning?",
+            "ta": "பயிற்சி இடம் கிடைத்ததையும் பணியிடத்தில் திறன் கற்றதையும் வேறுபடுத்திப் பார்க்க தமிழகப் பாலிடெக்னிக்குக்கு எந்தச் சான்றுகள் உதவும்?"
+          }
+        ],
+        "syllabus": [
+          "TNPSC Group I Mains · Technical education and employment in Tamil Nadu",
+          "TNPSC Group I Mains · Industrial development and skills"
+        ],
+        "sources": [
+          {
+            "name": "PIB Chennai · IIT Madras SWAYAM Plus · 4 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345740&lang=1&reg=6"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Commerce and Industry · 14 December 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349238&lang=1&reg=3"
+        },
+        {
+          "name": "Ministry of Statistics and Programme Implementation · 14 December 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&lang=2&reg=48"
+        },
+        {
+          "name": "PIB Chennai · IIT Madras SWAYAM Plus · 4 December 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345740&lang=1&reg=6"
+        }
+      ],
+      "generatedAt": "2026-12-15T04:28:07.247Z"
+    },
+    {
       "id": "2026-12-14",
       "date": "2026-12-14",
       "upsc": {
