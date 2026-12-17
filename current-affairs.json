@@ -1,6 +1,164 @@
 {
   "records": [
     {
+      "date": "2026-12-17",
+      "upsc": {
+        "title": {
+          "en": "What can a resident verify about a recharge pit?",
+          "ta": "மழைநீர் செறிவூட்டுக் குழியைப் பற்றி உள்ளூர்வாசியால் எதை உறுதிப்படுத்த முடியும்?"
+        },
+        "summary": {
+          "en": "On 16 December the Ministry of Jal Shakti reported that citizen feedback on recorded water structures had opened on 1 December.",
+          "ta": "பதிவாகியுள்ள நீர்சேமிப்புக் கட்டமைப்புகள் குறித்து மக்கள் கருத்துத் தெரிவிக்கும் வசதி டிசம்பர் 1 முதல் தொடங்கியதாக டிசம்பர் 16 அன்று ஜல் சக்தி அமைச்சகம் தெரிவித்தது."
+        },
+        "background": {
+          "en": "Recognition under the programme takes completed structures into account. Local observations can help check that count and identify maintenance needs.",
+          "ta": "இத்திட்டத்தில் அங்கீகாரம் வழங்கும்போது கட்டி முடிக்கப்பட்ட கட்டமைப்புகளின் எண்ணிக்கையும் கணக்கில் கொள்ளப்படுகிறது. அந்த எண்ணிக்கையைச் சரிபார்க்கவும் பராமரிப்புத் தேவையை அறியவும் உள்ளூர் மக்களின் நேரடிப் பார்வை உதவும்."
+        },
+        "modelEssay": {
+          "en": "Suppose a village map lists two recharge pits near a school. Residents might immediately recognise that both pins mark the same pit on opposite sides of a boundary. Someone who walks past after rain might also notice that runoff follows the road because silt blocks the inlet. These are distinct findings. One calls for correcting the inventory, the other for clearing the inlet and checking it again after rain.\n\nA feedback form could ask what the resident observed, on which date, and whether the site was accessible. An offline route through the panchayat would let people without a smartphone contribute. Each report deserves a reference number and a visible decision, including reasons where officials disagree. Otherwise the easiest reports to submit may come to represent the whole village.\n\nA photograph can establish that a pit exists. Estimating its contribution to the aquifer requires repeated observations of rainfall, nearby water levels and pumping. A district should reserve that more expensive work for a sample of sites. Combining the two kinds of evidence would direct scarce field staff to places where a visit could change a decision.",
+          "ta": "ஒரு பள்ளிக்கு அருகே இரண்டு செறிவூட்டுக் குழிகள் இருப்பதாக வரைபடம் காட்டுகிறது என்று வைத்துக்கொள்வோம். எல்லைக்கோட்டின் இருபுறமும் குறியிட்டிருப்பது ஒரே குழியைத்தான் என்று ஊராருக்குத் தெரியலாம். மழைக்குப் பின் அந்த வழியாகச் செல்பவர், நுழைவாயிலில் வண்டல் அடைத்திருப்பதால் தண்ணீர் சாலையை ஒட்டி ஓடுவதைக் கவனிக்கலாம். முதல் தகவலுக்குப் பட்டியலைத் திருத்த வேண்டும். இரண்டாவதற்கு அடைப்பை நீக்கி அடுத்த மழையில் மீண்டும் பார்க்க வேண்டும்.\n\nஎன்ன பார்த்தீர்கள், எந்த நாளில் பார்த்தீர்கள், இடத்தை அணுக முடிந்ததா என்று கருத்துப் படிவத்தில் கேட்கலாம். திறன்பேசி இல்லாதவர்கள் ஊராட்சி அலுவலகத்தில் பதிவு செய்யலாம். ஒவ்வொரு பதிவுக்கும் எண்ணும் அதன் மீது எடுத்த முடிவும் கிடைக்க வேண்டும். அதிகாரிகள் கருத்தை ஏற்காவிட்டால் காரணத்தைத் தெரிவிக்கலாம். இணையத்தில் எளிதாகப் பதிவு செய்யக்கூடிய சிலரின் அனுபவத்தை மட்டுமே வைத்து ஊர் முழுவதையும் மதிப்பிடுவதால் ஏற்படும் பிழை இவ்வாறு குறையும்.\n\nகுழி இருப்பதைப் படம் காட்டலாம். அதன் மூலம் நிலத்தடி நீர் எவ்வளவு உயர்ந்தது என்பதை மதிப்பிட மழையளவு, அருகிலுள்ள கிணறுகளின் நீர்மட்டம், நீர் இறைக்கும் அளவு ஆகியவற்றைத் தொடர்ந்து கவனிக்க வேண்டும். தேர்ந்தெடுத்த சில இடங்களில் இந்த விரிவான ஆய்வை நடத்தினால் கள அலுவலர்களின் நேரத்தைப் பயனுள்ள வகையில் செலவிடலாம்."
+        },
+        "conclusion": {
+          "en": "Assign separate follow-up actions to duplicate records, damaged structures and questions about groundwater impact.",
+          "ta": "இரட்டைப் பதிவு, கட்டமைப்புச் சேதம், நிலத்தடி நீரில் ஏற்பட்ட மாற்றம் ஆகிய ஒவ்வொன்றுக்கும் பொருத்தமான தொடர் நடவடிக்கை தேவை."
+        },
+        "questions": [
+          {
+            "en": "Design a response to a resident who reports that rainwater bypasses a listed pit.",
+            "ta": "பட்டியலில் உள்ள குழிக்குள் மழைநீர் செல்லவில்லை என்ற புகாருக்கு என்ன நடவடிக்கை எடுப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS II – Citizen participation and accountability",
+          "பொதுப் பாடம் II – மக்கள் பங்கேற்பும் நிர்வாகப் பொறுப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Jal Shakti, 16 December 2026 – Citizen feedback on reported structures",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350182&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Which junction should Virudhunagar inspect first?",
+          "ta": "விருதுநகரில் எந்தச் சாலைச் சந்திப்பை முதலில் ஆய்வு செய்ய வேண்டும்?"
+        },
+        "summary": {
+          "en": "Virudhunagar district reported a multi-department road safety and law-and-order review on 15 December. How should such a review choose a site for inspection?",
+          "ta": "சாலைப் பாதுகாப்பு மற்றும் சட்டம் ஒழுங்கு குறித்து பல்துறை ஆய்வுக் கூட்டம் நடைபெற்றதாக விருதுநகர் மாவட்ட நிர்வாகம் டிசம்பர் 15 அன்று தெரிவித்தது. கள ஆய்வுக்கான இடத்தை இத்தகைய கூட்டம் எவ்வாறு தேர்ந்தெடுக்கலாம்?"
+        },
+        "background": {
+          "en": "Police records, bus routes and residents' accounts describe different aspects of a junction. A district can combine them to decide where observation is most urgent.",
+          "ta": "காவல்துறைப் பதிவுகள், பேருந்து வழித்தடங்கள், குடியிருப்போரின் அனுபவங்கள் ஆகியவை ஒரு சந்திப்பின் வெவ்வேறு அம்சங்களை உணர்த்துகின்றன. இவற்றை இணைத்துப் பார்த்தால் எங்கே உடனடியாக ஆய்வு தேவை என்று தீர்மானிக்கலாம்."
+        },
+        "modelEssay": {
+          "en": "Imagine choosing between a junction with several reported collisions and a market entrance where traders say people have stopped crossing on foot. A collision count draws attention to the first. At the second, a low count could reflect the long detour people already take. A sensible review would inspect the first promptly and arrange a short observation at the market during its busiest hour.\n\nAt the market, staff could walk the route from the bus stop with a vendor who pushes a cart. Where does waiting traffic obscure the crossing? How long does a person carrying goods wait for a gap? Do conditions change when the evening bus turns? The road engineer and bus operator could then test a change to the stopping point, taking care that passengers can still reach the market entrance.\n\nA month later the same team should return at the same hour and record crossing delays, traffic conflicts and the length of the walk. If traffic has merely shifted to a neighbouring lane, residents there should be heard before a permanent change. A district meeting becomes accountable when the location, responsible officer and date for reassessment are recorded together.",
+          "ta": "அடிக்கடி விபத்துப் பதிவாகும் ஒரு சந்திப்பும், மக்கள் நடந்து கடப்பதையே விட்டுவிட்டதாக வணிகர்கள் கூறும் ஒரு சந்தை நுழைவாயிலும் இருக்கின்றன என்று வைத்துக்கொள்வோம். விபத்து எண்ணிக்கை முதல் இடத்தின் அவசரத்தைக் காட்டுகிறது. இரண்டாவது இடத்தில் மக்கள் நீண்ட சுற்றுவழியைப் பயன்படுத்துவதாலேயே விபத்துகள் குறைவாக இருக்கலாம். முதல் இடத்தை உடனே ஆய்வு செய்வதுடன் சந்தையில் கூட்டம் மிகுந்த நேரத்தில் நேரடியாகக் கவனிக்கவும் ஏற்பாடு செய்யலாம்.\n\nபேருந்து நிறுத்தத்திலிருந்து சந்தைக்கு வண்டியைத் தள்ளிச் செல்லும் வியாபாரியுடன் அலுவலர்கள் நடந்து பார்க்கலாம். எந்த இடத்தில் நிற்கும் வாகனங்கள் எதிரே வருபவரை மறைக்கின்றன? சுமையுடன் ஒருவர் கடப்பதற்கு எவ்வளவு நேரம் காத்திருக்கிறார்? மாலைப் பேருந்து திரும்பும்போது நிலைமை மாறுகிறதா? சாலைப் பொறியாளரும் போக்குவரத்துக் கழகமும் சேர்ந்து பேருந்து நிற்கும் இடத்தைச் சோதனை முறையில் மாற்றிப் பார்க்கலாம். பயணிகள் சந்தையை அடையும் தூரமும் கணக்கில் வர வேண்டும்.\n\nஒரு மாதம் கழித்து அதே நேரத்தில் மீண்டும் சென்று காத்திருக்கும் நேரம், மோதல் நேரிட இருந்த சந்தர்ப்பங்கள், நடக்கும் தூரம் ஆகியவற்றைப் பதிவு செய்யலாம். போக்குவரத்து பக்கத்துத் தெருவுக்குத் திரும்பியிருந்தால் அங்குள்ளவர்களின் அனுபவத்தையும் கேட்க வேண்டும். இடம், பொறுப்பான அலுவலர், மறுஆய்வு நாள் ஆகிய மூன்றையும் கூட்டப் பதிவேட்டில் குறிப்பிட்டால் நடவடிக்கையைக் கண்காணிக்க முடியும்."
+        },
+        "conclusion": {
+          "en": "Judge a trial by whether people can make the journey safely and by what changes on adjoining streets.",
+          "ta": "சோதனை மாற்றத்துக்குப் பிறகு மக்கள் பாதுகாப்பாகச் செல்ல முடிகிறதா என்பதையும் அருகிலுள்ள தெருக்களில் ஏற்பட்ட விளைவுகளையும் மதிப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Why could a junction with few recorded collisions still deserve inspection?",
+            "ta": "விபத்துகள் குறைவாகப் பதிவான சந்திப்புக்கும் கள ஆய்வு தேவைப்படுவது ஏன்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains – District administration and transport in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு – தமிழக மாவட்ட நிர்வாகமும் போக்குவரத்தும்"
+        ],
+        "sources": [
+          {
+            "name": "Virudhunagar district, 15 December 2026 – Road safety review",
+            "url": "https://virudhunagar.nic.in/review-meeting-on-law-and-order-and-road-safety/"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "upsc": {
+        "title": {
+          "en": "How should a digital archive record an uncertain reading?",
+          "ta": "சுவடியில் தெளிவில்லாத எழுத்தை மின்னணுக் காப்பகம் எப்படிப் பதிவு செய்ய வேண்டும்?"
+        },
+        "summary": {
+          "en": "A Ministry of Ayush report on 15 December described palm-leaf conservation and digitisation at the Bhubaneswar congress held from 10 to 13 December.",
+          "ta": "புவனேசுவரத்தில் டிசம்பர் 10 முதல் 13 வரை நடைபெற்ற மாநாட்டில் ஓலைச்சுவடிப் பாதுகாப்பும் மின்னாக்கமும் காட்சிப்படுத்தப்பட்டதாக டிசம்பர் 15 அன்று ஆயுஷ் அமைச்சகம் தெரிவித்தது."
+        },
+        "background": {
+          "en": "Digitisation yields a picture. Transcription identifies characters, while translation interprets the passage in another language. Each stage requires its own record.",
+          "ta": "மின்னாக்கம் ஓலையின் படத்தை அளிக்கிறது. படியெடுப்பவர் அதிலுள்ள எழுத்துகளை அடையாளம் காண்கிறார். மொழிபெயர்ப்பவர் தொடரின் பொருளை இன்னொரு மொழியில் தருகிறார். ஒவ்வொரு பணிக்கும் தனிப் பதிவு தேவை."
+        },
+        "modelEssay": {
+          "en": "A crack runs through a word on a palm leaf. A scholar enlarging the image sees two possible letters. A search engine, however, will usually return whichever spelling entered the catalogue. A single silent guess can therefore decide what the next generation of readers finds.\n\nAn archive can retain the original image, link each transcription to its line and mark the damaged character. Two scholars may offer different readings. Recording their names, dates and reasons makes disagreement usable evidence. A neighbouring leaf or another copy of the work might settle the question years later. Keeping earlier versions lets readers understand why an interpretation changed.\n\nAccess also depends on the people who hold the originals. They may know the order of loose leaves or the local name of a script. Agreements on attribution, access and the return of digital copies should accompany photography. One practical test of the catalogue is to give a student a translated passage and ask them to trace a doubtful word back to the image. That tests preservation of evidence as well as ease of discovery.",
+          "ta": "ஓலையில் ஏற்பட்ட கீறல் ஒரு சொல்லின் நடுவே செல்கிறது. படத்தைப் பெரிதாக்கிப் பார்க்கும் ஆய்வாளருக்கு ஓர் எழுத்தை இரண்டு விதமாகப் படிக்க முடிகிறது. ஆனால் பட்டியலில் எந்தச் சொல் பதியப்பட்டதோ அதையே தேடுபொறி காட்டும். ஊகம் என்று குறிக்காமல் பதிந்த ஓர் எழுத்து அடுத்த தலைமுறை எதைக் கண்டுபிடிக்க முடியும் என்பதையே தீர்மானித்துவிடும்.\n\nமூலப்படத்தைப் பாதுகாத்து, படியெடுத்த ஒவ்வொரு வரியையும் படத்தில் அதற்குரிய இடத்துடன் இணைக்கலாம். சேதமடைந்த எழுத்துக்குக் குறியிடலாம். இரண்டு வாசிப்புகள் இருந்தால் அவற்றை முன்வைத்தவர்கள், தேதி, காரணம் ஆகியவற்றையும் சேர்க்கலாம். பின்னாளில் அடுத்த ஓலையோ அதே நூலின் வேறொரு பிரதியோ ஐயத்தைத் தீர்க்கலாம். முந்தைய பதிவை வைத்திருந்தால் விளக்கம் மாறியதற்கான காரணம் புரியும்.\n\nஉதிர்ந்த ஓலைகளின் வரிசையையோ எழுத்துமுறையின் உள்ளூர்ப் பெயரையோ சுவடியைப் பாதுகாத்த குடும்பம் அறிந்திருக்கலாம். யாருக்குப் படத்தைப் பார்க்க அனுமதி, யாருடைய பங்களிப்பைப் பதிவு செய்வது, குடும்பத்துக்கு நகல் எப்போது கிடைக்கும் என்பதையும் படமெடுக்கும்போதே பேச வேண்டும். ஒரு மாணவரிடம் மொழிபெயர்ப்பைக் கொடுத்து, ஐயத்துக்குரிய சொல்லை மூல ஓலைப்படத்தில் கண்டுபிடிக்கச் சொல்வது காப்பகத்தின் பயன்பாட்டைச் சோதிக்கும் வழி."
+        },
+        "conclusion": {
+          "en": "A reader should be able to follow a disputed word back to the leaf and identify who proposed each reading.",
+          "ta": "கருத்து வேறுபாடு உள்ள சொல்லை மூல ஓலை வரை சென்று பார்க்கவும் ஒவ்வொரு வாசிப்பை முன்வைத்தவரை அறியவும் வாசகரால் முடிய வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would you catalogue a damaged word with two plausible readings?",
+            "ta": "இரண்டு விதமாகப் படிக்கக்கூடிய சேதமடைந்த சொல்லை எவ்வாறு பட்டியலிடுவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS I – Indian culture and documentary heritage",
+          "பொதுப் பாடம் I – இந்தியப் பண்பாடும் ஆவண மரபும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Ayush, 15 December 2026 – Manuscriptology exhibit",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349885&lang=1&reg=6"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Who can store two days of drinking water in Tiruvarur?",
+          "ta": "திருவாரூரில் இரண்டு நாளுக்கான குடிநீரை யாரால் சேமிக்க முடியும்?"
+        },
+        "summary": {
+          "en": "Tiruvarur district announced on 14 December that maintenance would interrupt supply on 16 and 17 December. The notice raises a question about households with little storage.",
+          "ta": "பராமரிப்புப் பணிக்காக டிசம்பர் 16, 17 தேதிகளில் குடிநீர் விநியோகம் நிறுத்தப்படும் எனத் திருவாரூர் மாவட்ட நிர்வாகம் டிசம்பர் 14 அன்று அறிவித்தது. தண்ணீர் சேமிக்க இடமில்லாத வீடுகளுக்கு என்ன ஏற்பாடு தேவை?"
+        },
+        "background": {
+          "en": "Advance notice gives households time to prepare. Its value depends on whether water reaches them before the interruption and whether they have containers and space.",
+          "ta": "முன்னறிவிப்பு கிடைத்தால் குடும்பங்கள் தயாராகலாம். ஆனால் விநியோகம் நிற்கும் முன் தண்ணீர் வந்தால்தான் குடங்களை நிரப்ப முடியும். அவற்றை வைக்க வீட்டில் இடமும் வேண்டும்."
+        },
+        "modelEssay": {
+          "en": "Consider a tenant who collects water from a street tap before leaving for work. Reading the notice on time solves only one problem. If the tap runs after the bus leaves, or the family shares one small room, storing two days of water may be impossible. A household with a rooftop tank experiences the same interruption quite differently.\n\nBefore a planned shutdown, local staff could ask street-tap users when water last reached the end of each line. That information would help them choose temporary collection points and announce hours that wage workers can use. A tanker parked beside a main road may be easy to refill but difficult for an older resident to reach carrying a full pot. A second stop on a side street can matter more than another general announcement.\n\nRestoration should be checked at the farthest tap. Recording when the pump restarted tells engineers about the equipment. Asking when residents could fill a pot tells the local body about the service. Publishing both times would help the next maintenance team plan more accurately.",
+          "ta": "தெருக்குழாயில் தண்ணீர் பிடித்துவிட்டு வேலைக்குச் செல்லும் வாடகை வீட்டுக் குடும்பத்தை எடுத்துக்கொள்வோம். அறிவிப்பை உரிய நேரத்தில் படித்தாலும் பேருந்து புறப்பட்ட பிறகுதான் குழாயில் தண்ணீர் வந்தால் என்ன செய்வது? ஒரே அறையில் வாழும் குடும்பத்துக்கு இரண்டு நாளுக்கான குடங்களை வைக்க இடமும் இருக்காது. அதே தெருவில் மேல்நிலைத் தொட்டி உள்ள வீட்டுக்கு இந்த இடையூறு வேறுவிதமாக இருக்கும்.\n\nபராமரிப்புக்கு முன் ஒவ்வொரு குழாய் வழித்தடத்தின் கடைசிப் பகுதியில் எப்போது தண்ணீர் வந்தது என்பதை அங்குள்ளவர்களிடம் கேட்டறியலாம். அந்தத் தகவலை வைத்து மாற்று விநியோக இடங்களையும் கூலி வேலைக்குச் செல்பவர்களுக்கு ஏற்ற நேரத்தையும் தேர்ந்தெடுக்கலாம். பிரதான சாலையில் லாரியை நிறுத்துவது ஓட்டுநருக்கு வசதியாக இருக்கலாம். முதியவர் ஒருவர் நிறைகுடத்தை அங்கிருந்து வீட்டுக்குச் சுமந்து செல்வது கடினம். அருகிலுள்ள குறுக்குத் தெருவிலும் லாரி நிற்பது அவருக்கு நேரடியாக உதவும்.\n\nவிநியோகம் சீரானதைக் கடைசித் தெருக்குழாய் வரை சென்று உறுதிப்படுத்த வேண்டும். மோட்டார் இயங்கத் தொடங்கிய நேரம் இயந்திரத்தின் நிலையைக் காட்டும். குடம் நிரப்ப முடிந்த நேரம் மக்களுக்குச் சேவை கிடைத்ததைக் காட்டும். இரண்டையும் பதிவு செய்தால் அடுத்த பராமரிப்புக்குத் துல்லியமாகத் திட்டமிடலாம்."
+        },
+        "conclusion": {
+          "en": "Use the time and distance needed to collect water to judge the temporary arrangements.",
+          "ta": "மாற்று ஏற்பாட்டின் பயனை மதிப்பிட, ஒரு குடம் தண்ணீர் பிடிக்க மக்கள் செலவிட்ட நேரத்தையும் நடந்த தூரத்தையும் கணக்கிடலாம்."
+        },
+        "questions": [
+          {
+            "en": "How would you choose two temporary distribution points in a ward?",
+            "ta": "ஒரு வார்டில் இரண்டு தற்காலிகக் குடிநீர் விநியோக இடங்களை எப்படித் தேர்ந்தெடுப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains – Local bodies and public service delivery in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு – தமிழக உள்ளாட்சி அமைப்புகளும் பொதுச் சேவை வழங்கலும்"
+        ],
+        "sources": [
+          {
+            "name": "Tiruvarur district, 14 December 2026 – Maintenance notice",
+            "url": "https://tiruvarur.nic.in/drinking-water-supply-to-be-suspended-on-dec-16-17-due-to-maintenance-works/"
+          }
+        ]
+      }
+    },
+    {
       "id": "2026-12-15",
       "date": "2026-12-15",
       "upsc": {
