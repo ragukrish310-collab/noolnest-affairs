@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-18",
+      "upsc": {
+        "title": {
+          "en": "Who acts when a highway wall sends a warning?",
+          "ta": "நெடுஞ்சாலைத் தாங்குச்சுவரில் மாற்றம் தெரிந்தால் யார் நடவடிக்கை எடுப்பது?"
+        },
+        "summary": {
+          "en": "A highway monitoring programme raises a question of public administration. Who has the authority, staff and funds to act on a warning at night?",
+          "ta": "நெடுஞ்சாலைக் கண்காணிப்புத் திட்டம் ஒரு நிர்வாகக் கேள்வியை எழுப்புகிறது. இரவில் எச்சரிக்கை வந்தால் நடவடிக்கை எடுக்க யாருக்கு அதிகாரம், பணியாளர்கள், நிதி உள்ளன?"
+        },
+        "background": {
+          "en": "On 17 December the road transport ministry described NHAI’s plan to instrument selected reinforced-soil walls. The deployment target runs from the appointed date. The release describes a rollout, with active monitoring to follow.",
+          "ta": "தேர்ந்தெடுக்கப்பட்ட வலுவூட்டப்பட்ட மண் தாங்குச்சுவர்களில் அளவீட்டுக் கருவிகளை அமைக்கும் தேசிய நெடுஞ்சாலை ஆணையத்தின் திட்டத்தை டிசம்பர் 17 அன்று சாலைப் போக்குவரத்து அமைச்சகம் விளக்கியது. கருவிகளை நிறுவுவதற்கான காலக்கெடு திட்டத்தில் நிர்ணயிக்கப்படும் தொடக்க நாளிலிருந்து கணக்கிடப்படுகிறது. நிறுவிய பிறகு தொடர் கண்காணிப்பு நடைபெறும்."
+        },
+        "modelEssay": {
+          "en": "At a flyover approach, a retaining wall holds up the earth beneath the road. A tilt reading can reveal a change while traffic overhead still appears ordinary. The reading buys time. Whether road users benefit from that time depends on decisions taken before the first alert arrives.\n\nConsider a warning received just as the night shift changes. The incoming officer needs the wall’s location, its earlier readings and the name of the engineer responsible for assessing it. The traffic team needs to know who can authorise precautions and communicate decisions to drivers. A time-stamped handover would let the next shift see which actions are pending. A separate notice when an instrument stops reporting would keep a blank screen from being mistaken for a stable wall.\n\nProcurement should therefore cover the people and services needed after installation. A review can trace a sample of alerts from the first reading to the site assessment, the decision and its justification. Repeated false alarms deserve investigation because they consume field time and can erode trust. So do long periods with no data. Recording both gives the authority a better basis for renewing a monitoring contract than counting sensors alone.",
+          "ta": "மேம்பாலத்தை அணுகும் சாலையின் கீழுள்ள மண் சரிந்துவிடாமல் தாங்குச்சுவர் தடுக்கிறது. மேலே போக்குவரத்து வழக்கம்போல் நடந்தாலும் சுவரின் சாய்வில் ஏற்பட்ட மாற்றத்தைக் கருவி காட்டக்கூடும். அந்தத் தகவல் முன்னதாகக் கிடைப்பதால் நடவடிக்கைக்கு நேரம் கிடைக்கிறது. அதை எப்படிப் பயன்படுத்துவது என்பதை எச்சரிக்கை வருவதற்கு முன்பே நிர்வாகம் தீர்மானிக்க வேண்டும்.\n\nஇரவுப் பணி மாறும் நேரத்தில் எச்சரிக்கை வருவதாகக் கொள்வோம். பொறுப்பேற்கும் அலுவலருக்குச் சுவர் இருக்கும் இடம், முந்தைய அளவீடுகள், நிலையை மதிப்பிட வேண்டிய பொறியாளர் ஆகிய விவரங்கள் தேவை. முன்னெச்சரிக்கை நடவடிக்கைக்கு யார் உத்தரவிடலாம், ஓட்டுநர்களுக்கு யார் தகவல் தருவார் என்பதும் போக்குவரத்துக் குழுவுக்குத் தெரிந்திருக்க வேண்டும். நேரத்துடன் பணிப்பதிவை ஒப்படைத்தால் எது இன்னும் நிலுவையில் இருக்கிறது என்பது தெளிவாகும். கருவியிலிருந்து தகவல் வருவது நின்றாலும் தனி அறிவிப்பு தேவை. இல்லையெனில் மாற்றம் பதிவாகாததைச் சுவர் நிலையாக இருப்பதாகக் கருதிவிடலாம்.\n\nகருவி நிறுவிய பிறகு தேவைப்படும் பணியாளர்களுக்கும் பராமரிப்புக்கும் கொள்முதல் ஒப்பந்தத்தில் இடமளிக்க வேண்டும். சில எச்சரிக்கைகளைத் தேர்ந்தெடுத்து முதல் பதிவிலிருந்து கள ஆய்வு, முடிவு, அதற்கான காரணம் வரை தடம் பார்த்தால் நடைமுறையில் உள்ள குறைகள் தெரியும். தவறான எச்சரிக்கைகள் அடிக்கடி வந்தால் களப்பணியாளர்களின் நேரமும் நம்பிக்கையும் குறையும். நீண்ட நேரம் தகவல் கிடைக்காமல் போனதையும் ஆய்வு செய்ய வேண்டும். இத்தகைய பதிவுகள் ஒப்பந்தத்தைப் புதுப்பிக்கும் முடிவுக்கு உதவும்."
+        },
+        "conclusion": {
+          "en": "For each alert, preserve who received it, what they decided and when the field team confirmed the outcome.",
+          "ta": "ஒவ்வொரு எச்சரிக்கையையும் பெற்றவர், அவர் எடுத்த முடிவு, அதன் விளைவைக் களக்குழு உறுதிப்படுத்திய நேரம் ஆகியவற்றைப் பதிவு செய்ய வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "What would you examine before renewing a structural monitoring contract?",
+            "ta": "கட்டமைப்புக் கண்காணிப்பு ஒப்பந்தத்தைப் புதுப்பிக்கும் முன் எவற்றை ஆய்வு செய்வீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Infrastructure and disaster risk reduction",
+          "பொதுப் பாடம் III · உள்கட்டமைப்பும் பேரிடர் அபாயக் குறைப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Road Transport and Highways · 17 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350951&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Can a Theni resident finish a petition in one visit?",
+          "ta": "தேனியில் மனு கொடுத்தவர் ஒரே வருகையில் தன் வேலையை முடிக்க முடியுமா?"
+        },
+        "summary": {
+          "en": "Theni district reported the start of an Ungalai Thedi Ungal Ooril camp on 17 December. A useful test of outreach is how many further journeys a resident must make.",
+          "ta": "தேனி வட்டத்தில் ‘உங்களைத் தேடி உங்கள் ஊரில்’ முகாம் தொடங்கியதாக டிசம்பர் 17 அன்று மாவட்ட நிர்வாகம் தெரிவித்தது. முகாமுக்குப் பிறகு மனுதாரர் இன்னும் எத்தனை முறை அலுவலகம் செல்ல வேண்டியுள்ளது என்பது அதன் பயனை அளவிட ஒரு வழி."
+        },
+        "background": {
+          "en": "A camp brings officers closer to households. When a petition needs records held by two offices, the cost to the applicant depends on who follows up after the desks close.",
+          "ta": "முகாம் மூலம் அலுவலர்கள் மக்கள் வசிக்கும் இடத்துக்கு அருகில் வருகிறார்கள். ஒரு மனுவைத் தீர்க்க இரண்டு அலுவலகங்களின் பதிவுகள் தேவைப்பட்டால், முகாம் முடிந்ததும் யார் அவற்றைப் பெறுகிறார் என்பதைப் பொறுத்தே மனுதாரரின் செலவு அமையும்."
+        },
+        "modelEssay": {
+          "en": "Imagine a daily-wage worker at the Theni camp asking to correct a spelling discrepancy between two records. If each desk sends her to the other for written confirmation, holding both desks in the same hall saves little beyond the first bus fare. A second visit still costs a day’s earnings. This hypothetical case offers a way to judge the design of an outreach camp.\n\nAt intake, an officer could identify the disputed entry, note which office holds the original and give the resident a receipt in Tamil. The receipt should say whether she must supply anything herself and when she can expect an update. If an authorised officer can request the record directly, transferring that task to the applicant creates an avoidable trip. Cases requiring a hearing need a date and a chance for everyone affected to be heard.\n\nA fortnight later, the district could call a sample of applicants, including some whose petitions were transferred. Did the promised update arrive? Did they lose another workday? Could they explain the reason for the decision? Recording both elapsed days and journeys would reveal an important difference. A careful enquiry can take time while sparing the resident repeated travel.",
+          "ta": "இரண்டு பதிவுகளில் தன் பெயரின் எழுத்துகள் வேறுபடுவதைச் சரிசெய்ய ஒரு தினக்கூலித் தொழிலாளி தேனி முகாமுக்கு வருவதாக வைத்துக்கொள்வோம். ஒவ்வொரு அலுவலரும் மற்றவரிடம் எழுத்துப்பூர்வ உறுதி வாங்கி வரச் சொன்னால், இரண்டு மேசைகளும் ஒரே மண்டபத்தில் இருப்பதால் முதல் பேருந்துச் செலவு மட்டுமே மிச்சமாகும். மீண்டும் வர வேண்டியிருந்தால் ஒரு நாள் கூலியையும் இழப்பார். இந்தக் கற்பனை நிகழ்வு முகாமின் செயல்முறையை மதிப்பிட உதவுகிறது.\n\nமனுவைப் பெறும் அலுவலர் எந்தப் பதிவில் முரண்பாடு உள்ளது, மூலப்பதிவு எந்த அலுவலகத்தில் உள்ளது என்பதைக் குறித்துத் தமிழில் ஒப்புகைச் சீட்டு தரலாம். மனுதாரர் தாமாக அளிக்க வேண்டிய ஆவணம் ஏதும் உள்ளதா, அடுத்த தகவல் எப்போது கிடைக்கும் என்பதையும் அதில் எழுதலாம். அதிகாரம் பெற்ற அலுவலரே பதிவைக் கேட்டுப் பெற முடிந்தால் மனுதாரரின் இன்னொரு பயணத்தைத் தவிர்க்கலாம். பிறருடைய உரிமையைப் பாதிக்கும் திருத்தமாக இருந்தால் விசாரணைக்கு நாள் குறித்து அவர்களின் கருத்தையும் கேட்க வேண்டும்.\n\nஇரண்டு வாரங்கள் கழித்துச் சில மனுதாரர்களை மாவட்ட நிர்வாகம் தொடர்புகொள்ளலாம். வேறு துறைக்கு மாற்றப்பட்ட மனுக்களையும் இதில் சேர்க்க வேண்டும். சொன்ன நாளில் தகவல் வந்ததா? மீண்டும் வேலைக்குச் செல்லாமல் அலுவலகம் வர நேரிட்டதா? முடிவுக்கான காரணம் புரிந்ததா? தீர்வுக்கு எடுத்த நாட்களையும் மனுதாரர் மேற்கொண்ட பயணங்களையும் தனித்தனியாகப் பதிவு செய்தால் ஒரு முக்கிய வேறுபாடு தெரியும். முறையான விசாரணைக்கு அவகாசம் கொடுத்தபடியே மக்களின் அலைச்சலைக் குறைக்க முடியும்."
+        },
+        "conclusion": {
+          "en": "Measure the journeys residents make after the camp and give each pending petition an officer responsible for the next update.",
+          "ta": "முகாமுக்குப் பிறகு மக்கள் மேற்கொண்ட பயணங்களைக் கணக்கிடலாம். நிலுவையில் உள்ள ஒவ்வொரு மனுவுக்கும் அடுத்த தகவலை வழங்க வேண்டிய அலுவலரை நியமிக்கலாம்."
+        },
+        "questions": [
+          {
+            "en": "How could a taluk office reduce repeat visits while preserving a fair hearing?",
+            "ta": "முறையான விசாரணையை உறுதிசெய்தபடி மக்கள் மீண்டும் மீண்டும் வருவதை வட்ட அலுவலகம் எப்படிக் குறைக்கலாம்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · District administration and citizen-centric governance in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழக மாவட்ட நிர்வாகமும் மக்கள் சேவையும்"
+        ],
+        "sources": [
+          {
+            "name": "Theni district administration · 17 December 2026",
+            "url": "https://theni.nic.in/ungalai-thedi-ungal-ooril-scheme-camp-begins-in-theni-taluk-17-12-2026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-17",
       "upsc": {
         "title": {
