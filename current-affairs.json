@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-19",
+      "upsc": {
+        "title": {
+          "en": "Who is missing from a district employment estimate?",
+          "ta": "மாவட்ட வேலைவாய்ப்புக் கணக்கில் யார் விடுபடுகிறார்கள்?"
+        },
+        "summary": {
+          "en": "The 18 December VISTAR brief invites a practical question about official statistics. How can a district use administrative records while still counting workers who appear in none of them?",
+          "ta": "டிசம்பர் 18 அன்று வெளியான விஸ்தார் திட்டக் குறிப்பை ஒட்டி ஒரு கேள்வி எழுகிறது. நிர்வாகப் பதிவுகளைப் பயன்படுத்தும் மாவட்டம், அவற்றில் இடம்பெறாத தொழிலாளர்களையும் எவ்வாறு கணக்கில் கொள்ளலாம்?"
+        },
+        "background": {
+          "en": "The Union Cabinet approved VISTAR on 4 November 2026. The December brief describes plans for more surveys, new data sources and stronger state statistical capacity. Employment measurement is an illustrative application here.",
+          "ta": "விஸ்தார் திட்டத்துக்கு மத்திய அமைச்சரவை 2026 நவம்பர் 4 அன்று ஒப்புதல் அளித்தது. கூடுதல் கணக்கெடுப்புகள், புதிய தரவு ஆதாரங்கள், மாநிலங்களின் புள்ளியியல் திறன் மேம்பாடு ஆகியவை டிசம்பர் மாதக் குறிப்பில் இடம்பெறுகின்றன. வேலைவாய்ப்பைக் கணக்கிடுவதை இங்கு ஓர் எடுத்துக்காட்டாகப் பார்க்கலாம்."
+        },
+        "modelEssay": {
+          "en": "Suppose factory payroll records in a district show a rise in employment. One explanation is that firms hired more people. Another is that establishments already employing people started submitting returns. The distinction matters to a school leaver deciding whether to look for work locally and to an administration deciding where to fund training. The first question to ask of the series is who could enter it, and when.\n\nA household sample drawn independently of payroll lists can reach a home-based tailor or a seasonal worker between contracts. Asking everyone about the same reference week makes the answers comparable. A single week during harvest, however, gives a poor picture of work across a year. Repeating interviews in different seasons and recording hours alongside employment status would reveal some of that variation.\n\nWhen survey and payroll figures diverge, a statistical office can publish what each counts, the size of the survey sample and any change in reporting coverage. In a small district, a wide uncertainty interval may warrant pooling several survey rounds before drawing conclusions. Officials can still release the latest payroll figures promptly, with their coverage clearly labelled. Readers then have evidence suited to two different decisions: following changes in registered employment and estimating how much work is available across the district.",
+          "ta": "ஒரு மாவட்டத்தில் ஆலைகளின் ஊதியப் பதிவுகளின்படி தொழிலாளர் எண்ணிக்கை உயர்ந்திருப்பதாகக் கொள்வோம். ஆலைகள் புதிதாக ஆட்களைச் சேர்த்திருக்கலாம். ஏற்கெனவே ஆட்களை வேலைக்கு வைத்திருந்த சில ஆலைகள் இப்போதுதான் விவரங்களைச் சமர்ப்பிக்கத் தொடங்கியிருக்கவும் கூடும். உள்ளூரில் வேலை தேடலாமா என்று யோசிக்கும் இளைஞருக்கும், எங்கே தொழிற்பயிற்சிக்கு நிதி ஒதுக்குவது என்று முடிவெடுக்கும் நிர்வாகத்துக்கும் இந்த வேறுபாடு முக்கியம். எந்த நிறுவனங்கள் எப்போது கணக்கில் சேர்ந்தன என்ற விவரம் முதலில் தேவை.\n\nஊதியப் பட்டியலைச் சாராமல் மாதிரிக் குடும்பங்களைத் தேர்ந்தெடுத்தால், வீட்டிலேயே தையல் வேலை செய்பவரையும் இரு ஒப்பந்தங்களுக்கு இடையில் வேலை காத்திருப்பவரையும் சந்திக்க முடியும். அனைவரிடமும் ஒரே குறிப்பிட்ட வாரத்தைப் பற்றிக் கேட்டால் பதில்களை ஒப்பிடலாம். ஆனால் அறுவடை வாரத்தில் மட்டும் கிடைத்த பதில் ஆண்டு முழுவதற்குமான வேலை நிலையைச் சரியாகக் காட்டாது. வெவ்வேறு பருவங்களில் விசாரிப்பதும் வேலை செய்த மணிநேரத்தைப் பதிவு செய்வதும் அந்த வேறுபாட்டை வெளிப்படுத்தும்.\n\nகணக்கெடுப்பு முடிவும் ஊதியப் பதிவும் வேறுபட்டால், ஒவ்வொன்றும் யாரைக் கணக்கிடுகிறது, எத்தனை குடும்பங்களிடம் விசாரிக்கப்பட்டது, புதிதாக எந்த நிறுவனங்கள் விவரம் அளித்தன என்பவற்றை வெளியிடலாம். சிறிய மாவட்டத்தில் மதிப்பீட்டின் நிச்சயமின்மை அதிகமாக இருந்தால் பல சுற்றுகளின் தரவைச் சேர்த்துப் பார்க்கலாம். இதற்கிடையில் ஊதியப் பதிவுகளை அவை உள்ளடக்கும் நிறுவனங்களின் விவரத்தோடு விரைவாக வெளியிடலாம். அப்போதுதான் பதிவு பெற்ற நிறுவனங்களின் போக்கையும் மாவட்டத்தின் ஒட்டுமொத்த வேலைவாய்ப்பையும் பொருத்தமான தரவுகளைக் கொண்டு புரிந்துகொள்ள முடியும்."
+        },
+        "conclusion": {
+          "en": "Publish the population covered, the reference period and the uncertainty alongside a local estimate. These details determine which decisions it can support.",
+          "ta": "உள்ளூர் மதிப்பீட்டுடன் அது உள்ளடக்கிய மக்கள், கணக்கிட்ட காலம், மதிப்பில் உள்ள நிச்சயமின்மை ஆகியவற்றையும் வெளியிட வேண்டும். அந்த மதிப்பீட்டை எந்த முடிவுக்குப் பயன்படுத்தலாம் என்பதை இவை தெளிவாக்கும்."
+        },
+        "questions": [
+          {
+            "en": "What could explain a rise in reported payroll employment alongside unchanged household survey estimates?",
+            "ta": "குடும்பக் கணக்கெடுப்பின் வேலைவாய்ப்பு மதிப்பீடு மாறாதபோது ஊதியப் பதிவில் தொழிலாளர் எண்ணிக்கை உயர்வதற்கு என்ன காரணங்கள் இருக்கலாம்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Employment and the Indian economy",
+          "பொதுப் பாடம் III · இந்தியப் பொருளாதாரமும் வேலைவாய்ப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Press Information Bureau · VISTAR scheme brief · 18 December 2026",
+            "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161139&lang=1&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What makes a farm demonstration worth repeating in Tiruppur?",
+          "ta": "திருப்பூரில் ஒரு வயல்வெளிச் செயல்விளக்கத்தை எப்போது மீண்டும் முயன்று பார்க்கலாம்?"
+        },
+        "summary": {
+          "en": "Tiruppur district reported on 18 December that its district farmers’ conference took place on 17 December. How might a farmer test an idea discussed at such a meeting?",
+          "ta": "திருப்பூர் மாவட்ட விவசாயிகள் கருத்தரங்கம் டிசம்பர் 17 அன்று நடைபெற்றது. மாவட்ட நிர்வாகம் இதை டிசம்பர் 18 அன்று வெளியிட்டது. கருத்தரங்கில் கேட்கும் ஓர் ஆலோசனையை விவசாயி தன் வயலில் எப்படிச் சோதிக்கலாம்?"
+        },
+        "background": {
+          "en": "A demonstration on one farm can prompt a useful question for another. Soil, access to irrigation and the price a farmer receives all affect whether a practice is worth adopting.",
+          "ta": "ஒரு பண்ணையில் நடக்கும் செயல்விளக்கம் இன்னொரு விவசாயிக்குப் புதிய கேள்வியைத் தரலாம். மண், பாசன வசதி, விளைபொருளுக்குக் கிடைக்கும் விலை ஆகியவை அந்த முறையைப் பின்பற்றுவது பயனுள்ளதா என்பதைத் தீர்மானிக்கின்றன."
+        },
+        "modelEssay": {
+          "en": "Imagine two Tiruppur vegetable growers discussing mulch after a farmers’ meeting. One reports a larger harvest. The other buys water in summer and hires workers to lay and remove the cover. Before changing her whole field, she needs to know what the extra saleable produce would earn after those costs. This is a proposed trial, not a claim about the conference agenda.\n\nAn extension officer could help her compare neighbouring strips planted on the same day with the same variety. She could record water use, paid and family labour, the cost of the cover and the weight actually sold from each strip. Placing the entire trial on the most fertile edge would flatter the technique. Repeating the comparison across the field and noting differences in shade or drainage would make the result easier to interpret.\n\nSuppose yields rise but a price fall wipes out the extra income. A grower short of water may still value fewer irrigations, while another may prefer to keep cash for seed. At the next meeting, showing both growers’ accounts would let neighbours judge whose conditions resemble their own. A district extension service earns trust when farmers who stop a trial can explain their reasons as freely as those who expand it.",
+          "ta": "ஒரு கருத்தரங்குக்குப் பின் திருப்பூரைச் சேர்ந்த இரு காய்கறி விவசாயிகள் நிலப்போர்வை பற்றிப் பேசுவதாகக் கொள்வோம். ஒருவருக்கு விளைச்சல் அதிகரித்திருக்கிறது. மற்றொருவர் கோடையில் பாசன நீரை விலைக்கு வாங்குகிறார். நிலப்போர்வையை விரிக்கவும் அகற்றவும் கூலி தருகிறார். முழு வயலிலும் மாற்றம் செய்வதற்கு முன், இந்தச் செலவுகளைக் கழித்தால் கூடுதலாக விற்கும் காய்கறியால் எவ்வளவு வருமானம் கிடைக்கும் என்பதை அவர் அறிய வேண்டும். இது வயல் சோதனைக்கான கற்பனை எடுத்துக்காட்டு.\n\nஒரே நாளில் ஒரே ரகத்தை நட்ட அடுத்தடுத்த பாத்திகளில் ஒப்பீடு செய்ய வேளாண் விரிவாக்க அலுவலர் உதவலாம். ஒரு பாத்தியில் நிலப்போர்வை இடலாம். மற்றதில் வழக்கமான முறையைத் தொடரலாம். இரண்டிலும் பயன்படுத்திய நீர், கூலி மற்றும் குடும்ப உழைப்பு, போர்வைச் செலவு, விற்ற காய்கறியின் எடை ஆகியவற்றை எழுதிவைக்கலாம். வயலின் வளமான ஓரத்தில் மட்டும் போர்வை இட்டால் மண் வளத்தால் கிடைத்த பலனும் முறையின் பலனாகத் தோன்றலாம். வயலின் பிற பகுதிகளிலும் ஒப்பிட்டு, நிழல் மற்றும் வடிகாலில் உள்ள வேறுபாடுகளைக் குறிப்பது உதவும்.\n\nவிளைச்சல் உயர்ந்தும் சந்தை விலை சரிந்ததால் கூடுதல் வருமானம் கிடைக்கவில்லை என்று வைத்துக்கொள்வோம். நீர்ப் பற்றாக்குறை உள்ளவருக்குப் பாசனத் தேவை குறைந்ததே பயனாக இருக்கலாம். மற்றவருக்கு விதை வாங்கக் கையில் பணம் இருப்பது முக்கியமாக இருக்கலாம். அடுத்த கூட்டத்தில் இருவரின் வரவு செலவையும் விவாதித்தால் மற்ற விவசாயிகள் தங்கள் சூழலுக்குப் பொருத்தமான முடிவை எடுக்க முடியும். சோதனையைக் கைவிட்டவரும் தனது காரணத்தைச் சொல்ல இடமளிப்பது விரிவாக்கப் பணியின் மீது நம்பிக்கையை வளர்க்கும்."
+        },
+        "conclusion": {
+          "en": "Report water saved, labour required and net earnings per plot so that a farmer can decide whether to repeat the trial next season.",
+          "ta": "ஒவ்வொரு பாத்தியிலும் மிச்சமான நீர், தேவைப்பட்ட உழைப்பு, கிடைத்த நிகர வருமானம் ஆகியவற்றைக் காட்டினால் அடுத்த பருவத்தில் சோதனையைத் தொடர்வதா என்று விவசாயியே முடிவெடுக்கலாம்."
+        },
+        "questions": [
+          {
+            "en": "How would you compare two cultivation methods if water is scarce and market prices change weekly?",
+            "ta": "நீர்ப் பற்றாக்குறையும் வாரந்தோறும் மாறும் சந்தை விலையும் உள்ளபோது இரண்டு சாகுபடி முறைகளை எப்படி ஒப்பிடுவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Agriculture and extension services in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழக வேளாண்மையும் விரிவாக்கப் பணிகளும்"
+        ],
+        "sources": [
+          {
+            "name": "Tiruppur district administration · Farmers’ conference, 17 December · Published 18 December 2026",
+            "url": "https://tiruppur.nic.in/district-level-farmers-conference-17-12-2026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-18",
       "upsc": {
         "title": {
