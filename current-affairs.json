@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-20",
+      "upsc": {
+        "title": {
+          "en": "Who can see a child’s first post?",
+          "ta": "குழந்தையின் முதல் பதிவை யாரால் பார்க்க முடியும்?"
+        },
+        "summary": {
+          "en": "India’s child rights commission has invited comments on draft guidance for online platforms. The first post on a new account is a practical test of what a default setting does.",
+          "ta": "இணையத் தளங்களுக்கான வரைவு வழிகாட்டுதல்கள் மீது தேசிய குழந்தை உரிமைகள் பாதுகாப்பு ஆணையம் கருத்துக் கேட்டுள்ளது. புதிய கணக்கில் இடும் முதல் பதிவை யார் பார்க்க முடிகிறது என்பதைக் கொண்டு தொடக்க அமைப்பின் விளைவை அறியலாம்."
+        },
+        "background": {
+          "en": "The commission published its draft on 18 December 2026 and discussed it on 19 December. Comments are invited until 20 January 2027. Its proposals include private accounts by default for minors.",
+          "ta": "ஆணையம் 2026 டிசம்பர் 18 அன்று வரைவை வெளியிட்டு, டிசம்பர் 19 அன்று அதன் விவரங்களை விளக்கியது. 2027 ஜனவரி 20 வரை கருத்துகளை அனுப்பலாம். சிறார்களின் கணக்குகளைத் தொடக்கத்திலேயே தனிப்பட்ட கணக்குகளாக அமைப்பது ஒரு முன்மொழிவு."
+        },
+        "modelEssay": {
+          "en": "A fourteen-year-old posts a sketch for classmates. Before anyone clicks ‘share’, the platform has already made an important choice about who can see it. A privacy setting buried in a menu helps only the children who find and understand it. Starting with a limited audience puts the decision at the moment when the child actually wants a wider one.\n\nProtection also has to leave room for participation. A school art club might want to exhibit selected work publicly. A preview showing the audience for this particular drawing would help its creator make that choice without opening older posts to strangers. A short explanation in the child’s language would do more here than a long policy shown at registration. If an age check puts a user in the wrong group, a correction process should explain what evidence is needed and how long it will be kept.\n\nThe consultation could test these ideas by asking pupils to demonstrate three tasks on a sample account: identify the audience, change it for one post and seek help after an unwanted message. Observing where they hesitate would reveal problems that a checklist of settings can miss. Regulators could repeat those tasks after a platform update and publish the results without identifying the children involved.",
+          "ta": "பதினான்கு வயது மாணவி வகுப்புத் தோழர்களுக்காக ஒரு படம் வரைந்து பதிவிடுகிறாள். பகிர்வதற்கான பொத்தானை அவள் அழுத்தும் முன்பே, யாரெல்லாம் படத்தைப் பார்க்கலாம் என்பதற்குத் தளம் ஒரு தொடக்கத் தேர்வைச் செய்துவிட்டது. பல பட்டியல்களுக்குள் மறைந்திருக்கும் தனியுரிமை வசதி, அதைத் தேடிக் கண்டுபிடித்துப் புரிந்துகொள்ளும் குழந்தைகளுக்கே உதவும். முதலில் குறுகிய வட்டத்துக்குள் பகிரும் அமைப்பு இருந்தால், கூடுதல் நபர்களுக்குக் காட்ட விரும்பும் நேரத்தில் மாணவியே முடிவு செய்யலாம்.\n\nபாதுகாப்புடன் குழந்தைகள் பொதுவெளியில் பங்கேற்கவும் வாய்ப்பு வேண்டும். பள்ளி ஓவியக் குழு தேர்ந்தெடுத்த சில படங்களைப் பொதுமக்களுக்குக் காட்ட விரும்பலாம். இந்தப் படத்தைப் பார்க்கக்கூடியவர்கள் யார் என்பதைப் பகிர்வதற்கு முன் காட்டினால், பழைய பதிவுகளின் தனியுரிமையை மாற்றாமலே மாணவி ஒரு படத்தை மட்டும் காட்சிக்கு வைக்க முடியும். கணக்குத் தொடங்கும்போது தரப்படும் நீண்ட விதிமுறைகளைவிட அந்த நேரத்தில் அவளது மொழியில் கிடைக்கும் சிறு விளக்கம் பயனளிக்கும். வயது சரிபார்ப்பில் தவறு ஏற்பட்டால் அதைத் திருத்த என்ன சான்று தேவை, அந்தச் சான்று எவ்வளவு காலம் வைக்கப்படும் என்பதும் தெளிவாக இருக்க வேண்டும்.\n\nமாதிரிக் கணக்கில் மூன்று செயல்களை மாணவர்களிடம் செய்து காட்டச் சொல்லலாம். பதிவைப் பார்ப்பவர்கள் யார் என்று கண்டுபிடிப்பது, ஒரு பதிவுக்கு மட்டும் அந்த வட்டத்தை மாற்றுவது, விரும்பாத செய்தி வந்தால் உதவி கோருவது ஆகியவையே அவை. எங்கே தயங்குகிறார்கள் என்பதைக் கவனித்தால் வசதிகளின் பட்டியலில் தெரியாத சிக்கல்கள் புலப்படும். தளம் புதுப்பிக்கப்படும்போது இதே சோதனையை மீண்டும் செய்து குழந்தைகளின் அடையாளத்தை வெளியிடாமல் முடிவுகளைப் பகிரலாம்."
+        },
+        "conclusion": {
+          "en": "Evaluate a proposed safeguard by the choices a child can understand, exercise and correct.",
+          "ta": "ஒரு பாதுகாப்பு ஏற்பாட்டை மதிப்பிடும்போது குழந்தையால் எந்தத் தேர்வுகளைப் புரிந்துகொள்ளவும் செயல்படுத்தவும் பின்பு திருத்தவும் முடிகிறது என்று பார்க்க வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would you evaluate whether a private-by-default account protects a child’s ability to participate?",
+            "ta": "தொடக்கத்திலேயே தனிப்பட்டதாக அமைக்கப்படும் கணக்கு குழந்தையின் பங்கேற்பு வாய்ப்பைப் பாதுகாக்கிறதா என்பதை எவ்வாறு மதிப்பிடுவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Child rights and regulatory institutions",
+          "பொதுப் பாடம் II · குழந்தை உரிமைகளும் ஒழுங்குமுறை அமைப்புகளும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Women and Child Development · NCPCR draft consultation · 19 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Can a Salem resident act on a notice written in Tamil?",
+          "ta": "தமிழில் எழுதப்பட்ட அறிவிப்பைப் படித்துச் சேலம் வாசி அடுத்த நடவடிக்கையை எடுக்க முடியுமா?"
+        },
+        "summary": {
+          "en": "Salem district reported a Tamil Official Language Act Week awareness rally on 18 December. A public notice offers a concrete way to examine the everyday use of administrative Tamil.",
+          "ta": "தமிழ் ஆட்சிமொழிச் சட்ட வார விழிப்புணர்வுப் பேரணி குறித்து டிசம்பர் 18 அன்று சேலம் மாவட்ட நிர்வாகம் செய்தி வெளியிட்டது. அலுவலகத் தமிழ் மக்களுக்கு எப்படிப் பயன்படுகிறது என்பதை ஓர் அறிவிப்பைக் கொண்டு ஆராயலாம்."
+        },
+        "background": {
+          "en": "A notice serves two readers at once. An official needs the authority for a decision. A resident needs to know whether it applies to them and what action they can take.",
+          "ta": "ஒரே அறிவிப்பை அலுவலரும் குடியிருப்பாளரும் வெவ்வேறு தேவைகளுக்காகப் படிக்கிறார்கள். அலுவலருக்கு முடிவின் அதிகார அடிப்படை தேவை. தமக்கு அது பொருந்துகிறதா, அடுத்து என்ன செய்ய வேண்டும் என்பவை வாசகருக்குத் தேவை."
+        },
+        "modelEssay": {
+          "en": "Imagine a Salem branch library moving its reading room upstairs for a week. A notice that opens with an order number and ends with ‘necessary arrangements have been made’ leaves a reader guessing. A regular visitor needs the dates and the new room. A reader who cannot climb stairs needs to know where to collect a requested book. Both questions can be answered in ordinary Tamil while retaining the order number for anyone who needs to trace the decision.\n\nThe librarian could begin with the change, give the first and last affected dates, then name the desk handling requests on the ground floor. Before printing, two visitors could read the draft and explain to each other where they would go on Tuesday. If their answers differ, the wording or the directions need revision. The same text should be checked on the noticeboard and on a phone, where a line break can separate a date from the service it refers to.\n\nThis modest exercise gives official-language policy a measurable outcome. Over the following week staff could note repeated questions, amend the notice and record which uncertainty the amendment resolved. Future notices could reuse the expressions local readers found clear. The example illustrates a possible exercise for Salem offices rather than an activity reported at the rally.",
+          "ta": "சேலத்தில் ஒரு கிளை நூலகத்தின் வாசிப்பறை ஒரு வாரத்துக்கு மாடிக்கு மாற்றப்படுகிறது என்று வைத்துக்கொள்வோம். ஆணை எண்ணுடன் தொடங்கி ‘உரிய ஏற்பாடுகள் செய்யப்பட்டுள்ளன’ என்று முடியும் அறிவிப்பைப் படித்தால் எங்கே செல்வது என்று வாசகருக்குத் தெரியாது. வழக்கமாக வருபவருக்கு மாற்றம் எந்தத் தேதிகளில், எந்த அறைக்கு என்பது தேவை. படியேற முடியாதவருக்குத் தாம் கேட்ட நூலை எங்கே பெறலாம் என்பது தேவை. இருவருக்கும் புரியும் தமிழில் பதில் அளித்துவிட்டு, முடிவின் அடிப்படையை அறிய விரும்புவோருக்காக ஆணை எண்ணையும் சேர்க்கலாம்.\n\nமுதலில் என்ன மாறுகிறது என்பதை எழுதி, மாற்றம் தொடங்கும் நாளையும் முடியும் நாளையும் குறிப்பிடலாம். தரைத்தளத்தில் எந்த மேசையில் நூலைக் கேட்டுப் பெறலாம் என்பதையும் தெரிவிக்கலாம். அச்சிடும் முன் இரண்டு வாசகர்களிடம் வரைவைக் கொடுத்து, செவ்வாய்க்கிழமை வந்தால் எங்கே செல்வார்கள் என்று கேட்கலாம். வெவ்வேறு பதில்கள் வந்தால் சொற்றொடரையோ வழிகாட்டுதலையோ திருத்த வேண்டும். அறிவிப்புப் பலகையிலும் கைப்பேசித் திரையிலும் படித்துப் பார்க்கலாம். திரையில் வரி மடங்கும்போது ஒரு தேதிக்கும் அதற்குரிய சேவைக்கும் இடையிலான தொடர்பு தெளிவில்லாமல் போகலாம்.\n\nஅடுத்த வாரம் வாசகர்கள் அடிக்கடி கேட்ட கேள்விகளை நூலகர்கள் குறித்துவைக்கலாம். அறிவிப்பில் எந்த மாற்றம் செய்ததும் எந்தக் கேள்வி குறைந்தது என்று பார்த்தால் அடுத்த அறிவிப்புக்கும் பயன் கிடைக்கும். வாசகர்களுக்குப் புரிந்த சொற்களை மற்ற அலுவலகங்களும் பயன்படுத்தலாம். இது பேரணியை ஒட்டி முன்வைக்கப்படும் ஒரு பயிற்சி யோசனை."
+        },
+        "conclusion": {
+          "en": "A reader who can identify the service, the date and the next action supplies a practical test of administrative Tamil.",
+          "ta": "எந்தச் சேவை, எந்த நாள், அடுத்து என்ன செய்ய வேண்டும் என்பதை வாசகரால் சொல்ல முடிகிறதா என்பதே அலுவலகத் தமிழின் தெளிவைச் சோதிக்கும் வழி."
+        },
+        "questions": [
+          {
+            "en": "How would you test a Tamil public notice for clarity while preserving its administrative meaning?",
+            "ta": "நிர்வாகப் பொருள் மாறாமல் தமிழில் எழுதப்பட்ட பொது அறிவிப்பின் தெளிவை எப்படிச் சோதிப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Tamil language and public administration in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழ்மொழியும் தமிழகப் பொது நிர்வாகமும்"
+        ],
+        "sources": [
+          {
+            "name": "Salem district administration · Tamil Official Language Act Week rally · 18 December 2026",
+            "url": "https://salem.nic.in/tamil-official-language-act-week-awareness-rally-18-12-2026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-19",
       "upsc": {
         "title": {
