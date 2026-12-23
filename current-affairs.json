@@ -1,6 +1,243 @@
 {
   "records": [
     {
+      "date": "2026-12-23",
+      "upsc": {
+        "title": {
+          "en": "What does a correct answer tell a mathematics teacher?",
+          "ta": "சரியான விடை கணித ஆசிரியருக்கு என்ன தெரிவிக்கிறது?"
+        },
+        "summary": {
+          "en": "National Mathematics Day offers a classroom question for the age of AI. How can a pupil demonstrate understanding when a tool supplies the answer?",
+          "ta": "செயற்கை நுண்ணறிவுக் கருவி விடையைத் தரும்போது மாணவர் தன் புரிதலை எப்படி வெளிப்படுத்தலாம் என்ற கேள்வியைத் தேசியக் கணித நாளையொட்டி ஆராயலாம்."
+        },
+        "background": {
+          "en": "An education ministry feature published on 22 December for National Mathematics Day explored the distinction between obtaining a proof and understanding it. A rectangle offers a school-level example.",
+          "ta": "தேசியக் கணித நாளையொட்டி டிசம்பர் 22 அன்று கல்வி அமைச்சகம் வெளியிட்ட கட்டுரை, கணித நிரூபணத்தைப் பெறுவதற்கும் புரிந்துகொள்வதற்கும் உள்ள வேறுபாட்டை ஆராய்ந்தது. வகுப்பறையில் ஒரு செவ்வகத்தைக் கொண்டு இதை விளக்கலாம்."
+        },
+        "modelEssay": {
+          "en": "A pupil asks a digital assistant whether two rectangles with the same perimeter must have the same area. The screen says no. The teacher hands the class a loop of string twenty centimetres long and asks each pair to draw two possible gardens on squared paper. A rectangle measuring six by four centimetres encloses twenty-four square centimetres. One measuring eight by two encloses sixteen. Both use all the string.\n\nNow the interesting part begins. Why do two drawings settle a question about every rectangle? A pupil who can explain that one counterexample defeats a universal claim has learned a form of reasoning that travels beyond geometry. Ask the class whether the drawings also establish the greatest possible area. That stronger claim needs an argument covering the remaining possibilities.\n\nAn assessment could award credit for constructing the example, explaining what it proves and identifying what remains open. Pupils could answer orally or with diagrams before writing. The same task works with a printed answer in a classroom without devices. Its value comes from asking students to take responsibility for the reasoning behind a result they can obtain in seconds.",
+          "ta": "சுற்றளவு சமமாக உள்ள இரண்டு செவ்வகங்களின் பரப்பளவும் சமமாக இருக்க வேண்டுமா என்று ஒரு மாணவர் மின்னணு உதவியாளரிடம் கேட்கிறார். திரையில் ‘இல்லை’ என்று வருகிறது. ஆசிரியர் இருபது சென்டிமீட்டர் நீளமுள்ள நூலின் இரு முனைகளையும் இணைத்து மாணவர்களிடம் தருகிறார். இருவர் கொண்ட ஒவ்வொரு குழுவும் கட்டத் தாளில் அந்த நூலை எல்லையாகக் கொண்டு இரண்டு தோட்டங்களை வரைய வேண்டும். ஆறு சென்டிமீட்டர் நீளமும் நான்கு சென்டிமீட்டர் அகலமும் கொண்ட தோட்டத்தின் பரப்பளவு 24 சதுர சென்டிமீட்டர். எட்டும் இரண்டுமாக அளவுகள் மாறினால் பரப்பளவு 16 சதுர சென்டிமீட்டர். இரண்டுக்கும் நூல் முழுவதும் தேவைப்படுகிறது.\n\nஎல்லாச் செவ்வகங்களையும் பற்றிய கேள்விக்கு இந்த இரண்டு படங்கள் எப்படி விடை தருகின்றன? எல்லா நேரமும் உண்மை என்று கூறப்படும் ஒரு கூற்றை மறுக்க ஒரே ஓர் எதிரெடுத்துக்காட்டு போதும் என்பதை விளக்கும் மாணவர், வடிவியலைத் தாண்டியும் பயன்படும் தருக்கத்தைக் கற்றுள்ளார். இப்போது அதிகபட்சப் பரப்பளவு எவ்வளவு என்பதையும் இந்தப் படங்கள் நிரூபிக்கின்றனவா என்று கேட்கலாம். அதற்கு மற்ற சாத்தியங்களையும் உள்ளடக்கிய வாதம் தேவை.\n\nஎடுத்துக்காட்டை உருவாக்குவது, அது நிரூபிப்பதை விளக்குவது, இன்னும் விடை காண வேண்டியதைச் சுட்டுவது ஆகியவற்றுக்குத் தனித்தனியே மதிப்பெண் தரலாம். எழுதுவதற்கு முன் பேசவோ படம் வரையவோ வாய்ப்பளிக்கலாம். கருவிகள் இல்லாத வகுப்பிலும் அச்சிட்ட விடையைக் கொடுத்து இதே பயிற்சியை நடத்தலாம்."
+        },
+        "conclusion": {
+          "en": "Ask students to explain the reach and limits of a result they have been given.",
+          "ta": "கொடுக்கப்பட்ட விடையைக் கொண்டு எதை உறுதியாகச் சொல்லலாம், எதற்கு மேலும் ஆதாரம் தேவை என்று மாணவர்களிடம் கேட்கலாம்."
+        },
+        "questions": [
+          {
+            "en": "Why do the two gardens disprove equal area without establishing a maximum?",
+            "ta": "இரு தோட்டங்களின் எடுத்துக்காட்டு சம பரப்பளவு என்ற கூற்றை மறுத்தாலும் அதிகபட்சப் பரப்பளவை ஏன் நிரூபிக்கவில்லை?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Education and assessment reform",
+          "பொதுப் பாடம் II · கல்வியும் மதிப்பீட்டுச் சீர்திருத்தமும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Education · National Mathematics Day · 22 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352889&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Where can a young reader find a book after the Theni festival?",
+          "ta": "தேனி புத்தகத் திருவிழா முடிந்ததும் விரும்பிய நூலை எங்கே படிக்கலாம்?"
+        },
+        "summary": {
+          "en": "A link between festival stalls and branch libraries could help children return to books they first discover at a fair.",
+          "ta": "திருவிழா அரங்குகளையும் கிளை நூலகங்களையும் இணைத்தால் குழந்தைகள் கண்காட்சியில் கண்ட நூல்களைப் பின்னரும் தேடிப் படிக்கலாம்."
+        },
+        "background": {
+          "en": "On 22 December Theni district reported the Collector’s inspection of preparations for the fifth book festival. The following proposal concerns the planning stage.",
+          "ta": "ஐந்தாவது புத்தகத் திருவிழாவுக்கான முன்னேற்பாடுகளை மாவட்ட ஆட்சியர் ஆய்வு செய்ததாகத் தேனி மாவட்ட நிர்வாகம் டிசம்பர் 22 அன்று தெரிவித்தது. திட்டமிடும் கட்டத்தில் பரிசீலிக்கக்கூடிய ஒரு யோசனை இது."
+        },
+        "modelEssay": {
+          "en": "A pupil on a school visit reads the first few pages of a Tamil adventure story. The bus is leaving and she cannot buy the book. A month later she remembers a boat on the cover and little else. The district can plan for that moment while it is still arranging the stalls.\n\nA small card could carry the title, author and publisher, with space for the reader to draw the boat. A library desk could check which branches hold a copy and note requests for missing titles. A child without a phone could take the card to a village library. Where several branches request the same expensive title, a rotating set of books could serve them in turn.\n\nRequests also have limits as evidence. A school that brings three buses will generate more slips than a remote school that cannot attend. Librarians could take a sample of titles to those schools before committing the acquisition budget. After a term, they could check how many requested books reached a branch, how long readers waited and whether the books circulated again. Those answers would inform the next festival’s purchases.",
+          "ta": "பள்ளியுடன் புத்தகத் திருவிழாவுக்கு வரும் மாணவி ஒரு தமிழ்ச் சாகசக் கதையின் முதல் சில பக்கங்களைப் படிக்கிறாள். பேருந்து புறப்படும் நேரமாகிவிட்டது. புத்தகத்தை வாங்கவும் அவளால் முடியவில்லை. ஒரு மாதம் கழித்து அட்டையில் இருந்த படகு மட்டுமே நினைவில் இருக்கிறது. அரங்குகளை அமைக்கும்போதே அந்த மாணவிக்கு உதவும் வழியை மாவட்டம் திட்டமிடலாம்.\n\nஒரு சிறிய அட்டையில் நூலின் பெயர், ஆசிரியர், பதிப்பகம் ஆகியவற்றைக் குறிக்கலாம். மாணவி படகை வரைந்துகொள்ளவும் இடம் விடலாம். எந்தக் கிளையில் நூல் இருக்கிறது என்று நூலக அரங்கில் பார்த்துச் சொல்லலாம். இல்லாத நூல்களுக்கான கோரிக்கைகளைப் பதிவு செய்யலாம். கைப்பேசி இல்லாத குழந்தையும் இந்த அட்டையைக் கிராம நூலகத்துக்கு எடுத்துச் செல்லலாம். விலை அதிகமான ஒரே நூலைப் பல கிளைகள் கேட்டால், அந்த நூல் அடங்கிய தொகுப்பைச் சுழற்சி முறையில் அனுப்பலாம்.\n\nகோரிக்கை எண்ணிக்கையை மட்டும் நம்புவதிலும் சிக்கல் உண்டு. மூன்று பேருந்துகளில் மாணவர்களை அழைத்து வரும் பள்ளியிலிருந்து பல சீட்டுகள் கிடைக்கும். தொலைவில் உள்ள பள்ளியால் வர முடியாமலே போகலாம். நூல் வாங்கும் நிதியை ஒதுக்கும் முன் அந்தப் பள்ளிகளுக்கும் சில மாதிரி நூல்களை எடுத்துச் செல்லலாம். ஒரு பருவம் முடிந்ததும் கேட்ட நூல்களில் எத்தனை கிளைகளை அடைந்தன, வாசகர்கள் எவ்வளவு காலம் காத்திருந்தார்கள், பிறரும் அந்த நூல்களை இரவல் பெற்றார்களா என்று ஆராயலாம். அடுத்த விழாவில் நூல்களைத் தேர்ந்தெடுக்க இந்தத் தகவல்கள் உதவும்."
+        },
+        "conclusion": {
+          "en": "A festival can extend its reach by giving readers a way to locate a book and libraries a fair way to choose new titles.",
+          "ta": "வாசகர்கள் நூலை மீண்டும் கண்டுபிடிக்கவும் நூலகங்கள் பல ஊர்களின் தேவையறிந்து நூல்களை வாங்கவும் வழி செய்தால் திருவிழாவின் பயன் நீடிக்கும்."
+        },
+        "questions": [
+          {
+            "en": "How would you include schools unable to attend the festival in library purchases?",
+            "ta": "விழாவுக்கு வர முடியாத பள்ளிகளின் விருப்பங்களையும் நூலகக் கொள்முதலில் எப்படி சேர்ப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Public libraries and education in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழகப் பொது நூலகங்களும் கல்வியும்"
+        ],
+        "sources": [
+          {
+            "name": "Theni district · Inspection of festival preparations · 22 December 2026",
+            "url": "https://theni.nic.in/district-collector-inspects-preparatory-arrangements-for-5th-book-festival-22-12-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "upsc": {
+        "title": {
+          "en": "The school year a migrant child carries across a state border",
+          "ta": "மாநிலம் மாறிச் செல்லும் குழந்தையின் கல்வித் தொடர்ச்சி"
+        },
+        "summary": {
+          "en": "A school place has lasting value when a child can resume learning after a move.",
+          "ta": "ஊர் மாறிய குழந்தையால் விட்ட இடத்திலிருந்து கற்றலைத் தொடர முடிந்தால் பள்ளிச் சேர்க்கையின் பயன் நீடிக்கும்."
+        },
+        "background": {
+          "en": "On 21 December the education ministry recalled the provision for free and compulsory elementary education for ages six to fourteen. The Right to Education Act took effect on 1 April 2010.",
+          "ta": "ஆறு முதல் பதினான்கு வயது வரையிலான குழந்தைகளுக்கான இலவசக் கட்டாயத் தொடக்கக் கல்வி ஏற்பாட்டை டிசம்பர் 21 அன்று கல்வி அமைச்சகம் விளக்கியது. கல்வி உரிமைச் சட்டம் 2010 ஏப்ரல் 1 அன்று நடைமுறைக்கு வந்தது."
+        },
+        "modelEssay": {
+          "en": "A ten-year-old moves with her family halfway through the school year. She can divide a collection of objects equally but cannot yet read the new teacher’s instructions. If a written test is her only introduction to the class, a change of language could be recorded as a loss of mathematical ability.\n\nA receiving teacher could begin with objects and drawings, then ask the child to explain a familiar task in a language she knows. A short note from the previous school about books read, topics covered and work in progress would save time. Teachers could exchange it with the family’s knowledge while the child joins ordinary lessons. A classmate can help with daily routines, leaving assessment and instruction to the teacher.\n\nIf the family moves back after a season, the original school needs to know what the pupil learned away from home. Districts could review a sample of such journeys with parents, counting days of teaching missed and checking whether completed work was recognised. A child who appears on two enrolment lists may still have lost weeks between them.",
+          "ta": "பத்து வயதுச் சிறுமி கல்வியாண்டின் நடுவில் குடும்பத்துடன் வேறு மாநிலத்துக்குச் செல்கிறாள். பொருள்களைச் சமமாகப் பங்கிட அவளுக்குத் தெரியும். புதிய ஆசிரியர் எழுதிய வழிமுறைகளை இன்னும் படிக்கத் தெரியாது. எழுத்துத் தேர்வை மட்டும் வைத்து அவளது திறனை மதிப்பிட்டால், மொழி மாறியதால் ஏற்பட்ட சிரமம் கணிதத் திறன் குறைவாகப் பதிவாகிவிடும்.\n\nபுதிய ஆசிரியர் பொருள்களையும் படங்களையும் கொண்டு தொடங்கலாம். பழக்கமான கணக்கை எப்படிச் செய்தாள் என்று அவளுக்குத் தெரிந்த மொழியில் விளக்கச் சொல்லலாம். படித்த நூல்கள், முடித்த பாடங்கள், பாதியில் உள்ள பயிற்சிகள் பற்றிப் பழைய பள்ளி சிறு குறிப்பு அனுப்பினால் நேரம் மிச்சமாகும். குடும்பத்துக்குத் தெரிவித்து ஆசிரியர்கள் இந்த விவரங்களைப் பகிரும் காலத்திலேயே குழந்தை வகுப்பில் கலந்துகொள்ளலாம். பள்ளியின் அன்றாட நடைமுறைகளைத் தோழி அறிமுகப்படுத்தலாம். கற்பிப்பதும் மதிப்பிடுவதும் ஆசிரியரின் பொறுப்பு.\n\nஒரு பருவம் கழித்துக் குடும்பம் திரும்பினால் அந்த இடைவெளியில் சிறுமி கற்றதைப் பழைய பள்ளி அறிய வேண்டும். இப்படி இடம் மாறிய சில குடும்பங்களுடன் மாவட்ட அலுவலர்கள் பேசி, தவறிய வகுப்பு நாட்களையும் ஏற்கெனவே செய்த பயிற்சிகளைப் பள்ளி ஏற்றுக்கொண்டதா என்பதையும் அறியலாம். இரண்டு பள்ளிகளின் பட்டியலிலும் பெயர் இருந்தும் இடையில் பல வாரப் படிப்பு விடுபட்டிருக்கலாம்."
+        },
+        "conclusion": {
+          "en": "Continuity requires schools at both ends of a move to recognise the child’s progress.",
+          "ta": "இடம் மாறும் குழந்தையின் முன்னேற்றத்தை இரு பள்ளிகளும் ஏற்றுக்கொண்டால் கல்வி தொடரும்."
+        },
+        "questions": [
+          {
+            "en": "How could teachers distinguish a language barrier from a learning gap?",
+            "ta": "மொழிச் சிரமத்தையும் கற்றலில் உள்ள இடைவெளியையும் ஆசிரியர் எவ்வாறு வேறுபடுத்தலாம்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Education and social justice",
+          "பொதுப் பாடம் II · கல்வியும் சமூக நீதியும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Education · 21 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352455&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What could a Krishnagiri craft label teach a buyer?",
+          "ta": "கிருஷ்ணகிரியில் கைவினைப் பொருளின் விளக்க அட்டை என்ன சொல்லலாம்?"
+        },
+        "summary": {
+          "en": "An exhibition offers a chance to explain the work behind a finished object and acknowledge its makers.",
+          "ta": "கண்காட்சியில் ஒரு பொருள் உருவான விதத்தை விளக்கவும் அதைச் செய்தவர்களுக்கு உரிய அங்கீகாரம் அளிக்கவும் வாய்ப்பு கிடைக்கிறது."
+        },
+        "background": {
+          "en": "On 18 December Krishnagiri district reported the inauguration of a Poompuhar exhibition featuring handicrafts, handlooms and jewellery. Consider a proposed exhibit for a woven cloth.",
+          "ta": "பூம்புகார் கைவினை, கைத்தறி மற்றும் நகைக் கண்காட்சியின் தொடக்க விழா குறித்துச் டிசம்பர் 18 அன்று கிருஷ்ணகிரி மாவட்டம் செய்தி வெளியிட்டது. ஒரு கைத்தறித் துணிக்கு விளக்க அட்டை தயாரிப்பதாகக் கொள்வோம்."
+        },
+        "modelEssay": {
+          "en": "Two lengths of cloth may look similar from across a stall. A weaver can point to the reverse of a border and show where a second colour enters the pattern. That small demonstration gives the visitor something to look for in the next piece. A label can preserve part of the lesson after the weaver leaves.\n\nAsk the makers which detail a buyer should examine. With their agreement, name the weaving group, describe the material and show one step through a drawing. If one person prepared the yarn and another wove the cloth, credit both contributions. A claim about origin should be traceable to the supplier’s record. Where the seller knows only the place of sale, the label should leave the place of manufacture open.\n\nSpace at a stall is scarce. A short Tamil caption beside a sample edge may help more people than a video accessible only by phone. Organisers could ask departing visitors to describe one feature they noticed and invite makers to correct misleading interpretations. The answers would guide revisions before the exhibition travels.",
+          "ta": "அரங்கின் மறுமுனையிலிருந்து பார்க்கும்போது இரண்டு துணிகளும் ஒரே மாதிரித் தெரியலாம். நெசவாளர் கரையின் மறுபக்கத்தைத் திருப்பி, எந்த இடத்தில் இரண்டாவது நிற நூல் வடிவத்துக்குள் வருகிறது என்று காட்டலாம். அடுத்த துணியைப் பார்க்கும்போது எதைக் கவனிப்பது என்று பார்வையாளருக்குப் புரியும். நெசவாளர் அங்கு இல்லாத நேரத்திலும் விளக்க அட்டை அந்த அனுபவத்தின் ஒரு பகுதியைத் தரலாம்.\n\nவாங்குபவர் எந்த நுணுக்கத்தைக் கவனிக்க வேண்டும் என்று கலைஞர்களிடமே கேட்கலாம். அவர்களின் ஒப்புதலுடன் நெசவுக் குழுவின் பெயர், பயன்படுத்திய நூல், ஒரு வேலைப்பாட்டைக் காட்டும் கோட்டோவியம் ஆகியவற்றைச் சேர்க்கலாம். நூலைத் தயாரித்தவரும் நெய்தவரும் வெவ்வேறு நபர்களாக இருந்தால் இருவரின் பங்களிப்பையும் குறிப்பிடலாம். தயாரித்த ஊரைச் சொல்வதற்கு விற்பனையாளரிடம் ஆதாரம் இருக்க வேண்டும். விற்கும் ஊர் மட்டுமே தெரிந்தால் தயாரித்த ஊரை ஊகித்து எழுதுவதைத் தவிர்க்கலாம்.\n\nஅரங்கில் இடம் குறைவு. கைப்பேசியில் மட்டுமே பார்க்கக்கூடிய காணொளியைவிட மாதிரிக் கரைக்கு அருகில் ஒரு சிறு தமிழ்க் குறிப்பு பலருக்குப் பயன்படலாம். வெளியே செல்லும் பார்வையாளர்களிடம் அவர்கள் கவனித்த ஒரு நுணுக்கத்தைப் பற்றிக் கேட்கலாம். தவறாகப் புரிந்துகொண்டிருந்தால் கலைஞர்களின் உதவியுடன் அடுத்த கண்காட்சிக்கு முன் விளக்கத்தைத் திருத்தலாம்."
+        },
+        "conclusion": {
+          "en": "Let makers choose the detail and visitors show whether the explanation worked.",
+          "ta": "எந்த நுணுக்கத்தை விளக்குவது என்பதைக் கலைஞர் தேர்ந்தெடுக்கலாம். விளக்கம் புரிந்ததா என்பதைப் பார்வையாளரின் பதில் காட்டும்."
+        },
+        "questions": [
+          {
+            "en": "How can a label recognise different contributors to a handloom product?",
+            "ta": "கைத்தறிப் பொருள் உருவாகப் பங்களித்த பலருக்கும் விளக்க அட்டையில் எப்படி அங்கீகாரம் தரலாம்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Tamil Nadu handicrafts and cultural heritage",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழகக் கைவினையும் பண்பாட்டு மரபும்"
+        ],
+        "sources": [
+          {
+            "name": "Krishnagiri district · Poompuhar exhibition · 18 December 2026",
+            "url": "https://krishnagiri.nic.in/inauguration-of-poompuhar-handicrafts-handloom-jewellery-exhibition/"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "upsc": {
+        "title": {
+          "en": "Who keeps a local rice variety alive?",
+          "ta": "ஒரு நாட்டு நெல் ரகத்தைத் தொடர்ந்து பயிரிடுவது யார்?"
+        },
+        "summary": {
+          "en": "Sharing the proceeds from the use of crop diversity can help families keep rare varieties in cultivation.",
+          "ta": "பயிர்ப் பன்முகத்தன்மையைப் பயன்படுத்துவதால் கிடைக்கும் வருவாயைப் பகிர்ந்தால், அரிய ரகங்களைத் தொடர்ந்து பயிரிடும் குடும்பங்களுக்கு உதவலாம்."
+        },
+        "background": {
+          "en": "On 20 December the environment ministry reported that the National Biodiversity Authority had disbursed ₹13.97 crore linked to the use of 14 crops. Recipients included 28 states, five Union Territories and six agricultural research institutions.",
+          "ta": "14 பயிர்களின் பயன்பாட்டுடன் தொடர்புடைய ரூ.13.97 கோடியைத் தேசிய உயிரியல் பல்வகைமை ஆணையம் பகிர்ந்தளித்ததாக டிசம்பர் 20 அன்று சுற்றுச்சூழல் அமைச்சகம் தெரிவித்தது. 28 மாநிலங்கள், ஐந்து ஒன்றியப் பகுதிகள், ஆறு வேளாண் ஆராய்ச்சி நிறுவனங்கள் இத்தொகையைப் பெற்றன."
+        },
+        "modelEssay": {
+          "en": "A farmer who keeps a small patch of an old rice variety gives up the income that another crop might have earned there. The family also selects grain, keeps seed dry and remembers which field floods first. Other farmers may need precisely that knowledge after an unusual monsoon. The expense falls on one household while the option to grow the variety benefits many.\n\nA local biodiversity committee could invite seed keepers to propose how a share of conservation funds should be spent. One village might need dry storage. Another might need to pay several growers to renew seed in different fields so that a single flood cannot wipe out the stock. Women who sort and exchange seed should help decide what gets funded, even where land records carry someone else’s name.\n\nThe next sowing season offers a test. Could a farmer obtain viable seed locally? Did more than one household retain it? A public account of expenditure and a community review of germination and access would help answer those questions while allowing growers to decide which details of their knowledge they wish to share.",
+          "ta": "பழைய நெல் ரகத்துக்காகச் சிறிது நிலத்தை ஒதுக்கும் விவசாயி, அங்கே வேறொரு பயிர் தந்திருக்கக்கூடிய வருமானத்தை விட்டுக்கொடுக்கிறார். குடும்பத்தினர் நல்ல மணிகளைத் தேர்ந்தெடுத்து விதையை ஈரம்படாமல் காக்கிறார்கள். எந்த வயலில் முதலில் வெள்ளம் ஏறும் என்பதையும் அறிவார்கள். பருவமழை மாறும்போது இந்த அனுபவம் ஊருக்கே தேவைப்படலாம். செலவை ஒரு குடும்பம் ஏற்கிறது. அந்த ரகத்தை மீண்டும் பயிரிடும் வாய்ப்பு பலருக்குக் கிடைக்கிறது.\n\nபாதுகாப்பு நிதியை எப்படிப் பயன்படுத்துவது என்று உள்ளூர் உயிரியல் பல்வகைமை மேலாண்மைக் குழு விதைகளைப் பாதுகாப்பவர்களிடம் கேட்கலாம். ஓர் ஊரில் உலர்ந்த சேமிப்பிடம் தேவைப்படலாம். வேறோர் ஊரில் ஒரே வெள்ளத்தில் விதை முழுவதும் அழிவதைத் தவிர்க்க வெவ்வேறு நிலங்களில் அந்த ரகத்தைப் பயிரிட்டு விதை எடுக்கப் பலருக்கு உதவலாம். நிலம் வேறொருவர் பெயரில் இருந்தாலும் விதையைத் தேர்ந்தெடுத்துப் பரிமாறும் பெண்களுக்கு முடிவெடுப்பதில் பங்கு வேண்டும்.\n\nஅடுத்த விதைப்புப் பருவத்தில் உள்ளூரிலேயே முளைப்புத் திறனுள்ள விதை கிடைத்ததா? ஒன்றுக்கு மேற்பட்ட குடும்பங்களிடம் இருப்பு இருந்ததா? செலவுக் கணக்கை வெளியிட்டு, விதையின் தரத்தையும் கிடைக்கும் வாய்ப்பையும் ஊரார் மதிப்பிடலாம். தங்கள் அனுபவத்தில் எதைப் பொதுவில் பகிரலாம் என்பதை விவசாயிகளே தீர்மானிக்கலாம்."
+        },
+        "conclusion": {
+          "en": "Judge benefit sharing over successive seasons by who can grow and exchange the seed.",
+          "ta": "அடுத்தடுத்த பருவங்களில் யாரால் விதையைப் பயிரிட்டுப் பரிமாற முடிகிறது என்பதைக் கொண்டு பயன் பகிர்வை மதிப்பிடலாம்."
+        },
+        "questions": [
+          {
+            "en": "How can benefit sharing cover the costs of conserving crop diversity on farms?",
+            "ta": "வயல்களில் பயிர்ப் பன்முகத்தன்மையைக் காக்கும் செலவைப் பயன் பகிர்வு எவ்வாறு ஈடுசெய்யலாம்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Biodiversity and agriculture",
+          "பொதுப் பாடம் III · உயிரியல் பல்வகைமையும் வேளாண்மையும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Environment, Forest and Climate Change · 20 December 2026",
+            "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2352047&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "From an industrial plot in Salem to the first invoice",
+          "ta": "சேலத்தில் தொழில்மனை வாங்கியதிலிருந்து முதல் விற்பனை வரை"
+        },
+        "summary": {
+          "en": "A small manufacturer has to finance the interval between buying land and receiving the first payment.",
+          "ta": "மனை வாங்கிய நாளிலிருந்து முதல் விற்பனைக்கான பணம் கிடைக்கும் வரை செலவுகளைச் சமாளிக்கச் சிறு உற்பத்தியாளருக்கு நிதி தேவை."
+        },
+        "background": {
+          "en": "Salem district published a SIDCO notice on commercial and industrial plot sales on 19 December. The following workshop example examines what comes after a purchase.",
+          "ta": "வணிக மற்றும் தொழில் மனைகள் விற்பனை தொடர்பான சிட்கோ அறிவிப்பைச் சேலம் மாவட்டம் டிசம்பர் 19 அன்று வெளியிட்டது. மனை வாங்கிய பிறகு எழும் கேள்விகளை ஒரு கற்பனைப் பட்டறை மூலம் பார்க்கலாம்."
+        },
+        "modelEssay": {
+          "en": "A fabricator in Salem has enough savings to buy a plot or to buy a smaller plot and keep cash for steel and wages. The larger site leaves room for expansion. Yet a firm unable to accept its first order for lack of raw material could lose the customer who would have made expansion possible.\n\nA useful comparison starts with a calendar. Mark the expected dates for site access, power connection, machine installation and delivery. Now move the connection date back a month. Interest may still fall due, and trained workers may take other jobs. Even after delivery the buyer may pay later. A cash budget drawn up to the date of collection reveals how much money the owner needs to keep available.\n\nThe district could publish service availability for individual plots and distinguish confirmed connections from expected dates. It could then ask purchasers when they began production and why some sites remain idle. A recurring delay at the same stage would tell officials where a shared investment could help several firms at once.",
+          "ta": "சேலத்தில் இரும்புக் கதவுகள் தயாரிக்கும் ஒருவரிடம் உள்ள சேமிப்பில் பெரிய மனையை வாங்கலாம். சிறிய மனையை வாங்கினால் எஃகு வாங்கவும் ஊதியம் தரவும் பணம் மீதமிருக்கும். பெரிய மனையில் பின்னர் தொழிலை விரிவுபடுத்த இடம் கிடைக்கும். ஆனால் மூலப்பொருள் வாங்கப் பணமின்றி முதல் வேலையை ஏற்க முடியாமல் போனால், தொழில் வளர உதவக்கூடிய வாடிக்கையாளரையே இழக்க நேரிடும்.\n\nமனை கைக்கு வரும் நாள், மின் இணைப்பு கிடைக்கும் நாள், இயந்திரம் பொருத்தும் நாள், பொருளை ஒப்படைக்கும் நாள் ஆகியவற்றை முதலில் குறிக்கலாம். மின் இணைப்பு ஒரு மாதம் தாமதமானால் என்ன ஆகும்? கடன் வட்டி தொடர்ந்து சேரலாம். பயிற்சி பெற்ற தொழிலாளர்கள் வேறு வேலைக்குச் செல்லலாம். பொருளைக் கொடுத்த பிறகும் வாங்கியவர் பணம் தர அவகாசம் கேட்கலாம். பணம் கைக்கு வரும் நாள் வரை வரவு செலவைக் கணக்கிட்டால் எவ்வளவு தொகையைக் கையிருப்பில் வைக்க வேண்டும் என்பது தெரியும்.\n\nஒவ்வொரு மனையிலும் ஏற்கெனவே கிடைக்கும் வசதிகளையும் எதிர்பார்க்கப்படும் இணைப்புத் தேதிகளையும் மாவட்ட நிர்வாகம் வெளியிடலாம். வாங்கியவர்கள் எப்போது உற்பத்தியைத் தொடங்கினர், சில மனைகளில் ஏன் இன்னும் வேலை தொடங்கவில்லை என்று விசாரிக்கலாம். பல நிறுவனங்களுக்கு ஒரே கட்டத்தில் தாமதம் ஏற்பட்டால் எந்தப் பொதுவசதியில் முதலீடு செய்ய வேண்டும் என்பது தெரியும்."
+        },
+        "conclusion": {
+          "en": "Time to production and the cash needed until payment give a fuller picture of affordability.",
+          "ta": "உற்பத்தி தொடங்கும் வரை ஆகும் காலமும் பணம் வசூலாகும் வரை தேவைப்படும் கையிருப்பும் மனையை வாங்கும் வசதியை மதிப்பிட உதவும்."
+        },
+        "questions": [
+          {
+            "en": "Why might a smaller plot suit a workshop with a confirmed order?",
+            "ta": "உறுதியான ஆர்டர் உள்ள பட்டறைக்குச் சிறிய மனை ஏன் பொருத்தமாக இருக்கலாம்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Tamil Nadu’s small industries",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழகச் சிறுதொழில்கள்"
+        ],
+        "sources": [
+          {
+            "name": "Salem district · SIDCO plot sales notice · 19 December 2026",
+            "url": "https://salem.nic.in/sidco-commercial-and-industrial-plots-sales-19-12-2026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-20",
       "upsc": {
         "title": {
