@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-24",
+      "upsc": {
+        "title": {
+          "en": "When does an online shopper learn the full price?",
+          "ta": "இணையத்தில் வாங்குபவருக்கு முழு விலை எப்போது தெரிகிறது?"
+        },
+        "summary": {
+          "en": "The timing of a price disclosure shapes the buyer’s ability to compare offers. An online checkout illustrates how consumer agencies could examine that choice.",
+          "ta": "முழு விலையை விற்பனையாளர் எப்போது தெரிவிக்கிறார் என்பதைப் பொறுத்தே வாங்குபவரால் வெவ்வேறு சலுகைகளை ஒப்பிட முடியும். இணையத்தில் பணம் செலுத்தும் நடைமுறையை நுகர்வோர் அமைப்புகள் எப்படி ஆய்வு செய்யலாம் என்று பார்க்கலாம்."
+        },
+        "background": {
+          "en": "On 23 December the Department of Consumer Affairs announced plans to observe National Consumer Day in New Delhi on 24 December 2026. The programme included a proposed report release on dark patterns, design choices that can steer users into unintended decisions.",
+          "ta": "2026 டிசம்பர் 24 அன்று புதுதில்லியில் தேசிய நுகர்வோர் தினத்தைக் கடைப்பிடிக்க உள்ளதாக டிசம்பர் 23 அன்று நுகர்வோர் விவகாரத் துறை அறிவித்தது. பயனரை அவர் விரும்பாத முடிவை எடுக்கத் தூண்டும் வகையில் இணையப் பக்கங்களை வடிவமைக்கும் உத்திகள் குறித்த அறிக்கையை வெளியிடவும் திட்டமிட்டிருந்தது."
+        },
+        "modelEssay": {
+          "en": "A student comparing two copies of the same textbook sees one listed at ₹450 and another at ₹480. The first seller adds a compulsory ₹50 handling charge on the payment screen. The second includes all charges. The student who sorted the results by price has put the costlier offer first. The arithmetic on the final bill is correct, yet the earlier ranking has already directed her attention and time.\n\nThe remedy depends on what the seller knows. A fixed fee that applies to every purchase can be included in the first displayed total. Delivery may depend on the destination. A marketplace could ask for a postal code once and update every offer together. An optional gift wrap should enter the total when the buyer selects it. These distinctions preserve useful price comparisons even where costs vary.\n\nA consumer agency could repeat the same purchase up to the payment stage across languages and devices. Recording the first total, each subsequent addition and the choices made would help distinguish a fee imposed by the seller from an extra chosen by the customer. After a redesign, the agency could ask buyers to identify the cheapest delivered copy before entering payment details. Their answers would show whether the change worked.",
+          "ta": "ஒரே பாடநூலை இரண்டு விற்பனையாளர்களிடம் ஒப்பிடும் மாணவிக்கு ஒரு பிரதியின் விலை ரூ.450 என்றும் மற்றொன்றின் விலை ரூ.480 என்றும் தெரிகிறது. முதல் விற்பனையாளர் பணம் செலுத்தும் பக்கத்தில் கட்டாயக் கையாளுதல் கட்டணமாக ரூ.50 சேர்க்கிறார். இரண்டாவது விலையில் எல்லாக் கட்டணங்களும் அடங்கியுள்ளன. குறைந்த விலை முதலில் வருமாறு மாணவி வரிசைப்படுத்தியபோது அதிகச் செலவாகும் பிரதியே முதலில் வந்திருக்கிறது. இறுதிப் பட்டியலில் கூட்டல் சரியாக இருந்தாலும், அதற்குள் முதல் விலையை நம்பி அவர் நேரம் செலவிட்டுவிட்டார்.\n\nஎந்தச் செலவு எப்போது தெரியும் என்பதற்கேற்ப தீர்வு அமையும். ஒவ்வொரு கொள்முதலுக்கும் ஒரே கட்டாயக் கட்டணம் என்றால் அதை ஆரம்ப விலையிலேயே சேர்க்கலாம். விநியோகக் கட்டணம் ஊருக்கு ஊர் மாறலாம். அஞ்சல் குறியீட்டை ஒருமுறை பெற்று எல்லா விற்பனையாளர்களின் மொத்த விலையையும் ஒரே நேரத்தில் புதுப்பிக்கலாம். பரிசுத் தாளில் பொதிவதற்கான கட்டணத்தை வாங்குபவர் அந்த வசதியைத் தேர்ந்தெடுத்ததும் சேர்க்கலாம்.\n\nஒரே நூலை வெவ்வேறு மொழிகளிலும் சாதனங்களிலும் பணம் செலுத்தும் கட்டம் வரை தேர்ந்தெடுத்து நுகர்வோர் அமைப்பு ஆய்வு செய்யலாம். முதலில் காட்டிய தொகை, ஒவ்வொரு கட்டத்திலும் சேர்ந்த செலவு, வாங்குபவர் செய்த தேர்வு ஆகியவற்றைப் பதிவு செய்தால் எந்தக் கட்டணம் கட்டாயமானது என்பது விளங்கும். பக்கத்தை மாற்றிய பிறகு பணம் செலுத்தும் விவரங்களை உள்ளிடும் முன்பே வீட்டுக்கு வந்து சேரும் எந்தப் பிரதிக்கு மொத்தச் செலவு குறைவு என்று வாசகர்களிடம் கேட்டுப் பார்க்கலாம்."
+        },
+        "conclusion": {
+          "en": "A useful price comparison lets buyers rank offers by what they will actually pay while they can still switch sellers.",
+          "ta": "விற்பனையாளரை மாற்ற இன்னும் வாய்ப்பிருக்கும்போதே செலுத்த வேண்டிய மொத்தத் தொகையை வைத்து விலைகளை ஒப்பிட முடிவது நுகர்வோருக்குப் பயனளிக்கும்."
+        },
+        "questions": [
+          {
+            "en": "How would you distinguish a hidden compulsory fee from a delivery charge that depends on location?",
+            "ta": "மறைக்கப்பட்ட கட்டாயக் கட்டணத்தையும் இடத்தைப் பொறுத்து மாறும் விநியோகக் கட்டணத்தையும் எப்படி வேறுபடுத்துவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS II · Consumer protection and regulatory accountability",
+          "பொதுப் பாடம் II · நுகர்வோர் பாதுகாப்பும் ஒழுங்குமுறை அமைப்புகளின் பொறுப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Department of Consumer Affairs · National Consumer Day programme announcement · 23 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353901&lang=1&reg=3"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Where should a Pulicat visitor first hear about the boat ride ban?",
+          "ta": "பழவேற்காடு படகுச் சவாரித் தடை குறித்து சுற்றுலாப் பயணிக்கு முதலில் எங்கே தெரிய வேண்டும்?"
+        },
+        "summary": {
+          "en": "Tiruvallur’s warning about boat rides at the mouth of Pulicat Lake raises a practical question for district officials. How early in a journey can they reach a visitor?",
+          "ta": "பழவேற்காடு ஏரியின் முகத்துவாரத்தில் படகுச் சவாரிக்குத் தடை விதித்துள்ள திருவள்ளூர் மாவட்ட நிர்வாகம், பயணத்தின் எந்தக் கட்டத்தில் சுற்றுலாப் பயணிகளுக்குத் தகவல் தர முடியும்?"
+        },
+        "background": {
+          "en": "A Tiruvallur district release dated 23 December reported the Collector’s ban on boat rides in the estuary area and warned of legal action for violations. It addressed both visitors and boat operators.",
+          "ta": "பழவேற்காடு ஏரியின் முகத்துவாரப் பகுதியில் படகுச் சவாரிக்கு மாவட்ட ஆட்சியர் தடை விதித்துள்ளதாகத் திருவள்ளூர் மாவட்டம் டிசம்பர் 23 அன்று செய்தி வெளியிட்டது. தடையை மீறினால் சட்ட நடவடிக்கை எடுக்கப்படும் என்று பொதுமக்களுக்கும் படகு இயக்குவோருக்கும் எச்சரிக்கை விடுக்கப்பட்டது."
+        },
+        "modelEssay": {
+          "en": "A family plans a Sunday outing after seeing an old video of a boat ride at Pulicat. If the first warning appears at the water’s edge, the family has already paid for travel and may have promised the children a ride. District officials can anticipate that disappointment by tracing the journey backwards from the shore to the moment the family chose its destination.\n\nAt the planning stage, a dated district notice in Tamil and English could be shared with tour organisers and displayed beside online visitor information. A simple map approved by the district could identify the mouth of the lake using landmarks familiar to residents. This would help visitors understand the precise area covered by the announcement. At bus stops and parking areas, a short message could repeat the restriction before visitors approach anyone offering a ride.\n\nBoat operators and local vendors often hear questions before officials do. A briefing could give them a common answer and a contact for reporting misleading offers. During a busy weekend, staff could ask a sample of arriving groups where they first heard of the ban. If most learned of it only after arrival, the district would know where its next communication effort belongs.",
+          "ta": "பழவேற்காட்டில் படகுச் சவாரி செய்யும் பழைய காணொளியைப் பார்த்து ஒரு குடும்பம் ஞாயிற்றுக்கிழமை அங்கு செல்லத் திட்டமிடுகிறது. கரையை அடைந்த பிறகே தடை பற்றி அறிந்தால் அதற்குள் பயணச் செலவு ஆகிவிட்டிருக்கும். குழந்தைகளைப் படகில் ஏற்றுவதாகவும் சொல்லியிருக்கலாம். இந்த ஏமாற்றத்தைத் தவிர்க்கக் குடும்பம் ஊரைத் தேர்ந்தெடுத்த தருணத்திலிருந்து கரைக்கு வந்து சேரும் வரை தகவல் கிடைக்கக்கூடிய இடங்களை மாவட்ட நிர்வாகம் கண்டறியலாம்.\n\nதேதியிட்ட மாவட்ட அறிவிப்பைத் தமிழிலும் ஆங்கிலத்திலும் சுற்றுலா ஏற்பாட்டாளர்களிடம் பகிரலாம். இணையத்தில் பழவேற்காடு பற்றிய பயணத் தகவலுடன் அதைச் சேர்க்கலாம். உள்ளூரில் அறிமுகமான அடையாளங்களைக் கொண்டு ஏரியின் முகத்துவாரத்தைக் காட்டும் எளிய வரைபடத்தை மாவட்ட நிர்வாகம் சரிபார்த்து வெளியிடலாம். தடை எந்த இடத்துக்குப் பொருந்துகிறது என்பது அப்போது தெளிவாகும். படகுச் சவாரிக்கு யாரையும் அணுகும் முன்பே தகவல் கிடைக்கப் பேருந்து நிறுத்தத்திலும் வாகன நிறுத்துமிடத்திலும் அறிவிப்பை வைக்கலாம்.\n\nபயணிகள் தங்கள் சந்தேகங்களை முதலில் படகு இயக்குவோரிடமும் உள்ளூர் வியாபாரிகளிடமும் கேட்கலாம். அவர்களுக்கு ஒரே சீரான விளக்கத்தையும் தவறான தகவல் கொடுத்துச் சவாரிக்கு அழைப்பவர்கள் குறித்து புகார் தருவதற்கான தொடர்பு எண்ணையும் வழங்கலாம். கூட்டம் அதிகமுள்ள வார இறுதியில் சில குடும்பங்களிடம் தடை பற்றி முதலில் எங்கே அறிந்தார்கள் என்று கேட்கலாம். பெரும்பாலோர் அங்கு வந்த பிறகே அறிந்திருந்தால் பயணத்துக்கு முன் தகவல் கிடைக்கும் வழிகளை மேம்படுத்த வேண்டும்."
+        },
+        "conclusion": {
+          "en": "The share of visitors who know the restricted area before setting out would help Tiruvallur assess how far its warning travels.",
+          "ta": "புறப்படுவதற்கு முன்பே தடை உள்ள பகுதியை அறிந்த பயணிகளின் விகிதத்தைக் கொண்டு எச்சரிக்கை எந்த அளவுக்குச் சென்றடைந்தது என்பதைத் திருவள்ளூர் மாவட்டம் மதிப்பிடலாம்."
+        },
+        "questions": [
+          {
+            "en": "How could Tiruvallur communicate the exact scope of the restriction to visitors who plan trips using old videos?",
+            "ta": "பழைய காணொளிகளைப் பார்த்துப் பயணம் திட்டமிடுவோருக்குத் தடை பொருந்தும் பகுதியைத் திருவள்ளூர் மாவட்டம் எவ்வாறு துல்லியமாகத் தெரிவிக்கலாம்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · District administration and coastal tourism in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழக மாவட்ட நிர்வாகமும் கடலோரச் சுற்றுலாவும்"
+        ],
+        "sources": [
+          {
+            "name": "Tiruvallur district · Pulicat Lake estuary notice · 23 December 2026",
+            "url": "https://tiruvallur.nic.in/pr-802_23122026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-23",
       "upsc": {
         "title": {
