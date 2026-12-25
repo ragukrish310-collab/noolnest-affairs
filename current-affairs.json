@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-25",
+      "upsc": {
+        "title": {
+          "en": "Who pays for a railway line after it opens?",
+          "ta": "ரயில் பாதை பயன்பாட்டுக்கு வந்த பிறகு செலவை யார் ஏற்கிறார்கள்?"
+        },
+        "summary": {
+          "en": "Two railway projects in Odisha illustrate how a public authority can spread construction payments over time and pay separately for maintenance.",
+          "ta": "ஒடிசாவின் இரண்டு ரயில் திட்டங்கள் கட்டுமானச் செலவை அரசு பல தவணைகளில் செலுத்துவதையும் பராமரிப்புக்குத் தனியாகத் தொகை வழங்குவதையும் விளக்குகின்றன."
+        },
+        "background": {
+          "en": "On 24 December 2026 the Cabinet Committee on Economic Affairs approved two new lines in Odisha with an estimated combined capital cost of ₹11,220 crore. The Railways Ministry described how the hybrid annuity model would finance construction and cover 15 years of maintenance.",
+          "ta": "2026 டிசம்பர் 24 அன்று பொருளாதார விவகாரங்களுக்கான அமைச்சரவைக் குழு ஒடிசாவில் இரண்டு புதிய ரயில் பாதைகளுக்கு ஒப்புதல் அளித்தது. மொத்த மூலதனச் செலவு ரூ.11,220 கோடி என மதிப்பிடப்பட்டுள்ளது. கலப்புத் தவணை முறையில் கட்டுமானத்துக்கும் 15 ஆண்டுப் பராமரிப்புக்கும் பணம் வழங்கும் விதத்தை ரயில்வே அமைச்சகம் விளக்கியது."
+        },
+        "modelEssay": {
+          "en": "Imagine a project costing ₹100. Under the arrangement announced for Odisha, Indian Railways would release ₹40 as construction milestones are met. The private partner would arrange the remaining ₹60 and recover it through scheduled payments once the line enters service. A budget showing only the first ₹40 would give legislators an incomplete picture of the commitment they are making.\n\nThe timing has advantages. A builder waiting for the line to open before recovering much of its investment has an incentive to finish. Responsibility for subsequent maintenance also gives the builder a reason to consider how a cheaper component might wear over time. Yet the strength of that incentive depends on what inspectors can measure. A track may be available for trains while repeated speed restrictions erode the value of the service. An assessment could examine the duration and causes of such restrictions alongside hours of closure.\n\nA fair contract must also distinguish an overdue repair from a delay caused by another agency’s work. Independent records can resolve disputes over payment. Before approving similar projects, legislators could compare the present value of future instalments and maintenance payments with the cost of public construction and upkeep under the same service standards.",
+          "ta": "ஒரு திட்டத்தின் செலவு ரூ.100 என்று வைத்துக்கொள்வோம். ஒடிசா திட்டங்களுக்கு அறிவிக்கப்பட்ட முறையில் கட்டுமானத்தின் குறிப்பிட்ட கட்டங்கள் முடிந்ததும் இந்திய ரயில்வே மொத்தம் ரூ.40 வழங்கும். மீதமுள்ள ரூ.60க்குத் தனியார் நிறுவனம் நிதி திரட்டும். பாதை பயன்பாட்டுக்கு வந்த பிறகு அட்டவணைப்படி கிடைக்கும் தவணைகள் மூலம் அந்தத் தொகையை மீட்டுக்கொள்ளும். முதல் ரூ.40 மட்டுமே வரவு செலவுத் திட்டத்தில் தெரிந்தால், அரசு ஏற்கும் மொத்தப் பொறுப்பை மக்கள் பிரதிநிதிகளால் அறிய முடியாது.\n\nமுதலீட்டின் பெரும்பகுதியை மீட்கப் பாதை பயன்பாட்டுக்கு வர வேண்டும் என்பதால் பணியை விரைந்து முடிக்க நிறுவனத்துக்கு ஊக்கம் உண்டு. பராமரிப்பும் அதன் பொறுப்பு என்பதால் இன்று மலிவாகக் கிடைக்கும் ஒரு பாகம் எவ்வளவு காலம் உழைக்கும் என்பதையும் யோசிக்க வேண்டியிருக்கும். இந்த ஊக்கம் பயனளிக்க ஆய்வாளர்கள் எதை அளவிடுகிறார்கள் என்பது முக்கியம். பாதை திறந்திருந்தாலும் அடிக்கடி வேகக் கட்டுப்பாடு விதித்தால் பயண நேரம் கூடும். பாதை மூடப்பட்ட நேரத்துடன் வேகக் கட்டுப்பாடு நீடித்த நேரத்தையும் அதற்கான காரணத்தையும் கணக்கிடலாம்.\n\nபழுதைச் சரிசெய்வதில் நிறுவனம் செய்த தாமதத்தையும் மற்றொரு துறையின் பணியால் ஏற்பட்ட தாமதத்தையும் பிரித்தறிய வேண்டும். கட்டணம் குறித்த சர்ச்சைகளைத் தீர்க்கச் சுயாதீனமான ஆய்வுப் பதிவுகள் உதவும். அடுத்த திட்டத்துக்கு ஒப்புதல் தரும் முன், வருங்காலத் தவணைகள் மற்றும் பராமரிப்புக் கட்டணங்களின் இன்றைய மதிப்பைக் கணக்கிட்டு, அதே தரத்தில் அரசே கட்டிப் பராமரித்தால் ஆகும் செலவுடன் ஒப்பிடலாம்."
+        },
+        "conclusion": {
+          "en": "Publish the future payment schedule and the evidence used to assess maintenance so that the public can judge the full cost of reliable service.",
+          "ta": "எதிர்காலத் தவணை அட்டவணையையும் பராமரிப்பை மதிப்பிடப் பயன்படுத்திய சான்றுகளையும் வெளியிட்டால் நம்பகமான சேவைக்கான முழுச் செலவை மக்கள் மதிப்பிடலாம்."
+        },
+        "questions": [
+          {
+            "en": "Why does the private partner’s 60% financing share create future public payment commitments? How should maintenance be assessed?",
+            "ta": "தனியார் நிறுவனம் திரட்டும் 60% நிதி அரசுக்கு எதிர்காலக் கட்டணப் பொறுப்பை உருவாக்குவது ஏன்? பராமரிப்பை எப்படி மதிப்பிட வேண்டும்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Infrastructure financing and investment models",
+          "பொதுப் பாடம் III · உள்கட்டமைப்பு நிதியும் முதலீட்டு முறைகளும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Railways · Odisha railway project approvals · 24 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354585&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "After the Tiruvallur meet, where can athletes train?",
+          "ta": "திருவள்ளூர் போட்டிக்குப் பிறகு விளையாட்டு வீரர்கள் எங்கே பயிற்சி பெறலாம்?"
+        },
+        "summary": {
+          "en": "Tiruvallur’s announcement of sports competitions for transgender people opens a discussion about regular access to coaching and public grounds.",
+          "ta": "திருநர்களுக்கான விளையாட்டுப் போட்டிகள் குறித்த திருவள்ளூர் மாவட்ட அறிவிப்பை ஒட்டி, பயிற்சியாளர் உதவியும் பொது மைதானத்தைப் பயன்படுத்தும் வாய்ப்பும் தொடர்ந்து கிடைப்பது பற்றி ஆராயலாம்."
+        },
+        "background": {
+          "en": "On 23 December 2026 the district administration announced that it would hold special competitions for transgender people. The training arrangements discussed here are proposals for local sports officials.",
+          "ta": "திருநர்களுக்குச் சிறப்பு விளையாட்டுப் போட்டிகள் நடத்தப்படும் என்று 2026 டிசம்பர் 23 அன்று மாவட்ட நிர்வாகம் அறிவித்தது. இங்கு விவாதிக்கப்படும் பயிற்சி ஏற்பாடுகள் மாவட்ட விளையாட்டு அலுவலர்களுக்கான பரிந்துரைகள்."
+        },
+        "modelEssay": {
+          "en": "Consider a runner who wants to improve her time after a district meet. She works until five and catches the last bus home at seven. A ground may be open to everyone on paper, yet the only coached session she can reach may finish after her bus leaves. A practical starting point for Tiruvallur is to ask athletes which grounds and hours they could use every week.\n\nAt registration, organisers could offer an optional invitation to a local practice group. A coach could set an individual goal with each interested athlete and arrange a first session before they leave the venue. Someone who wants to train but prefers to stay out of publicity should be able to decline photographs independently. A named contact could handle concerns about changing facilities or conduct on the field in confidence.\n\nGround time is scarce. Before adding a permanent session, the district could test an early evening slot for six weeks with an existing club. Attendance records would show how often it was used. Private conversations with athletes who stopped attending could reveal whether timing, travel or treatment by others shaped their decision. Those findings would help officials decide whether to adjust the timetable, train coaches or extend the arrangement to another town.",
+          "ta": "மாவட்டப் போட்டிக்குப் பிறகு தனது ஓட்ட நேரத்தைக் குறைக்க விரும்பும் ஒரு வீராங்கனையை எடுத்துக்கொள்வோம். மாலை ஐந்து மணிக்கு வேலை முடிகிறது. ஊருக்குச் செல்லும் கடைசிப் பேருந்து ஏழு மணிக்குப் புறப்படுகிறது. மைதானம் அனைவருக்கும் திறந்திருந்தாலும் அவர் செல்லக்கூடிய ஒரே பயிற்சி வகுப்பு பேருந்து புறப்பட்ட பிறகு முடிந்தால் என்ன செய்வார்? வாரந்தோறும் எந்த மைதானத்துக்கு எந்த நேரத்தில் வர முடியும் என்று வீரர்களிடமே திருவள்ளூர் மாவட்ட அலுவலர்கள் கேட்டறியலாம்.\n\nபோட்டிக்குப் பதிவு செய்யும்போது விருப்பமுள்ளவர்களை உள்ளூர்ப் பயிற்சிக் குழுவுக்கு அழைக்கலாம். போட்டி நடைபெறும் இடத்திலேயே பயிற்சியாளர் ஒவ்வொருவருடனும் பேசி ஒரு இலக்கையும் முதல் பயிற்சி நாளையும் முடிவு செய்யலாம். பயிற்சியில் சேர விரும்புபவர் புகைப்படம் எடுக்கத் தனியாக மறுப்புத் தெரிவிக்கவும் வாய்ப்பளிக்க வேண்டும். உடை மாற்றும் வசதி அல்லது மைதானத்தில் பிறர் நடந்துகொண்ட விதம் குறித்த கவலைகளைத் தனிப்பட்ட முறையில் தெரிவிக்க ஒரு பொறுப்பாளரை நியமிக்கலாம்.\n\nமைதான நேரத்துக்குப் பல குழுக்கள் போட்டியிடலாம். எனவே உள்ளூர் விளையாட்டுக் கழகத்துடன் இணைந்து ஆறு வாரங்களுக்கு மாலை வேளையில் ஒரு பயிற்சி நேரத்தைச் சோதனை முறையில் ஒதுக்கலாம். வருகைப் பதிவு எத்தனை முறை அந்த நேரம் பயன்படுத்தப்பட்டது என்பதைக் காட்டும். இடையில் நின்றவர்களிடம் தனியே பேசினால் நேரம், போக்குவரத்து, மற்றவர்களின் அணுகுமுறை ஆகியவற்றில் எது தடையாக இருந்தது என்று புரியும். அதற்கேற்ப நேரத்தை மாற்றவோ பயிற்சியாளர்களுக்குப் பயிற்சி அளிக்கவோ மற்றொரு ஊருக்கும் ஏற்பாட்டை விரிவுபடுத்தவோ முடியும்."
+        },
+        "conclusion": {
+          "en": "A useful measure of inclusion is how many interested athletes can train regularly on terms they find workable.",
+          "ta": "விருப்பம் தெரிவித்தவர்களில் எத்தனை பேருக்குத் தங்களுக்கு ஏற்ற சூழலில் தொடர்ந்து பயிற்சி பெற முடிகிறது என்பது சம வாய்ப்பை மதிப்பிட உதவும்."
+        },
+        "questions": [
+          {
+            "en": "How would you evaluate a six-week coaching programme while respecting participants’ privacy?",
+            "ta": "பங்கேற்பாளர்களின் தனியுரிமையைக் காத்து ஆறு வார விளையாட்டுப் பயிற்சித் திட்டத்தை எப்படி மதிப்பிடுவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Social justice and local administration in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழகத்தில் சமூக நீதியும் உள்ளூர் நிர்வாகமும்"
+        ],
+        "sources": [
+          {
+            "name": "Tiruvallur district · Announcement of sports competitions · 23 December 2026",
+            "url": "https://tiruvallur.nic.in/pr-803_23122026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-24",
       "upsc": {
         "title": {
