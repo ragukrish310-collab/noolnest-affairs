@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-26",
+      "upsc": {
+        "title": {
+          "en": "When does a pension correction reach the bank account?",
+          "ta": "ஓய்வூதியத் திருத்தம் வங்கிக் கணக்கில் எப்போது பிரதிபலிக்கும்?"
+        },
+        "summary": {
+          "en": "The proposed common pension portal offers a way to trace a correction from a government order to the amount a retiree receives.",
+          "ta": "அரசு உத்தரவின்படி திருத்தப்பட்ட ஓய்வூதியம் ஓய்வுபெற்றவரின் வங்கிக் கணக்கில் வரவு வைக்கப்படும் வரை அதன் நிலையை அறியப் பொதுத் தளம் எப்படி உதவலாம்?"
+        },
+        "background": {
+          "en": "The Union government announced One Pensioner, One Portal on 25 December 2026. Its roadmap targets integration with the pension grievance system by September 2027 and with all 19 pension disbursing banks by December 2027.",
+          "ta": "‘ஒரு ஓய்வூதியர், ஒரு தளம்’ திட்டத்தை மத்திய அரசு 2026 டிசம்பர் 25 அன்று அறிவித்தது. ஓய்வூதியக் குறைதீர்ப்பு அமைப்பை 2027 செப்டம்பருக்குள்ளும் ஓய்வூதியம் வழங்கும் 19 வங்கிகளையும் 2027 டிசம்பருக்குள்ளும் இணைக்க இலக்கு நிர்ணயிக்கப்பட்டுள்ளது."
+        },
+        "modelEssay": {
+          "en": "A retired employee receives an order revising her pension in June. In July her bank statement still shows the old amount. The department has issued its order and the bank has paid what its records show. Each office can report completing a task while the pensioner is still waiting. A common portal would earn her trust by explaining where the two records diverged.\n\nA single reference number could connect the revision order, the bank’s acknowledgement and the first corrected credit. It should also show which months the arrears cover. A retiree who receives the right monthly amount but only part of the arrears could then question the balance without starting the entire claim again. A bank counter could print the same history for someone who needs help reading the online record.\n\nHow should administrators judge the reform? Consider a month when many simple requests close quickly while old cases involving two offices remain pending. The average time for completed cases could fall even as those pensioners wait longer. Publishing the age of unresolved cases alongside the time from order to corrected payment would expose that gap. A sample check with retirees could establish whether the amounts actually matched their orders.",
+          "ta": "ஜூன் மாதத்தில் ஓய்வூதியத்தைத் திருத்தி ஓர் உத்தரவு வருகிறது. ஜூலை மாத வங்கிக் கணக்கில் பழைய தொகையே வரவாகிறது. துறை உத்தரவை அனுப்பிவிட்டது. வங்கி தன் பதிவில் உள்ள தொகையை வழங்கிவிட்டது. இரு அலுவலகங்களும் தங்கள் பணியை முடித்ததாகக் கூறும்போதும் ஓய்வூதியர் காத்திருக்கிறார். இரு பதிவுகளுக்கும் இடையில் எங்கே வேறுபாடு ஏற்பட்டது என்று காட்டினால் பொதுத் தளத்தின் மீது அவருக்கு நம்பிக்கை பிறக்கும்.\n\nதிருத்த உத்தரவு, அதைப் பெற்றதற்கான வங்கியின் ஒப்புகை, திருத்தப்பட்ட தொகையின் முதல் வரவு ஆகியவற்றை ஒரே குறிப்பு எண்ணில் இணைக்கலாம். நிலுவைத் தொகை எந்தெந்த மாதங்களுக்கானது என்றும் காட்ட வேண்டும். மாத ஓய்வூதியம் சரியாக வந்து, நிலுவையில் ஒரு பகுதி மட்டும் கிடைத்திருந்தால், முழு விண்ணப்பத்தையும் மீண்டும் சமர்ப்பிக்காமல் மீதித் தொகை பற்றிக் கேட்க முடியும். இணையப் பதிவைப் படிக்க உதவி தேவைப்படுவோருக்கு வங்கிக் கிளையிலேயே இதை அச்சிட்டுத் தரலாம்.\n\nஒரு மாதத்தில் எளிய கோரிக்கைகள் பல விரைவாக முடிகின்றன. இரு அலுவலகங்கள் இணைந்து தீர்க்க வேண்டிய பழைய மனுக்கள் தேங்குகின்றன. முடித்த மனுக்களின் சராசரித் தீர்வு நேரம் குறைந்தாலும் பழைய மனுதாரர்களின் காத்திருப்பு நீளலாம். நிலுவை மனுக்கள் எத்தனை நாட்களாகக் காத்திருக்கின்றன என்பதையும் உத்தரவு வந்ததிலிருந்து சரியான தொகை கிடைக்க எடுத்த காலத்தையும் சேர்த்து வெளியிடலாம். சில ஓய்வூதியர்களிடம் நேரடியாகக் கேட்டால் உத்தரவுப்படி பணம் கிடைத்ததா என்பதும் தெரியும்."
+        },
+        "conclusion": {
+          "en": "Track the corrected monthly credit and the settlement of arrears separately. Either can remain pending after an order is issued.",
+          "ta": "திருத்தப்பட்ட மாத ஓய்வூதிய வரவையும் நிலுவைத் தொகை முழுமையாகக் கிடைத்த நாளையும் தனித்தனியாகக் கண்காணிக்க வேண்டும். உத்தரவுக்குப் பிறகும் இவற்றில் ஏதேனும் ஒன்று தாமதமாகலாம்."
+        },
+        "questions": [
+          {
+            "en": "How can a falling average resolution time conceal delays in pension payments? Suggest two indicators.",
+            "ta": "சராசரிக் குறைதீர்ப்பு நேரம் குறைந்தாலும் ஓய்வூதியம் வழங்குவதில் ஏற்படும் தாமதம் எவ்வாறு மறைந்துவிடலாம்? இரண்டு அளவீடுகளைப் பரிந்துரைக்கவும்."
+          }
+        ],
+        "syllabus": [
+          "GS II · E-governance and accountability",
+          "பொதுப் பாடம் II · மின்னாளுமையும் நிர்வாகப் பொறுப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Government of India · One Pensioner, One Portal announcement · 25 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355311&lang=1&reg=1"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What did disability assistance change for people in Nagapattinam?",
+          "ta": "நாகப்பட்டினத்தில் மாற்றுத்திறனாளிகளுக்கான உதவி அன்றாட வாழ்வில் என்ன மாற்றம் தந்தது?"
+        },
+        "summary": {
+          "en": "Nagapattinam reported assistance for 1,207 people. A follow-up designed with recipients could show which daily activities became easier and where barriers remain.",
+          "ta": "நாகப்பட்டினத்தில் 1,207 பேருக்கு உதவி வழங்கப்பட்டதாக மாவட்ட நிர்வாகம் தெரிவித்தது. உதவி பெற்றவர்களுடன் இணைந்து தொடர் ஆய்வை வடிவமைத்தால் எந்த அன்றாடப் பணிகள் எளிதாயின, எங்கே தடைகள் நீடிக்கின்றன என்று அறியலாம்."
+        },
+        "background": {
+          "en": "On 24 December 2026 the district reported that its disability welfare department had provided assistance worth ₹44,07,475. The release gives an aggregate value and a beneficiary count. The example below illustrates a possible evaluation.",
+          "ta": "மாற்றுத்திறனாளிகள் நலத்துறை மூலம் ரூ.44,07,475 மதிப்பிலான உதவிகள் வழங்கப்பட்டுள்ளதாக மாவட்ட நிர்வாகம் 2026 டிசம்பர் 24 அன்று செய்தி வெளியிட்டது. மொத்த மதிப்பையும் பயனாளிகளின் எண்ணிக்கையையும் அடிப்படையாகக் கொண்டு தொடர் மதிப்பீடு செய்வதற்கான ஓர் எடுத்துக்காட்டைக் காணலாம்."
+        },
+        "modelEssay": {
+          "en": "Dividing the reported value by the number of recipients yields about ₹3,652 per person. That figure can help a district describe the scale of its spending. It tells a parent very little about whether a child can attend school more regularly. Different forms of assistance can have different costs, and two people receiving similar support may face very different journeys to school.\n\nImagine a student who receives a mobility aid and hopes to attend the science club. The classroom is accessible, but the club meets upstairs after lessons. Moving the meeting to an available ground-floor room could make the aid more useful to this student at little extra cost. The example shows why a follow-up interview should begin by asking what the recipient wanted to do.\n\nNagapattinam could invite people with disabilities to help frame a short survey and offer a choice of written, spoken or supported responses. Sampling across coastal villages and towns would help identify differences in access to repairs and transport. Officials could assign each recurring barrier to the office able to address it. A second conversation after a school term could establish whether the student now attends the club and which change made the difference.",
+          "ta": "அறிவிக்கப்பட்ட மொத்த மதிப்பைப் பயனாளிகளின் எண்ணிக்கையால் வகுத்தால் ஒருவருக்குச் சராசரியாகச் சுமார் ரூ.3,652 வருகிறது. மாவட்டத்தின் செலவளவைப் புரிந்துகொள்ள இந்தக் கணக்கு உதவும். ஆனால் தங்கள் குழந்தையால் இப்போது தவறாமல் பள்ளிக்குச் செல்ல முடிகிறதா என்ற பெற்றோரின் கேள்விக்கு இந்தச் சராசரி விடை தராது. உதவிகளின் மதிப்பு வகைக்கு வகை மாறலாம். ஒரே மாதிரியான உதவியைப் பெற்ற இருவர் பள்ளிக்குச் செல்லும் வழியிலும் வெவ்வேறு தடைகள் இருக்கலாம்.\n\nநடமாட உதவும் கருவியைப் பெற்ற ஒரு மாணவி அறிவியல் மன்றத்தில் பங்கேற்க விரும்புவதாகக் கொள்வோம். வகுப்பறைக்குச் செல்வதில் சிரமமில்லை. ஆனால் வகுப்புகள் முடிந்ததும் மாடியில் மன்றக் கூட்டம் நடக்கிறது. தரைத்தளத்தில் காலியாக இருக்கும் அறைக்குக் கூட்டத்தை மாற்றினால் குறைந்த செலவில் மாணவியின் விருப்பம் நிறைவேறும். உதவி பெற்றவர் என்ன செய்ய விரும்பினார் என்ற கேள்வியோடு தொடர் ஆய்வைத் தொடங்க வேண்டிய காரணம் இதுதான்.\n\nநாகப்பட்டினத்தில் மாற்றுத்திறனாளிகளுடன் இணைந்து சுருக்கமான கேள்வித்தாளை உருவாக்கலாம். எழுத்திலோ பேச்சிலோ தேவையான உதவியுடனோ பதிலளிக்கும் வாய்ப்புத் தரலாம். கடலோரக் கிராமங்களிலும் நகரங்களிலும் மாதிரிக் குடும்பங்களைத் தேர்ந்தெடுத்தால் பழுதுபார்க்கும் வசதியிலும் போக்குவரத்திலும் உள்ள வேறுபாடுகள் தெரியவரும். பலர் குறிப்பிடும் ஒவ்வொரு தடையையும் அதைத் தீர்க்கக்கூடிய அலுவலகத்திடம் ஒப்படைக்கலாம். ஒரு பள்ளிப் பருவம் கழித்து மீண்டும் பேசினால் மாணவி இப்போது மன்றத்துக்குச் செல்கிறாரா, எந்த மாற்றம் அவருக்கு உதவியது என்று அறியலாம்."
+        },
+        "conclusion": {
+          "en": "Let recipients define the activity that matters to them and report whether they can sustain it over time.",
+          "ta": "தங்களுக்கு முக்கியமான செயலை உதவி பெற்றவர்களே குறிப்பிடட்டும். அதைத் தொடர்ந்து செய்ய முடிகிறதா என்பதை அவர்களிடமே கேட்டறியலாம்."
+        },
+        "questions": [
+          {
+            "en": "What does the average value of assistance reveal? How would you measure changes in participation across villages and towns?",
+            "ta": "உதவியின் சராசரி மதிப்பு எதைத் தெரிவிக்கிறது? கிராமங்களிலும் நகரங்களிலும் பங்கேற்பில் ஏற்பட்ட மாற்றத்தை எப்படி அளவிடுவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Social welfare and inclusion in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · தமிழகத்தில் சமூக நலனும் சம பங்கேற்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Nagapattinam district · Disability welfare assistance · 24 December 2026",
+            "url": "https://nagapattinam.nic.in/welfare-assistance-worth-rs-4407475-has-been-provided-to-1207-beneficiaries-on-behalf-of-the-department-of-welfare-of-the-disabled/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-25",
       "upsc": {
         "title": {
