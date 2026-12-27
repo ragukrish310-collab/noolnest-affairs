@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "date": "2026-12-27",
+      "upsc": {
+        "title": {
+          "en": "From a village gas pipeline to a working kitchen connection",
+          "ta": "கிராமத்துக்கு வந்த எரிவாயுக் குழாய் எத்தனை சமையலறைகளை எட்டியது?"
+        },
+        "summary": {
+          "en": "Gandhinagar’s village coverage milestone raises a question about how India measures household access to piped natural gas.",
+          "ta": "காந்திநகர் வட்டத்தில் எல்லாக் கிராமங்களுக்கும் இயற்கை எரிவாயுக் குழாய் சென்றடைந்துள்ள நிலையில், வீடுகளுக்கு அந்தச் சேவை கிடைப்பதை எப்படி அளவிடலாம்?"
+        },
+        "background": {
+          "en": "On 26 December 2026, the Union Home Minister inaugurated the connection at Ranasan. The ministry identified it as the 58th and final village in Gujarat’s Gandhinagar taluka to join the piped natural gas network.",
+          "ta": "2026 டிசம்பர் 26 அன்று ராணாசன் கிராமத்தில் மத்திய உள்துறை அமைச்சர் எரிவாயு இணைப்பைத் தொடங்கி வைத்தார். குஜராத்தின் காந்திநகர் வட்டத்தில் குழாய் வழி இயற்கை எரிவாயு வலையமைப்பில் இணைந்த 58ஆவது மற்றும் கடைசிக் கிராமம் ராணாசன் என்று அமைச்சகம் தெரிவித்தது."
+        },
+        "modelEssay": {
+          "en": "Imagine two villages with a gas main along the principal road. In one, most houses face that road. In the other, a large share of families live in scattered hamlets. Both villages contribute equally to the coverage figure. Yet the distance between the main and each kitchen can make the cost and timing of household connections quite different.\n\nA district assessing access could start with a map of streets where households can request service. It could then count applications, completed installations and homes using gas regularly. Each comparison answers a different question. A long queue of paid applications may point to a shortage of installation crews. Few applications on a street already served might warrant a conversation with tenants about deposits and the need for an owner’s permission.\n\nUsage also needs interpretation. A household may retain another cooking fuel for particular meals. A small bill alone cannot tell an official whether a family prefers that arrangement or finds regular gas use too expensive. Interviews with users and non-users could guide the choice between extending branches, offering clearer cost estimates and adjusting payment schedules. Publishing the figures by settlement would let residents see which gaps the next round of spending is meant to close.",
+          "ta": "இரண்டு கிராமங்களின் பிரதான சாலையிலும் எரிவாயுக் குழாய் பதிக்கப்பட்டிருப்பதாகக் கொள்வோம். ஒன்றில் பெரும்பாலான வீடுகள் அந்தச் சாலையோரம் உள்ளன. மற்றொன்றில் பல குடும்பங்கள் வெவ்வேறு குக்கிராமங்களில் வசிக்கின்றன. இணைப்புப் பெற்ற கிராமங்களின் கணக்கில் இரண்டுக்கும் சமமான இடம் உண்டு. ஆனால் பிரதான குழாயிலிருந்து ஒவ்வொரு சமையலறைக்கும் உள்ள தூரத்தைப் பொறுத்து வீட்டு இணைப்புக்கான செலவும் காலமும் மாறும்.\n\nஎந்தத் தெருக்களில் வசிப்பவர்கள் உடனே இணைப்புக் கோர முடியும் என்பதை மாவட்ட நிர்வாகம் வரைபடத்தில் காட்டலாம். அடுத்து விண்ணப்பித்த வீடுகள், இணைப்பு பெற்ற வீடுகள், தொடர்ந்து எரிவாயு பயன்படுத்தும் வீடுகள் எனக் கணக்கிடலாம். கட்டணம் செலுத்திப் பலர் காத்திருந்தால் இணைப்புப் பணிக்குப் போதிய ஊழியர்கள் இருக்கிறார்களா என்று பார்க்கலாம். வசதியுள்ள தெருவிலும் விண்ணப்பங்கள் குறைவாக இருந்தால் வைப்புத்தொகை, வீட்டு உரிமையாளரின் அனுமதி ஆகியவை தடையாக உள்ளனவா என்று வாடகைதாரர்களிடம் கேட்கலாம்.\n\nசில உணவுகளைச் சமைக்க ஒரு குடும்பம் வேறு எரிபொருளைப் பயன்படுத்தலாம். குறைந்த எரிவாயுக் கட்டணத்தை மட்டும் வைத்து அது குடும்பத்தின் விருப்பமா, செலவைச் சமாளிக்க எடுத்த முடிவா என்று அறிய முடியாது. பயன்படுத்துவோரிடமும் பயன்படுத்தாதவர்களிடமும் பேசினால் கிளைக் குழாய் நீட்டிப்பு, செலவு விவரங்களை முன்கூட்டியே தெரிவித்தல், தவணை வசதி ஆகியவற்றில் எதற்கு முன்னுரிமை தருவது என்று முடிவெடுக்கலாம். குடியிருப்பு வாரியாக விவரங்களை வெளியிட்டால் அடுத்த நிதி ஒதுக்கீடு எந்தக் குறையைப் போக்கும் என்பது மக்களுக்கும் தெரியும்."
+        },
+        "conclusion": {
+          "en": "Village coverage measures the reach of a network. Household installation and use reveal how widely residents share its benefits.",
+          "ta": "வலையமைப்பு எவ்வளவு தூரம் சென்றுள்ளது என்பதைக் கிராமங்களின் எண்ணிக்கை காட்டும். அதன் பயன் எவ்வளவு பரவலாகக் கிடைக்கிறது என்பதை வீட்டு இணைப்பும் பயன்பாடும் உணர்த்தும்."
+        },
+        "questions": [
+          {
+            "en": "What evidence would help a district distinguish installation delays from affordability barriers?",
+            "ta": "இணைப்புப் பணியில் ஏற்படும் தாமதத்தையும் செலவைச் சமாளிக்க இயலாத நிலையையும் வேறுபடுத்த எந்தத் தகவல்கள் உதவும்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Energy infrastructure and inclusive growth",
+          "பொதுப் பாடம் III · எரிசக்தி உள்கட்டமைப்பும் அனைவரையும் உள்ளடக்கிய வளர்ச்சியும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Home Affairs · Gandhinagar piped gas network · 26 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355531&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Fair corrections in village panchayat recruitment",
+          "ta": "கிராம ஊராட்சி ஆட்சேர்ப்பில் விண்ணப்பத் திருத்தத்துக்குச் சம வாய்ப்பு"
+        },
+        "summary": {
+          "en": "Nagapattinam’s correction notice invites examination of how recruitment authorities can give applicants equal opportunities to fix errors and preserve a reliable record of changes.",
+          "ta": "நாகப்பட்டினம் மாவட்ட அறிவிப்பை ஒட்டி, விண்ணப்பப் பிழைகளைத் திருத்த அனைவருக்கும் சம வாய்ப்பு அளிப்பதுடன் மாற்றங்களை நம்பகமாகப் பதிவு செய்வது எப்படி என்பதை ஆராயலாம்."
+        },
+        "background": {
+          "en": "On 26 December 2026 Nagapattinam district published a notice granting Village Panchayat Secretary applicants time to correct their applications. The examples below illustrate administrative choices. The official notice governs the actual process.",
+          "ta": "கிராம ஊராட்சி செயலாளர் பணிக்கு விண்ணப்பித்தவர்கள் திருத்தம் செய்ய அவகாசம் அளிக்கப்பட்டுள்ளதாக நாகப்பட்டினம் மாவட்டம் 2026 டிசம்பர் 26 அன்று அறிவித்தது. கீழே உள்ளவை நிர்வாக நடைமுறைக்கான எடுத்துக்காட்டுகள். விண்ணப்பதாரர்களுக்கான நடைமுறையை அதிகாரப்பூர்வ அறிவிப்பு வரையறுக்கிறது."
+        },
+        "modelEssay": {
+          "en": "Consider two applicants for a public post. One notices that she transposed two digits while entering a certificate number. Another obtained a new qualification after the eligibility date and wishes to add it. Treating both requests as routine typing corrections could change the terms on which everyone competed. Refusing every change could exclude a qualified person over a copying error.\n\nA recruiting authority could publish examples of permitted changes in plain Tamil, explaining which facts must have been true by the original cut-off. Staff at assistance centres should use the same examples as officials reviewing online submissions. If a case falls outside those examples, reviewers could record their reasons and compare similar cases before deciding.\n\nThe applicant also needs proof of what was submitted. A preview showing the original and revised entries side by side would make a second mistake easier to spot. A dated receipt would help resolve a later dispute about which version arrived on time. Officials could examine a sample of rejected changes across centres and publish common reasons without identifying candidates. If many people confuse the certificate number with the application number, the next form could show an illustrated example beside the field.",
+          "ta": "அரசுப் பணிக்கு விண்ணப்பித்த இருவரை எடுத்துக்கொள்வோம். ஒருவர் சான்றிதழ் எண்ணை எழுதும்போது இரண்டு இலக்கங்களை இடம் மாற்றி எழுதியதைக் கவனிக்கிறார். மற்றொருவர் தகுதிக்கான கடைசி நாளுக்குப் பிறகு பெற்ற புதிய கல்வித் தகுதியைச் சேர்க்க விரும்புகிறார். இரண்டையும் சாதாரண எழுத்துப் பிழையாகக் கருதினால் அனைவரும் போட்டியிட்ட அடிப்படையே மாறக்கூடும். எந்தத் திருத்தத்தையும் அனுமதிக்காவிட்டால் எண்ணைத் தவறாகப் படியெடுத்ததற்காகத் தகுதியுள்ள ஒருவர் வாய்ப்பை இழக்கலாம்.\n\nஎந்த விவரங்கள் முதலில் குறிப்பிட்ட நாளிலேயே உண்மையாக இருந்திருக்க வேண்டும் என்பதையும் எவற்றைத் திருத்தலாம் என்பதையும் எளிய தமிழில் எடுத்துக்காட்டுகளுடன் ஆட்சேர்ப்பு அமைப்பு வெளியிடலாம். உதவி மையப் பணியாளர்களும் இணைய விண்ணப்பங்களை ஆய்வு செய்யும் அலுவலர்களும் ஒரே எடுத்துக்காட்டுகளைப் பயன்படுத்த வேண்டும். அவற்றுக்குள் அடங்காத கோரிக்கை வந்தால் ஒத்த வழக்குகளை ஒப்பிட்டு முடிவுக்கான காரணத்தைப் பதிவு செய்யலாம்.\n\nதாம் சமர்ப்பித்த விவரத்துக்கு விண்ணப்பதாரரிடமும் சான்று வேண்டும். பழைய பதிவையும் திருத்திய பதிவையும் அருகருகே காட்டினால் மீண்டும் பிழை நேர்ந்திருந்தாலும் கண்டுபிடிக்கலாம். உரிய நேரத்தில் எந்தப் பதிவு கிடைத்தது என்ற சர்ச்சைக்கு தேதியிட்ட ஒப்புகைச் சீட்டு உதவும். வெவ்வேறு மையங்களில் மறுக்கப்பட்ட சில கோரிக்கைகளை ஆராய்ந்து பெயர்களை வெளியிடாமல் பொதுவான காரணங்களைத் தெரிவிக்கலாம். பலர் சான்றிதழ் எண்ணையும் விண்ணப்ப எண்ணையும் குழப்பினால் அடுத்த முறை அந்த இடத்திலேயே படத்துடன் விளக்கம் தரலாம்."
+        },
+        "conclusion": {
+          "en": "Consistent criteria and a dated record give applicants and reviewers a common basis for resolving disputes.",
+          "ta": "ஒரே சீரான அளவுகோல்களும் தேதியிட்ட பதிவும் விண்ணப்பதாரரும் அலுவலரும் சர்ச்சையைத் தீர்க்கப் பொதுவான அடிப்படையை வழங்கும்."
+        },
+        "questions": [
+          {
+            "en": "How would you distinguish correcting evidence of an existing qualification from adding a later qualification?",
+            "ta": "ஏற்கெனவே இருந்த தகுதிக்கான சான்று விவரத்தைத் திருத்துவதையும் பின்னர் பெற்ற தகுதியைச் சேர்ப்பதையும் எப்படி வேறுபடுத்துவீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Administrative ethics and local government in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · நிர்வாக அறநெறியும் தமிழக உள்ளாட்சியும்"
+        ],
+        "sources": [
+          {
+            "name": "Nagapattinam district · Village Panchayat Secretary application corrections · 26 December 2026",
+            "url": "https://nagapattinam.nic.in/applicants-for-the-post-of-village-panchayat-secretary-have-been-granted-time-to-make-corrections-to-their-applications-2/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-26",
       "upsc": {
         "title": {
