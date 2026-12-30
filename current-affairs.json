@@ -1,6 +1,322 @@
 {
   "records": [
     {
+      "date": "2026-12-31",
+      "upsc": {
+        "title": {
+          "en": "How a parcel loses a day in twenty minutes",
+          "ta": "இருபது நிமிடத் தாமதத்தால் அஞ்சல் பொதிக்கு ஒரு நாள் இழப்பு எப்படி?"
+        },
+        "summary": {
+          "en": "The timetable linking two sorting centres can matter as much to a rural seller as the speed of the truck between them.",
+          "ta": "கிராமத்தில் பொருள் விற்கும் ஒருவருக்கு அஞ்சல் வாகனத்தின் வேகத்தைப் போலவே இரு பிரிப்பு மையங்களின் நேர அட்டவணையும் முக்கியம்."
+        },
+        "background": {
+          "en": "On 30 December the Department of Posts reported 187 operational parcel hubs and a road network connecting over 300 cities through 88 national routes. A hypothetical shipment illustrates the importance of transfers.",
+          "ta": "187 அஞ்சல் பொதி மையங்கள் இயங்குவதாகவும் 88 தேசிய வழித்தடங்கள் மூலம் 300க்கும் மேற்பட்ட நகரங்கள் சாலை வழியில் இணைக்கப்பட்டுள்ளதாகவும் டிசம்பர் 30 அன்று அஞ்சல் துறை தெரிவித்தது. ஓர் எடுத்துக்காட்டு மூலம் வாகனம் மாறும் நேரத்தின் முக்கியத்துவத்தைப் பார்க்கலாம்."
+        },
+        "modelEssay": {
+          "en": "A seller hands over a parcel at noon. The village collection van reaches the sorting centre at 6.20 in the evening. The only daily truck to the destination left at six. Even if tomorrow’s truck completes its run an hour faster, the buyer will still have waited almost a day for the parcel to leave the first centre.\n\nBefore adding another truck, planners could compare arrival scans, sorting completion times and actual departures for several weeks. If the van regularly arrives just too late, moving its collection round forward might help. But an earlier closing time could exclude sellers who finish packing in the afternoon. Holding the truck back could cause parcels from other towns to miss a connection farther down the route.\n\nA trial on one corridor should therefore follow parcels from booking to delivery. Compare the median journey with the time taken by the slowest tenth, and check how many rural sellers can still use the service on the day they finish packing. An extra trip may be justified where repeated missed transfers affect enough customers to cover its cost.",
+          "ta": "ஒரு விற்பனையாளர் நண்பகலில் அஞ்சல் பொதியை ஒப்படைக்கிறார். கிராமங்களிலிருந்து பொதிகளைச் சேகரிக்கும் வாகனம் மாலை 6.20 மணிக்குப் பிரிப்பு மையத்தை அடைகிறது. அந்த ஊருக்குத் தினமும் செல்லும் ஒரே சரக்கு வாகனம் ஆறு மணிக்கே புறப்பட்டுவிட்டது. மறுநாள் வாகனம் ஒரு மணி நேரம் வேகமாகச் சென்றாலும் முதல் மையத்திலிருந்து பொதி புறப்படவே வாங்கியவர் ஏறக்குறைய ஒரு நாள் காத்திருக்க நேரிடும்.\n\nகூடுதல் வாகனத்தை இயக்கும் முன் சில வாரங்களுக்கு வாகனங்கள் வந்த நேரம், பொதிகளைப் பிரித்து முடித்த நேரம், புறப்பட்ட நேரம் ஆகியவற்றை ஒப்பிடலாம். சேகரிப்பு வாகனம் வழக்கமாகச் சிறிது தாமதமாக வந்தால் முன்னதாகவே புறப்படச் செய்யலாம். ஆனால் மதியத்துக்குப் பிறகு பொருளைக் கட்டி முடிக்கும் விற்பனையாளர்கள் அன்றே அனுப்பும் வாய்ப்பை இழக்கலாம். சரக்கு வாகனத்தைக் காத்திருக்கச் செய்தால் மற்ற ஊர்களிலிருந்து வந்த பொதிகள் அடுத்த மையத்தில் வாகனத்தைத் தவறவிடலாம்.\n\nஒரு வழித்தடத்தில் மாற்றத்தைச் சோதிக்கும்போது பதிவு முதல் விநியோகம் வரை நேரத்தைக் கணக்கிட வேண்டும். பயண நேரத்தின் இடைநிலையையும் மிகத் தாமதமான பத்து சதவீதப் பொதிகளுக்கு எடுத்த நேரத்தையும் ஒப்பிடலாம். கிராம விற்பனையாளர்களில் எத்தனை பேரால் பொருளைக் கட்டி முடித்த அன்றே அனுப்ப முடிகிறது என்றும் பார்க்கலாம். தொடர்ந்து பல பொதிகள் தேங்கினால் கூடுதல் வாகனச் செலவுக்கேற்ற பயன் கிடைக்குமா எனக் கணக்கிடலாம்."
+        },
+        "conclusion": {
+          "en": "Plan connections across the whole route and check whose booking window shrinks when schedules change.",
+          "ta": "முழு வழித்தடத்திலும் வாகன நேரங்களை ஒருங்கிணைத்து மாற்றத்தால் யாருக்குப் பொதியைப் பதிவு செய்யும் நேரம் குறைகிறது என்று பார்க்க வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would you decide between an earlier collection and an additional departure?",
+            "ta": "முன்னதாகவே பொதிகளைச் சேகரிப்பதா, கூடுதல் வாகனம் இயக்குவதா என்று எப்படி முடிவெடுப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Logistics and infrastructure",
+          "பொதுப் பாடம் III · சரக்குப் போக்குவரத்தும் உள்கட்டமைப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "Department of Posts · Parcel operations · 30 December 2026",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357094&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "A word that travelled from Tenkasi and back",
+          "ta": "தென்காசியிலிருந்து கடல் கடந்து திரும்பிய ஒரு சொல்"
+        },
+        "summary": {
+          "en": "An exchange between young Tamils abroad and students in Tenkasi could explore how family language changes across generations.",
+          "ta": "அயலகத் தமிழ் இளைஞர்களும் தென்காசி மாணவர்களும் இணைந்து குடும்பங்களில் தலைமுறைக்கு ஏற்ப மொழி எப்படி மாறுகிறது என்று ஆராயலாம்."
+        },
+        "background": {
+          "en": "On 30 December Tenkasi district announced a forthcoming visit by 100 young Tamils from 12 countries under Vergalai Thedi. The classroom exchange below is a proposal for that visit.",
+          "ta": "வேர்களைத் தேடி திட்டத்தின் கீழ் 12 நாடுகளைச் சேர்ந்த 100 தமிழ் இளைஞர்கள் தென்காசிக்கு வரவுள்ளதாக மாவட்ட நிர்வாகம் டிசம்பர் 30 அன்று அறிவித்தது. அந்தப் பயணத்துக்கான ஒரு வகுப்பறைச் செயல்பாட்டை இங்கே பரிந்துரைக்கிறோம்."
+        },
+        "modelEssay": {
+          "en": "A visitor remembers a Tamil word her grandmother used for a kitchen utensil. Her partner in Tenkasi knows the same object by another name. A photograph and two sentences about cooking could start a conversation about migration, household work and the way a word survives long after a family moves.\n\nEach pair could choose one familiar object and ask relatives when they use the word, who taught it to them and whether it has another meaning. A student comfortable speaking Tamil but hesitant about spelling could contribute a voice recording. A partner could prepare a transcript and read it back for approval. Families should decide whether names and recordings may appear in a public collection.\n\nThe class could place the accounts beside one another, marking dates and places. One household’s memory cannot establish how an entire country speaks. A second interview may reveal a difference between generations within the same street. Returning the finished collection to participating families would give them a chance to annotate it and continue the exchange after the visit.",
+          "ta": "சமையல் பாத்திரம் ஒன்றைப் பாட்டி அழைத்த தமிழ்ப் பெயர் அயலகத்திலிருந்து வந்த மாணவிக்கு நினைவிருக்கிறது. தென்காசியில் அவருடன் இணைந்து பணியாற்றும் மாணவிக்கு அதே பாத்திரம் வேறு பெயரில் தெரியும். ஒரு புகைப்படமும் அதில் சமைக்கும் உணவைப் பற்றிய இரண்டு வாக்கியங்களும் இடம்பெயர்வு, வீட்டு வேலை, ஊரை விட்டுப் பல ஆண்டுகள் கழித்தும் ஒரு சொல் குடும்பத்தில் நிலைப்பது ஆகியவற்றைப் பற்றிய உரையாடலைத் தொடங்கலாம்.\n\nஒவ்வொரு மாணவர் இணையும் பழக்கமான ஒரு பொருளைத் தேர்ந்தெடுக்கலாம். எந்தச் சூழலில் அந்தச் சொல்லைப் பயன்படுத்துகிறார்கள், யாரிடம் கற்றார்கள், வேறு பொருள் உண்டா என்று உறவினர்களிடம் கேட்கலாம். தமிழில் இயல்பாகப் பேசினாலும் எழுதத் தயங்குபவர் குரலில் பதிவு செய்யலாம். உடன் பணியாற்றுபவர் அதை எழுதி வாசித்துக் காட்டி ஒப்புதல் பெறலாம். பெயரையும் குரல் பதிவையும் பொதுத் தொகுப்பில் சேர்க்கலாமா என்பதைக் குடும்பங்களே முடிவு செய்ய வேண்டும்.\n\nஊரையும் தேதியையும் குறிப்பிட்டு அனுபவங்களை அருகருகே வைக்கலாம். ஒரு குடும்பத்தின் நினைவைக் கொண்டு ஒரு நாடு முழுவதும் இப்படித்தான் பேசுகிறார்கள் என்று முடிவுசெய்ய முடியாது. அதே தெருவில் இன்னொருவரிடம் கேட்டால் தலைமுறைகளுக்கு இடையே உள்ள வேறுபாடு தெரியலாம். தொகுப்பைக் குடும்பங்களுக்குத் திருப்பிக் கொடுத்தால் அவர்களும் குறிப்புகளைச் சேர்க்கலாம். பயணம் முடிந்த பிறகும் உரையாடல் தொடரும்."
+        },
+        "conclusion": {
+          "en": "An exchange gains depth when young people document variation carefully and give families a say in how their stories are shared.",
+          "ta": "சொல் வழக்கின் வேறுபாடுகளைக் கவனமாகப் பதிவு செய்து கதைகளைப் பகிர்வதில் குடும்பங்களுக்கும் பங்களித்தால் பரிமாற்றம் ஆழம் பெறும்."
+        },
+        "questions": [
+          {
+            "en": "How could students use oral histories to study Tamil migration without generalising from one family?",
+            "ta": "ஒரு குடும்பத்தின் அனுபவத்தைப் பொதுமைப்படுத்தாமல் வாய்மொழி வரலாறு வழியாகத் தமிழர் இடம்பெயர்வை மாணவர்கள் எவ்வாறு ஆய்வு செய்யலாம்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Tamil diaspora, language and culture",
+          "தொகுதி I முதன்மைத் தேர்வு · அயலகத் தமிழர், மொழி, பண்பாடு"
+        ],
+        "sources": [
+          {
+            "name": "Tenkasi district · Vergalai Thedi visit announcement · 30 December 2026",
+            "url": "https://tenkasi.nic.in/100-young-tamils-from-12-different-countries-are-set-to-visit-tenkasi-district-under-the-vergalai-thedi-programme-press-release/"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "upsc": {
+        "title": {
+          "en": "Sharing an urban garden with wildlife",
+          "ta": "நகரப் பூங்காவில் மனிதர்களுக்கும் காட்டுயிர்களுக்கும் இடம்"
+        },
+        "summary": {
+          "en": "A new public garden in Dehradun poses a design question. Where can visitors enjoy nature while leaving quieter spaces for other species?",
+          "ta": "டேராடூனின் புதிய பூங்காவில் பிற உயிரினங்களுக்கு அமைதியான இடங்களை ஒதுக்கியபடி மக்கள் எங்கிருந்து இயற்கையை ரசிக்கலாம்?"
+        },
+        "background": {
+          "en": "The President inaugurated Rashtrapati Udyan in Dehradun on 29 December. The public opening was scheduled for 1 January 2027. The roughly 132-acre garden includes a butterfly park and an elevated nature trail.",
+          "ta": "டேராடூனில் உள்ள ராஷ்டிரபதி உத்யானைக் குடியரசுத் தலைவர் டிசம்பர் 29 அன்று திறந்து வைத்தார். பொதுமக்களுக்கு 2027 ஜனவரி 1 முதல் அனுமதி வழங்கத் திட்டமிடப்பட்டுள்ளது. சுமார் 132 ஏக்கர் பரப்பிலான தோட்டத்தில் பட்டாம்பூச்சிப் பூங்காவும் உயர்த்தப்பட்ட நடைபாதையும் உள்ளன."
+        },
+        "modelEssay": {
+          "en": "A family looking for butterflies will naturally walk towards flowers. If every visitor leaves the path for a closer photograph, the very plants attracting the visitors can be trampled. A garden designer can use that predictable movement to choose where to place a viewing platform, a bench or a shaded turn in the path.\n\nA public garden serves people with different needs. A long elevated walk may offer excellent views to some visitors while others need a short, level route with seats. Placing a small patch of native flowering plants beside the accessible route could give both groups a chance to observe insects. Gardeners could retain quieter patches farther away where planting and maintenance follow seasonal needs.\n\nManagers could record footfall and plant damage along selected paths, then compare butterfly observations at similar times and in comparable weather. A fall in sightings during rain could otherwise be blamed on visitors. If crowding persists at one corner, moving a bench or changing a guided walk offers a reversible experiment before closing a path.",
+          "ta": "பட்டாம்பூச்சிகளைத் தேடும் குடும்பம் இயல்பாகவே பூக்களை நோக்கிச் செல்லும். அருகிலிருந்து படம் எடுக்க ஒவ்வொருவரும் பாதையை விட்டு இறங்கினால் அவர்களை ஈர்த்த செடிகளே மிதிபடலாம். மக்கள் எந்தப் பக்கம் செல்வார்கள் என்பதைப் புரிந்துகொண்டால் எங்கே பார்வை மேடை, இருக்கை அல்லது நிழலான பாதை வளைப்பு அமைக்கலாம் எனத் திட்டமிட முடியும்.\n\nஉயர்த்தப்பட்ட நீண்ட நடைபாதையிலிருந்து சிலருக்கு நல்ல காட்சி கிடைக்கலாம். வேறு சிலருக்கு இடையிடையே இருக்கைகளுடன் சமதளத்தில் குறுகிய பாதை தேவைப்படும். இந்தப் பாதையோரத்திலும் உள்ளூர் மலர்ச்செடிகளை வளர்த்தால் இரு தரப்பினரும் பூச்சிகளைக் கவனிக்கலாம். மக்கள் நடமாட்டம் குறைந்த உட்பகுதிகளில் பருவத்துக்கேற்ப செடிகளை வளர்த்துப் பராமரிக்கலாம்.\n\nதேர்ந்தெடுத்த பாதைகளில் மக்கள் வருகையையும் செடிகளுக்கு ஏற்பட்ட சேதத்தையும் பதிவு செய்யலாம். ஒரே நேரத்தில் ஒத்த வானிலை நிலவிய நாட்களில் கண்ட பட்டாம்பூச்சிகளின் எண்ணிக்கையை ஒப்பிடலாம். இல்லையெனில் மழையால் குறைந்த எண்ணிக்கைக்குப் பார்வையாளர்களைக் காரணமாகக் கருதிவிடலாம். ஒரே மூலையில் கூட்டம் தொடர்ந்தால் பாதையை மூடும் முன் இருக்கையை மாற்றியோ வழிகாட்டி அழைத்துச் செல்லும் வழியை மாற்றியோ விளைவைப் பார்க்கலாம்."
+        },
+        "conclusion": {
+          "en": "Give visitors several ways to observe nature and monitor how each route affects nearby habitat.",
+          "ta": "இயற்கையைக் கவனிக்கப் பல வழிகளை வழங்கி ஒவ்வொரு பாதையும் அருகிலுள்ள வாழிடத்தில் ஏற்படுத்தும் விளைவைக் கண்காணிக்கலாம்."
+        },
+        "questions": [
+          {
+            "en": "How would you test whether visitor traffic is affecting a butterfly habitat?",
+            "ta": "பார்வையாளர் நடமாட்டம் பட்டாம்பூச்சிகளின் வாழிடத்தைப் பாதிக்கிறதா என்று எப்படிச் சோதிப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Urban ecology and biodiversity conservation",
+          "பொதுப் பாடம் III · நகரச் சூழலியலும் உயிரியல் பல்வகைமைப் பாதுகாப்பும்"
+        ],
+        "sources": [
+          {
+            "name": "President’s Secretariat · Rashtrapati Udyan inauguration · 29 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356595&lang=1&reg=1"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "Finding the boundary of a house site in Chengalpattu",
+          "ta": "செங்கல்பட்டில் வீட்டுமனையின் எல்லையை அடையாளம் காணுதல்"
+        },
+        "summary": {
+          "en": "After a patta is issued, a family may need help matching the land record to a plot on the ground.",
+          "ta": "பட்டா கிடைத்த பிறகு அதில் உள்ள விவரங்களைக் கொண்டு நேரில் மனையை அடையாளம் காணக் குடும்பத்துக்கு உதவி தேவைப்படலாம்."
+        },
+        "background": {
+          "en": "Chengalpattu district reported on 24 December that the Collector distributed house-site pattas to 24 beneficiaries. The example below considers a possible follow-up service.",
+          "ta": "24 பேருக்கு வீட்டுமனைப் பட்டாக்களை மாவட்ட ஆட்சியர் வழங்கியதாகச் செங்கல்பட்டு மாவட்டம் டிசம்பர் 24 அன்று தெரிவித்தது. அதன் பிறகு வழங்கக்கூடிய ஒரு சேவையை இங்கே ஆராயலாம்."
+        },
+        "modelEssay": {
+          "en": "A family arrives at a row of vacant plots with a survey number on a sheet of paper. A neighbour points to a stone. Another remembers a path running across the same corner. The family needs a reliable way to locate the plot before spending its savings on a wall.\n\nA taluk office could offer a short explanation of the survey number, subdivision and recorded extent using a sample sketch. Where a boundary is unclear, staff could arrange a site visit with the relevant records and give adjoining occupants an opportunity to explain their concerns. A dated sketch of what was observed would help a second officer follow the enquiry. If accounts conflict, the family should receive a written explanation of the issue and the next step.\n\nOne visit can reveal a separate problem. A plot may be easy to identify but hard to reach during rain. Referring the access question to the local body while keeping the survey enquiry with revenue staff would let each office act within its role. A common receipt could tell the family where to follow up on each issue.",
+          "ta": "கையில் புல எண்ணுடன் ஒரு குடும்பம் காலி மனைகள் வரிசையாக உள்ள இடத்துக்கு வருகிறது. பக்கத்து வீட்டுக்காரர் ஒரு கல்லைக் காட்டுகிறார். அந்த மூலை வழியாகப் பாதை சென்றதாக இன்னொருவர் நினைவுகூர்கிறார். சேமிப்புப் பணத்தில் சுற்றுச்சுவர் கட்டுவதற்கு முன் தங்கள் மனையை உறுதியாக அடையாளம் காண அந்தக் குடும்பத்துக்கு வழி தேவை.\n\nபுல எண், உட்பிரிவு, பதிவிலுள்ள பரப்பளவு ஆகியவற்றை மாதிரி வரைபடத்தின் உதவியுடன் வட்ட அலுவலகம் விளக்கலாம். எல்லை தெளிவாக இல்லாத இடத்துக்குத் தொடர்புடைய பதிவுகளுடன் நேரில் சென்று அண்டை மனைகளில் இருப்பவர்களின் கருத்தையும் கேட்கலாம். பார்த்த விவரங்களைத் தேதியிட்ட வரைபடத்தில் குறித்தால் அடுத்து வரும் அலுவலரால் விசாரணையைத் தொடர முடியும். கருத்து வேறுபாடு இருந்தால் எதில் முரண்பாடு உள்ளது, அடுத்த நடவடிக்கை என்ன என்பதை எழுத்தில் தரலாம்.\n\nநேரில் செல்லும்போது வேறொரு சிக்கலும் தெரியலாம். மனையை எளிதில் அடையாளம் காண முடிந்தாலும் மழையில் அங்கு செல்ல முடியாமல் இருக்கலாம். நில அளவை தொடர்பான விசாரணையை வருவாய்த் துறை தொடரும்போதே பாதை வசதி குறித்த கோரிக்கையை உள்ளாட்சிக்கு அனுப்பலாம். ஒவ்வொரு கோரிக்கைக்கும் யாரை அணுகுவது என்று ஒரே ஒப்புகைச் சீட்டில் குடும்பத்துக்குத் தெரிவிக்கலாம்."
+        },
+        "conclusion": {
+          "en": "Follow-up should establish whether families can locate their sites and obtain a reasoned response to unresolved questions.",
+          "ta": "குடும்பங்களால் தங்கள் மனைகளை அடையாளம் காண முடிகிறதா, எஞ்சிய சந்தேகங்களுக்குக் காரணத்துடன் பதில் கிடைக்கிறதா என்று தொடர்ந்து கவனிக்க வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "How would you coordinate a survey enquiry and a request for road access?",
+            "ta": "நில அளவை விசாரணையையும் சாலை வசதிக்கான கோரிக்கையையும் எப்படி ஒருங்கிணைப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Revenue administration and local bodies",
+          "தொகுதி I முதன்மைத் தேர்வு · வருவாய் நிர்வாகமும் உள்ளாட்சியும்"
+        ],
+        "sources": [
+          {
+            "name": "Chengalpattu district · House-site pattas · 24 December 2026",
+            "url": "https://chengalpattu.nic.in/the-district-collector-distributed-house-site-pattas-to-24-beneficiaries-24-12-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "upsc": {
+        "title": {
+          "en": "How broad was November’s industrial growth?",
+          "ta": "நவம்பர் தொழில் வளர்ச்சி எத்தனை துறைகளில் பரவியிருந்தது?"
+        },
+        "summary": {
+          "en": "India’s industrial output and manufacturing both grew by 2.8% year on year. The identical figures conceal different sectoral movements.",
+          "ta": "இந்தியாவின் ஒட்டுமொத்தத் தொழில் உற்பத்தியும் உற்பத்தித் தொழில் பிரிவும் முந்தைய ஆண்டின் அதே மாதத்தைவிட 2.8% வளர்ந்தன. பிரிவுகள் வாரியாகப் பார்த்தால் வேறுபாடுகள் தெரிகின்றன."
+        },
+        "background": {
+          "en": "The quick estimate released on 28 December put the November 2026 Index of Industrial Production at 117.8, compared with 114.6 in November 2025. Thirteen of 23 manufacturing groups recorded growth.",
+          "ta": "டிசம்பர் 28 அன்று வெளியான விரைவு மதிப்பீட்டின்படி தொழில் உற்பத்திக் குறியீடு 2025 நவம்பரில் 114.6 ஆகவும் 2026 நவம்பரில் 117.8 ஆகவும் இருந்தது. உற்பத்தித் தொழிலில் 23 குழுக்களில் 13 வளர்ச்சி கண்டன."
+        },
+        "modelEssay": {
+          "en": "The difference between the two November index readings is 3.2 points. Dividing that change by the earlier reading of 114.6 gives roughly 2.8 per cent. A factory owner deciding whether to add a shift has good reason to look further. Mining and quarrying output fell 4.7 per cent while electricity and gas supply grew 9.8 per cent.\n\nTwo questions help interpret the figures. How much did each industry contribute to the change? That depends on its weight and its movement in the index. How widespread was the expansion? Counting groups with rising output gives a separate answer. A large industry can lift the total even when many smaller groups struggle. Conversely, several small increases can coexist with a decline in a heavily weighted group.\n\nFor a decision about shifts, the owner should compare several months of data for the relevant industry with orders and finished stock. Production can rise while unsold goods accumulate. A quick estimate also merits a second look when revised data arrive. These checks reduce the risk of hiring for a surge that has already passed.",
+          "ta": "இரண்டு நவம்பர் மாதக் குறியீடுகளுக்கும் இடையிலான வேறுபாடு 3.2 புள்ளிகள். அதை முந்தைய மதிப்பான 114.6 ஆல் வகுத்துச் சதவீதமாக்கினால் சுமார் 2.8% கிடைக்கும். கூடுதல் பணிமுறையைத் தொடங்கலாமா என்று யோசிக்கும் ஆலை உரிமையாளர் பிரிவு வாரியான விவரங்களையும் பார்க்க வேண்டும். சுரங்கம் மற்றும் கல் குவாரி உற்பத்தி 4.7% குறைந்தபோது மின்சாரம் மற்றும் எரிவாயு வழங்கல் 9.8% வளர்ந்தது.\n\nமொத்த மாற்றத்தில் ஒவ்வொரு தொழிலின் பங்கு என்ன? குறியீட்டில் அதற்குள்ள எடையும் அந்தப் பிரிவின் உற்பத்தி மாற்றமும் இதைத் தீர்மானிக்கும். வளர்ச்சி எவ்வளவு பரவலாக இருந்தது? உற்பத்தி உயர்ந்த குழுக்களை எண்ணினால் இதற்கு வேறொரு விடை கிடைக்கும். சிறிய குழுக்கள் பல சிரமப்பட்டாலும் பெரிய தொழில் ஒன்று மொத்தத்தை உயர்த்தலாம். எடை அதிகமுள்ள ஒரு பிரிவு சரியும்போது சிறிய பிரிவுகள் பல வளரவும் முடியும்.\n\nகூடுதல் பணிமுறை பற்றிய முடிவுக்குத் தன் தொழிலின் பல மாதப் புள்ளிவிவரங்களுடன் கிடைத்த ஆர்டர்களையும் விற்காமல் இருப்பில் உள்ள பொருள்களையும் உரிமையாளர் ஒப்பிடலாம். உற்பத்தி உயரும்போதே விற்காத சரக்கும் குவியலாம். திருத்திய மதிப்பீடு வெளிவந்ததும் கணக்கை மீண்டும் பார்க்க வேண்டும். தற்காலிக உயர்வை நம்பி அவசரமாக ஆட்களைச் சேர்க்கும் அபாயம் இதனால் குறையும்."
+        },
+        "conclusion": {
+          "en": "Use industry weights to explain the total and the count of growing groups to describe its breadth.",
+          "ta": "மொத்த மாற்றத்தை விளக்கத் தொழில்களின் எடையையும் வளர்ச்சியின் பரவலை விளக்க வளர்ந்த குழுக்களின் எண்ணிக்கையையும் பயன்படுத்தலாம்."
+        },
+        "questions": [
+          {
+            "en": "Why can the headline growth rate and the proportion of expanding industries tell different stories?",
+            "ta": "மொத்த வளர்ச்சி விகிதமும் வளர்ந்த தொழில்களின் விகிதமும் ஏன் வெவ்வேறு நிலைகளைக் காட்டலாம்?"
+          }
+        ],
+        "syllabus": [
+          "GS III · Industrial growth and economic indicators",
+          "பொதுப் பாடம் III · தொழில் வளர்ச்சியும் பொருளாதாரக் குறிகாட்டிகளும்"
+        ],
+        "sources": [
+          {
+            "name": "Ministry of Statistics and Programme Implementation · November IIP quick estimate · 28 December 2026",
+            "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355902&lang=1&reg=1"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "The value of one timely irrigation in the Nilgiris",
+          "ta": "நீலகிரியில் உரிய நேரத்தில் ஒருமுறை நீர் பாய்ச்சுவதன் பயன்"
+        },
+        "summary": {
+          "en": "An irrigation project can protect farm income by preventing a loss during a short dry spell.",
+          "ta": "சில நாட்கள் மழை பொய்க்கும்போது நேரிடும் இழப்பைத் தவிர்த்துப் பண்ணை வருமானத்தைக் காக்கப் பாசனத் திட்டம் உதவலாம்."
+        },
+        "background": {
+          "en": "On 28 December the Nilgiris administration described TAHDCO’s planned Valamigu Velanmai assistance for Adi Dravidar farmers. The stated aims include better irrigation, productivity and income.",
+          "ta": "ஆதிதிராவிட விவசாயிகளுக்காகத் தாட்கோ செயல்படுத்தவுள்ள வளமிகு வேளாண்மை உதவித் திட்டம் குறித்து நீலகிரி மாவட்டம் டிசம்பர் 28 அன்று செய்தி வெளியிட்டது. பாசன வசதி, உற்பத்தித் திறன், வருமானம் ஆகியவற்றை மேம்படுத்துவது திட்டத்தின் நோக்கம்."
+        },
+        "modelEssay": {
+          "en": "A hill farmer may have enough water over an entire season and still lose part of a crop during a dry fortnight. A useful first question for an irrigation assessment is when the farmer last needed water and could not obtain it. The answer helps distinguish an unreliable source from a broken pipe or a turn on a shared line that arrived too late.\n\nSuppose two plots draw from the same source. A lower plot receives water quickly while the higher one incurs extra pumping costs. Giving both farmers identical equipment could leave the second with a bill that absorbs much of the gain. A joint walk along the route could identify the difference before money is committed.\n\nAt harvest, record the value sold, the expense of pumping and repairs, and any purchases of water avoided. Compare these figures over more than one season with rainfall records and similar nearby plots. In a wet year the new facility may see little use. Its contribution to income security becomes clearer when the next dry spell arrives.",
+          "ta": "மலைப்பகுதியில் ஒரு பருவம் முழுவதற்கும் போதுமான தண்ணீர் கிடைத்தாலும் இடையில் இரண்டு வாரங்கள் மழை பொய்த்தால் பயிரின் ஒரு பகுதியை இழக்கலாம். கடைசியாக எப்போது தண்ணீர் தேவைப்பட்டும் கிடைக்கவில்லை என்று விவசாயியிடம் கேட்டு ஆய்வைத் தொடங்கலாம். நீராதாரம் வற்றியதா, குழாய் உடைந்ததா, பொதுக் குழாயில் அந்த வயலுக்கான முறை தாமதமாக வந்ததா என்று பதிலிலிருந்து அறியலாம்.\n\nஒரே நீராதாரத்தை நம்பி இரண்டு நிலங்கள் இருப்பதாகக் கொள்வோம். தாழ்வான நிலத்துக்கு விரைவாக நீர் சென்றடைகிறது. மேடான நிலத்துக்கு நீரை ஏற்றக் கூடுதல் செலவாகிறது. இருவருக்கும் ஒரே வகைக் கருவியைக் கொடுத்தால் இரண்டாவது விவசாயியின் கூடுதல் வருவாயில் பெரும்பகுதி நீர் இறைக்கவே செலவாகலாம். நிதி ஒதுக்குவதற்கு முன் விவசாயிகளுடன் நீர் செல்லும் வழியில் நடந்து பார்த்தால் இந்த வேறுபாடு தெரியும்.\n\nஅறுவடைக்குப் பின் விற்பனை வருவாய், நீர் இறைத்த செலவு, பழுதுபார்ப்புச் செலவு, வெளியே தண்ணீர் வாங்குவதில் மிச்சமான தொகை ஆகியவற்றைப் பதிவு செய்யலாம். பல பருவங்களின் மழைப் பதிவுகளோடும் அருகிலுள்ள ஒத்த நிலங்களோடும் ஒப்பிடலாம். மழை மிகுந்த ஆண்டில் புதிய வசதிக்கான தேவை குறைவாக இருக்கலாம். அடுத்த வறண்ட காலத்தில் அது வருமானத்தை எவ்வளவு காத்தது என்பது தெளிவாகும்."
+        },
+        "conclusion": {
+          "en": "Assess irrigation by the water available when crops need it and the income retained after costs.",
+          "ta": "பயிருக்குத் தேவைப்படும் நேரத்தில் கிடைத்த நீரையும் செலவு போக மிஞ்சிய வருமானத்தையும் கொண்டு பாசன வசதியை மதிப்பிடலாம்."
+        },
+        "questions": [
+          {
+            "en": "Why should an evaluation of irrigation assistance account for slope and rainfall?",
+            "ta": "பாசன உதவியை மதிப்பிடும்போது நிலச்சரிவின் அளவையும் மழையையும் ஏன் கணக்கில் கொள்ள வேண்டும்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Social justice and hill agriculture in Tamil Nadu",
+          "தொகுதி I முதன்மைத் தேர்வு · சமூக நீதியும் தமிழக மலைப்பகுதி வேளாண்மையும்"
+        ],
+        "sources": [
+          {
+            "name": "Nilgiris district · TAHDCO agricultural assistance · 28 December 2026",
+            "url": "https://nilgiris.nic.in/p-r-no645-prosperous-agriculture-assistance-scheme/"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "upsc": {
+        "title": {
+          "en": "Who decides what travels beyond an island festival?",
+          "ta": "தீவுத் திருவிழாவின் எந்த நிகழ்ச்சிகளை வெளியே பகிரலாம் என்று தீர்மானிப்பது யார்?"
+        },
+        "summary": {
+          "en": "A performance can reach thousands of people after the stage is dismantled. Organisers need to decide with artists how recordings will circulate.",
+          "ta": "மேடை அகற்றப்பட்ட பிறகும் ஒரு நிகழ்ச்சி ஆயிரக்கணக்கானவர்களைச் சென்றடையலாம். பதிவுகளை எப்படிப் பகிர்வது என்பதை ஏற்பாட்டாளர்கள் கலைஞர்களுடன் சேர்ந்து முடிவு செய்ய வேண்டும்."
+        },
+        "background": {
+          "en": "On 27 December the Vice-President opened the five-day Dweepotsav festival in Sri Vijaya Puram. The Andaman and Nicobar administration brought local performers and craftspeople together for the event.",
+          "ta": "ஸ்ரீ விஜயபுரத்தில் ஐந்து நாள் தீபோத்சவ் விழாவைக் குடியரசுத் துணைத் தலைவர் டிசம்பர் 27 அன்று தொடங்கி வைத்தார். அந்தமான் நிக்கோபார் நிர்வாகம் உள்ளூர் நிகழ்த்துக் கலைஞர்களையும் கைவினைஞர்களையும் விழாவில் ஒன்றிணைத்தது."
+        },
+        "modelEssay": {
+          "en": "A dance troupe agrees to perform for visitors. A few months later a travel company wants a short clip for an advertisement. The invitation to dance and the request to sell a destination involve different audiences, different rewards and a fresh decision for the performers.\n\nFestival organisers could ask each group which parts may be recorded, who should receive credit and whom to approach for commercial use. A troupe might welcome a full educational recording with an introduction in its own language while declining a shortened advertisement. Giving the group a copy and a way to correct the caption would help preserve the meaning of the performance. Smaller groups may need an interpreter and time to consult members before deciding.\n\nTourism officials could review the next season’s bookings with participating artists. Did viewers learn the group’s name? Did invitations reach the performers directly? Were fees shared as agreed? These questions connect the public expense of a festival with the ability of artists to continue teaching and performing.",
+          "ta": "சுற்றுலாப் பயணிகள் முன்னிலையில் ஆட ஒரு நடனக் குழு ஒப்புக்கொள்கிறது. சில மாதங்களுக்குப் பிறகு சுற்றுலா நிறுவனம் ஒன்று தனது விளம்பரத்துக்காக அந்த நடனத்தின் சிறு பகுதியைக் கேட்கிறது. மேடையில் ஆடுவதற்கும் விளம்பரத்தில் தோன்றுவதற்கும் பார்வையாளர்களும் வருவாய் வாய்ப்புகளும் வேறு. எனவே கலைஞர்கள் மீண்டும் முடிவெடுக்க இடமளிக்க வேண்டும்.\n\nஎந்தப் பகுதிகளைப் பதிவு செய்யலாம், யார் பெயரைக் குறிப்பிட வேண்டும், வணிகப் பயன்பாட்டுக்கு யாரை அணுக வேண்டும் என்று ஒவ்வொரு குழுவிடமும் கேட்கலாம். தங்கள் மொழியில் அறிமுகத்துடன் முழு நடனத்தையும் மாணவர்களுக்குக் காட்ட விரும்பும் குழு, சுருக்கப்பட்ட விளம்பரத்துக்கு ஒப்புதல் தரத் தயங்கலாம். பதிவின் நகலைக் குழுவிடம் கொடுத்து விளக்கக் குறிப்பைத் திருத்த வாய்ப்பளித்தால் கலையின் பொருள் சிதையாமல் இருக்கும். சில குழுக்களுக்கு மொழிபெயர்ப்பாளர் உதவியும் உறுப்பினர்களுடன் பேச நேரமும் தேவைப்படும்.\n\nஅடுத்த பருவத்தில் வந்த அழைப்புகளைக் கலைஞர்களுடன் சுற்றுலாத் துறை ஆய்வு செய்யலாம். பார்வையாளர்களுக்குக் குழுவின் பெயர் தெரிந்ததா? அழைப்புகள் நேரடியாக வந்தனவா? ஒப்புக்கொண்டபடி ஊதியம் பகிரப்பட்டதா? விழாவுக்கான பொதுச் செலவு கலைஞர்கள் தொடர்ந்து கற்பிக்கவும் நிகழ்ச்சிகள் நடத்தவும் உதவியதா என்பதை இவ்வாறு அறியலாம்."
+        },
+        "conclusion": {
+          "en": "Allowing artists to set terms for reuse can support both cultural continuity and livelihoods.",
+          "ta": "மறுபயன்பாட்டுக்கான நிபந்தனைகளைக் கலைஞர்கள் தீர்மானிக்கும்போது கலை மரபும் வாழ்வாதாரமும் வலுப்பெறலாம்."
+        },
+        "questions": [
+          {
+            "en": "How would you design a recording policy for a publicly funded cultural festival?",
+            "ta": "அரசு நிதியில் நடக்கும் கலைவிழாவுக்கு நிகழ்ச்சிப் பதிவுக் கொள்கையை எப்படி வகுப்பீர்கள்?"
+          }
+        ],
+        "syllabus": [
+          "GS I · Indian culture and cultural diversity",
+          "பொதுப் பாடம் I · இந்தியக் கலையும் பண்பாட்டுப் பன்மையும்"
+        ],
+        "sources": [
+          {
+            "name": "Vice-President’s Secretariat · Dweepotsav opening · 27 December 2026",
+            "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355638&lang=2&reg=48"
+          }
+        ]
+      },
+      "tnpsc": {
+        "title": {
+          "en": "What happens to a lunch box after a meal in Theni?",
+          "ta": "தேனியில் மதிய உணவுக்குப் பிறகு உணவுப் பெட்டி எங்கே செல்கிறது?"
+        },
+        "summary": {
+          "en": "The environmental cost of a takeaway meal depends partly on how the town collects, washes and processes containers.",
+          "ta": "வாங்கிச் செல்லும் உணவின் சுற்றுச்சூழல் தாக்கம் பெட்டிகளை ஊரில் எப்படிச் சேகரித்து, கழுவி, கையாளுகிறார்கள் என்பதையும் சார்ந்துள்ளது."
+        },
+        "background": {
+          "en": "Theni district published a notice on an award for eco-friendly food packaging on 22 December. A lunch service offers a way to compare alternatives locally.",
+          "ta": "சுற்றுச்சூழலுக்கு உகந்த உணவுப் பொதியிடலுக்கான விருது குறித்து தேனி மாவட்டம் டிசம்பர் 22 அன்று அறிவிப்பு வெளியிட்டது. மதிய உணவு விற்பனையை எடுத்துக்கொண்டு உள்ளூர் வாய்ப்புகளை ஒப்பிடலாம்."
+        },
+        "modelEssay": {
+          "en": "A canteen serves a hundred lunches each day. A reusable box may last many months, yet its advantage shrinks if customers take it home and never return it. A leaf container can also end up in mixed waste when the collection vehicle has no separate compartment. The town’s collection arrangements influence both choices.\n\nA traders’ association could try returnable boxes along a street where workers buy lunch regularly. Customers could return a box at any participating shop. Shops would need an agreed washing arrangement and a record of boxes exchanged. A high deposit might discourage workers paid by the day, so the trial should record who opts out and why.\n\nFor the same number of meals, the municipality could compare containers discarded, water used for washing, additional collection trips and costs to vendors. It could follow a sample of leaf containers to their destination. The findings might favour a return system near offices and separate collection at a weekly market where buyers seldom return the next day.",
+          "ta": "ஒரு உணவகம் தினமும் நூறு பேருக்கு மதிய உணவு தருகிறது. மீண்டும் பயன்படுத்தக்கூடிய பெட்டி பல மாதங்கள் உழைக்கலாம். ஆனால் வீட்டுக்கு எடுத்துச் சென்றவர்கள் திருப்பித் தராவிட்டால் அதன் பயன் குறையும். கழிவுகளைத் தனியாக எடுத்துச் செல்ல வசதி இல்லாதபோது இலைப் பொதியும் கலப்புக் குப்பையில் சேரலாம். இரண்டின் பயனையும் ஊரின் சேகரிப்பு முறை தீர்மானிக்கிறது.\n\nதொழிலாளர்கள் தினமும் உணவு வாங்கும் தெருவில் வணிகர் சங்கம் ஒரு சோதனை நடத்தலாம். திட்டத்தில் உள்ள எந்தக் கடையிலும் பெட்டியைத் திருப்பிக் கொடுக்கலாம். கடைகள் ஒன்றாகக் கழுவும் முறையை முடிவு செய்து, பரிமாறிய பெட்டிகளைக் கணக்கில் வைக்க வேண்டும். வைப்புத்தொகை அதிகமானால் தினக்கூலித் தொழிலாளர்களுக்குச் சிரமமாகலாம். யார் விலகுகிறார்கள், ஏன் என்பதையும் பதிவு செய்ய வேண்டும்.\n\nஒரே எண்ணிக்கையிலான உணவுப் பொட்டலங்களுக்கு எத்தனை பெட்டிகளை வீசினார்கள், கழுவ எவ்வளவு தண்ணீர் தேவைப்பட்டது, சேகரிப்பு வாகனம் எத்தனை கூடுதல் நடை சென்றது, கடைக்காரருக்கு என்ன செலவானது என்று நகராட்சி ஒப்பிடலாம். சில இலைப் பொதிகள் இறுதியில் எங்கே சென்றன என்றும் பார்க்கலாம். அலுவலகங்கள் அருகில் பெட்டியைத் திரும்பப் பெறுவதும் மறுநாள் அதே வாடிக்கையாளர் வருவது அரிதான வாரச் சந்தையில் கழிவைப் பிரித்துச் சேகரிப்பதும் பொருத்தமாக இருக்கலாம்."
+        },
+        "conclusion": {
+          "en": "Compare the waste and costs per hundred meals under actual local conditions.",
+          "ta": "உள்ளூர் நடைமுறையில் நூறு உணவுப் பொட்டலங்களுக்கு உருவாகும் கழிவையும் செலவையும் ஒப்பிட வேண்டும்."
+        },
+        "questions": [
+          {
+            "en": "Why might the same packaging system work differently at a canteen and a weekly market?",
+            "ta": "ஒரே பொதியிடும் முறை உணவகத்திலும் வாரச் சந்தையிலும் வெவ்வேறு விளைவுகளைத் தருவது ஏன்?"
+          }
+        ],
+        "syllabus": [
+          "Group I Mains · Urban local bodies and waste management",
+          "தொகுதி I முதன்மைத் தேர்வு · நகர்ப்புற உள்ளாட்சியும் கழிவு மேலாண்மையும்"
+        ],
+        "sources": [
+          {
+            "name": "Theni district · Eco-friendly food packaging award · 22 December 2026",
+            "url": "https://theni.nic.in/award-for-eco-friendly-food-packaging-22-12-2026/"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-27",
       "upsc": {
         "title": {
